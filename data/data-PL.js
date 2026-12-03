@@ -1809,3 +1809,61 @@ db.insert(db.countries.PL, "2026-09", db.dsTypes.ElectricCarsByModel, "https://w
 , "Mercedes-Benz|EQA": 5
 , "other": 1805
 });
+
+db.insert(db.countries.PL, "2026-10", db.dsTypes.AllCarsByBrand, "https://www1.pzpm.org.pl/pl/content/download/22886/273940/file/PZPM_SOiSD_10_2026.xlsx",
+{ "Toyota": 8101
+, "Škoda": 6328
+, "Volkswagen": 4652
+, "Kia": 3295
+, "BMW": 3102
+, "Audi": 2606
+, "Mercedes-Benz": 2343
+, "Hyundai": 2213
+, "Dacia": 2083
+, "MG": 1744
+, "Omoda Jaecoo": 1601
+, "Renault": 1470
+, "BYD": 1354
+, "Ford": 1138
+, "Volvo": 1105
+, "Peugeot": 1097
+, "Cupra": 1085
+, "Mazda": 957
+, "Chery": 912
+, "Opel": 823
+, "Suzuki": 745
+, "Citroën": 636
+, "Honda": 572
+, "Fiat": 423
+, "Nissan": 412
+, "Jeep": 391
+, "Geely": 302
+, "BAIC": 300
+, "Leapmotor": 270
+, "Mini": 248
+, "Seat": 241
+, "Land Rover": 222
+, "Porsche": 190
+, "Tesla": 66
+, "Mitsubishi": 65
+, "JAC": 63
+, "Xpeng": 57
+, "Changan": 56
+, "Subaru": 38
+, "Dongfeng": 35
+, "other": 2577
+});
+
+db.insert(db.countries.PL, "2026-10", db.dsTypes.ElectricCarsByModel, "https://www1.pzpm.org.pl/pl/content/download/21894/264478/file/PZPM_eRejestracje%20-%20tabele%2010.2026.xlsx",
+{ "Audi|Q6 e-tron": 786
+, "Škoda|Elroq": 140
+, "Toyota|bZ4X": 123
+, "Toyota|C-HR+": 102
+, "Mercedes-Benz|CLA Electric": 85
+, "Tesla|Model Y": 50
+, "BMW|iX1": 44
+, "BYD|Seagull": 27
+, "BMW|iX2": 17
+, "Tesla|Model 3": 16
+, "other": 2053
+});
