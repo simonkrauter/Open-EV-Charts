@@ -10074,3 +10074,72 @@ db.insert(db.countries.NL, "2026-09", db.dsTypes.ElectricCarsByModel, "https://e
 , "Mazda|EZ-6 BEV": 253
 , "other": 7021
 });
+
+db.insert(db.countries.NL, "2026-10", db.dsTypes.AllCarsByBrand, "https://www.autoweek.nl/verkoopcijfers/2026/oktober/",
+{ "Kia": 3087
+, "Volkswagen": 2931
+, "Škoda": 2261
+, "Renault": 2171
+, "Toyota": 2076
+, "BMW": 1724
+, "Volvo": 1574
+, "Audi": 1549
+, "Peugeot": 1257
+, "Hyundai": 1250
+, "Ford": 1141
+, "Mercedes-Benz": 1122
+, "Cupra": 878
+, "Opel": 796
+, "Suzuki": 776
+, "BYD": 674
+, "Leapmotor": 622
+, "Mini": 606
+, "Citroën": 580
+, "Mazda": 553
+, "Omoda Jaecoo": 474
+, "MG": 349
+, "Seat": 337
+, "Nissan": 333
+, "Geely": 300
+, "Tesla": 274
+, "Dacia": 268
+, "Lynk & Co": 266
+, "Land Rover": 241
+, "Porsche": 238
+, "Zeekr": 214
+, "Jeep": 195
+, "Xpeng": 159
+, "Fiat": 158
+, "Smart": 152
+, "Mitsubishi": 147
+, "Honda": 127
+, "Polestar": 98
+, "Subaru": 39
+, "Chery": 38
+, "Changan": 31
+, "Nio": 28
+, "Dongfeng": 9
+, "other": 958
+});
+
+db.insert(db.countries.NL, "2026-10", db.dsTypes.ElectricCarsByModel, "https://eu-evs.com/bestSellers/NL/Brands/Month/2026/10, https://www.bovag.nl/pers/persberichten/minder-autoregistraties-in-oktober",
+{ "Škoda|Elroq": 927
+, "Kia|EV2": 622
+, "Volvo|EX30": 613
+, "Volkswagen|ID.4": 562
+, "Renault|5 E-Tech": 560
+, "Audi|Q4 e-tron": 507
+, "Kia|EV3": 506
+, "Volkswagen|ID.7": 493
+, "Volvo|EX40": 490
+, "Kia|EV5": 447
+, "BMW|iX3": 406
+, "Hyundai|Inster": 395
+, "BMW|iX1": 371
+, "Škoda|Enyaq": 357
+, "Cupra|Raval": 337
+, "Volkswagen|ID.3": 335
+, "Citroën|ë-C3": 287
+, "Tesla|Model Y": 274
+, "other": 9754
+});
