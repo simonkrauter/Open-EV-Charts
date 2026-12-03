@@ -457,3 +457,11 @@ db.insert(db.countries.JP, "2026-09", db.dsTypes.AllCarsTotal, "https://www.jada
 db.insert(db.countries.JP, "2026-09", db.dsTypes.ElectricCarsTotal, "https://www.jada.or.jp/files/libs/7726/202610051043121399.pdf",
 { "other": 13440
 });
+
+db.insert(db.countries.JP, "2026-10", db.dsTypes.AllCarsTotal, "https://www.jada.or.jp/files/libs/7854/202611051106173229.pdf",
+{ "other": 216757
+});
+
+db.insert(db.countries.JP, "2026-10", db.dsTypes.ElectricCarsTotal, "https://www.jada.or.jp/files/libs/7854/202611051106173229.pdf",
+{ "other": 12733
+});
