@@ -659,3 +659,11 @@ db.insert(db.countries.TR, "2026-10", db.dsTypes.AllCarsTotal, "https://www.odmd
 db.insert(db.countries.TR, "2026-10", db.dsTypes.ElectricCarsTotal, "https://www.odmd.org.tr/folders/2837/categorial1docs/6202/Press%20Release%20November%203rd%202026.pdf Numbers are inconsistent",
 { "other": 12680
 });
+
+db.insert(db.countries.TR, "2026-11", db.dsTypes.AllCarsTotal, "https://www.odmd.org.tr/folders/2837/categorial1docs/6213/Press%20Release%20December%202nd%202026.pdf Numbers are inconsistent",
+{ "other": 73905
+});
+
+db.insert(db.countries.TR, "2026-11", db.dsTypes.ElectricCarsTotal, "https://www.odmd.org.tr/folders/2837/categorial1docs/6213/Press%20Release%20December%202nd%202026.pdf Numbers are inconsistent",
+{ "other": 14781
+});
