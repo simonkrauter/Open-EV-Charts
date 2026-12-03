@@ -933,3 +933,11 @@ db.insert(db.countries.EU, "2026-09", db.dsTypes.AllCarsTotal, "https://www.acea
 db.insert(db.countries.EU, "2026-09", db.dsTypes.ElectricCarsTotal, "https://www.acea.auto/files/Press_release_car_registrations_September_2026.pdf",
 { "other": 290117
 });
+
+db.insert(db.countries.EU, "2026-10", db.dsTypes.AllCarsTotal, "https://www.acea.auto/files/Press_release_car_registrations_October_2026.pdf",
+{ "other": 939447
+});
+
+db.insert(db.countries.EU, "2026-10", db.dsTypes.ElectricCarsTotal, "https://www.acea.auto/files/Press_release_car_registrations_October_2026.pdf",
+{ "other": 279799
+});
