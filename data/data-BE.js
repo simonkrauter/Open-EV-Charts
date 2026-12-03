@@ -1217,3 +1217,11 @@ db.insert(db.countries.BE, "2026-10", db.dsTypes.AllCarsTotal, "https://www.febi
 db.insert(db.countries.BE, "2026-10", db.dsTypes.ElectricCarsTotal, "https://www.febiac.be/fr/news/immatriculations-de-vehicules-neufs-octobre-2026",
 { "other": 15495
 });
+
+db.insert(db.countries.BE, "2026-11", db.dsTypes.AllCarsTotal, "https://www.febiac.be/fr/news/immatriculations-de-vehicules-neufs-novembre-2026",
+{ "other": 29559
+});
+
+db.insert(db.countries.BE, "2026-11", db.dsTypes.ElectricCarsTotal, "https://www.febiac.be/fr/news/immatriculations-de-vehicules-neufs-novembre-2026",
+{ "other": 15282
+});
