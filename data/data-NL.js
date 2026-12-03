@@ -10143,3 +10143,73 @@ db.insert(db.countries.NL, "2026-10", db.dsTypes.ElectricCarsByModel, "https://e
 , "Tesla|Model Y": 274
 , "other": 9754
 });
+
+db.insert(db.countries.NL, "2026-11", db.dsTypes.AllCarsByBrand, "https://www.autoweek.nl/verkoopcijfers/2026/november/",
+{ "Kia": 3665
+, "Volkswagen": 3212
+, "Toyota": 2389
+, "Renault": 2237
+, "BMW": 2019
+, "Volvo": 1644
+, "Ford": 1609
+, "Hyundai": 1601
+, "Škoda": 1454
+, "Audi": 1431
+, "Tesla": 1200
+, "Mercedes-Benz": 1138
+, "BYD": 1015
+, "Cupra": 958
+, "Peugeot": 933
+, "Opel": 833
+, "Leapmotor": 660
+, "MG": 650
+, "Citroën": 629
+, "Suzuki": 626
+, "Mini": 619
+, "Dacia": 599
+, "Mazda": 516
+, "Omoda Jaecoo": 472
+, "Geely": 439
+, "Nissan": 385
+, "Seat": 331
+, "Porsche": 274
+, "Land Rover": 236
+, "Zeekr": 234
+, "Xpeng": 217
+, "Fiat": 212
+, "Lynk & Co": 168
+, "Jeep": 161
+, "Mitsubishi": 157
+, "Polestar": 136
+, "Honda": 114
+, "Smart": 92
+, "Chery": 67
+, "Subaru": 26
+, "Changan": 16
+, "Dongfeng": 7
+, "other": 905
+});
+
+db.insert(db.countries.NL, "2026-11", db.dsTypes.ElectricCarsByModel, "https://eu-evs.com/bestSellers/NL/Brands/Month/2026/11, https://www.bovag.nl/pers/persberichten/meer-nieuwe-personenauto-s-in-november-elektrisch-aandeel-stijgt-naar-nieuw-hoogtepunt",
+{ "Tesla|Model Y": 1200
+, "Volvo|EX30": 802
+, "Kia|EV3": 663
+, "Kia|EV2": 595
+, "Renault|5 E-Tech": 585
+, "Hyundai|Inster": 547
+, "Audi|Q4 e-tron": 539
+, "Volkswagen|ID.7": 473
+, "Volkswagen|ID.3": 470
+, "BMW|iX1": 452
+, "Volkswagen|ID.4": 444
+, "Kia|EV5": 442
+, "BMW|iX3": 438
+, "Ford|Puma Gen-E": 378
+, "Toyota|C-HR+": 354
+, "Volvo|EX40": 346
+, "Renault|4 E-Tech": 344
+, "Citroën|ë-C3": 340
+, "Hyundai|Kona Electric": 338
+, "Leapmotor|B10": 329
+, "other": 10836
+});
