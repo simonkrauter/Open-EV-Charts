@@ -1872,3 +1872,46 @@ db.insert(db.countries.BR, "2026-10", db.dsTypes.ElectricCarsByModel, "https://w
 , "BAIC|other": 28
 , "other": 136
 });
+
+db.insert(db.countries.BR, "2026-11", db.dsTypes.AllCarsByBrand, "https://www.fenabrave.org.br/portal/files/2026_11_02.pdf",
+{ "Volkswagen": 40220
+, "Fiat": 29736
+, "Chevrolet": 24471
+, "BYD": 23375
+, "Hyundai": 16178
+, "Toyota": 11668
+, "GWM": 10159
+, "Jeep": 9701
+, "Honda": 8692
+, "Renault": 8400
+, "Nissan": 6385
+, "Omoda Jaecoo": 5911
+, "Chery": 4846
+, "Geely": 4201
+, "Citroën": 2464
+, "Leapmotor": 1981
+, "BMW": 970
+, "Peugeot": 927
+, "other": 9331
+});
+
+db.insert(db.countries.BR, "2026-11", db.dsTypes.ElectricCarsByModel, "https://www.fenabrave.org.br/portal/files/2026_11_02.pdf",
+{ "BYD|Seagull": 7963
+, "BYD|Dolphin": 4390
+, "Geely|EX2": 2589
+, "GWM|other": 2087
+, "Chevrolet|other": 1264
+, "Omoda Jaecoo|other": 1038
+, "MG|other": 692
+, "Aion|other": 658
+, "Leapmotor|other": 628
+, "Geely|other": 462
+, "BYD|other": 291
+, "Volvo|other": 208
+, "BMW|other": 75
+, "BAIC|other": 36
+, "Porsche|other": 28
+, "Volkswagen|other": 20
+, "Zeekr|other": 18
+, "other": 114
+});
