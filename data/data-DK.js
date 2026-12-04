@@ -5046,3 +5046,31 @@ db.insert(db.countries.DK, "2026-09", db.dsTypes.ElectricCarsByModel, "https://e
 , "Kia|PV5": 292
 , "other": 7682
 });
+
+db.insert(db.countries.DK, "2026-10", db.dsTypes.AllCarsTotal, "https://www.statistikbanken.dk/bil55",
+{ "other": 18901
+});
+
+db.insert(db.countries.DK, "2026-10", db.dsTypes.ElectricCarsByModel, "https://eu-evs.com/bestSellers/DK/Brands/Month/2026/10, https://www.statistikbanken.dk/bil51",
+{ "Volkswagen|ID. Buzz": 771
+, "Toyota|bZ4X": 652
+, "Volkswagen|ID.4": 647
+, "Audi|Q4 e-tron": 595
+, "Volkswagen|ID.3": 485
+, "Mercedes-Benz|GLB Electric": 453
+, "Volkswagen|ID. Polo": 441
+, "Volvo|EX40": 395
+, "Renault|5 E-Tech": 379
+, "BMW|iX3": 362
+, "Toyota|C-HR+": 358
+, "Citroën|ë-C3": 357
+, "Mercedes-Benz|GLC Electric": 339
+, "Zeekr|007": 321
+, "Škoda|Elroq": 305
+, "Škoda|Enyaq": 296
+, "BMW|iX1": 292
+, "Mercedes-Benz|CLA Electric": 286
+, "Toyota|Urban Cruiser Electric": 284
+, "Škoda|Epiq": 261
+, "other": 8394
+});
