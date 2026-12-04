@@ -8808,24 +8808,24 @@ db.insert(db.countries.SE, "2026-09", db.dsTypes.ElectricCarsByModel, "https://m
 , "Cupra|Tavascan": 70
 , "Škoda|Epiq": 67
 , "Xpeng|G9": 65
+, "Mercedes-Benz|C-Class Electric": 58
 , "Tesla|Model 3": 58
 , "Renault|4 E-Tech": 57
 , "Nissan|Leaf": 56
 , "BMW|i4": 45
 , "Subaru|Solterra": 45
-, "Hyundai|Kona Electric": 43
-, "Opel|Frontera Electric": 43
 , "Peugeot|other": 97
 , "Porsche|other": 84
+, "Opel|other": 83
 , "Kia|other": 79
 , "BMW|other": 77
 , "Volvo|other": 62
 , "Citroën|other": 58
+, "Hyundai|other": 53
 , "BYD|other": 47
 , "MG|other": 45
 , "Renault|other": 41
 , "Volkswagen|other": 41
-, "Opel|other": 40
 , "Mercedes-Benz|other": 39
 , "Cupra|other": 34
 , "Leapmotor|other": 32
@@ -8835,6 +8835,5 @@ db.insert(db.countries.SE, "2026-09", db.dsTypes.ElectricCarsByModel, "https://m
 , "Xpeng|other": 25
 , "Nissan|other": 13
 , "Zeekr|other": 11
-, "Hyundai|other": 10
-, "other": 342
+, "other": 284
 });
