@@ -8355,3 +8355,118 @@ db.insert(db.countries.FI, "2026-10", db.dsTypes.ElectricCarsByModel, "https://t
 , "Audi|other": 2
 , "other": 163
 });
+
+db.insert(db.countries.FI, "2026-11", db.dsTypes.AllCarsByBrand, "https://trafi2.stat.fi/PXWeb/pxweb/en/TraFi/TraFi__Ensirekisteroinnit/050_ensirek_tau_105.px/",
+{ "Toyota": 1343
+, "Škoda": 765
+, "Volkswagen": 721
+, "Tesla": 541
+, "Volvo": 470
+, "Kia": 405
+, "Audi": 378
+, "BMW": 376
+, "Mercedes-Benz": 345
+, "Ford": 303
+, "Cupra": 137
+, "Polestar": 104
+, "BYD": 99
+, "Nissan": 96
+, "Hyundai": 84
+, "Renault": 77
+, "MG": 70
+, "Peugeot": 69
+, "Seat": 53
+, "Dacia": 51
+, "Smart": 50
+, "Citroën": 46
+, "Mitsubishi": 46
+, "Opel": 42
+, "Porsche": 40
+, "Suzuki": 39
+, "Mazda": 38
+, "Xpeng": 35
+, "Aion": 19
+, "Mini": 18
+, "Subaru": 15
+, "Honda": 13
+, "Land Rover": 10
+, "Jeep": 4
+, "Fiat": 1
+, "other": 94
+});
+
+db.insert(db.countries.FI, "2026-11", db.dsTypes.ElectricCarsByModel, "https://trafi2.stat.fi/PXWeb/pxweb/en/TraFi/TraFi__Ensirekisteroinnit/050_ensirek_tau_105.px/",
+{ "Tesla|Model Y": 524
+, "Toyota|bZ4X": 471
+, "Audi|Q4 e-tron": 151
+, "Volvo|EX60": 127
+, "BMW|iX3": 117
+, "Audi|Q6 e-tron": 100
+, "Mercedes-Benz|GLB Electric": 99
+, "Mercedes-Benz|GLC Electric": 99
+, "Toyota|C-HR+": 98
+, "Ford|Explorer EV": 95
+, "Škoda|Enyaq": 92
+, "Volkswagen|ID.7": 88
+, "Volvo|EX30": 78
+, "BMW|i4": 71
+, "Polestar|4": 69
+, "Volkswagen|ID.4": 67
+, "Škoda|Elroq": 66
+, "Kia|EV3": 65
+, "Škoda|Epiq": 62
+, "Volvo|EX40": 59
+, "Ford|Capri EV": 57
+, "BMW|iX1": 55
+, "Mercedes-Benz|CLA Electric": 48
+, "MG|4 EV": 46
+, "Kia|EV5": 45
+, "Cupra|Raval": 42
+, "BYD|Atto 2/3 EV": 39
+, "BMW|i3 (2026)": 36
+, "Smart|Hashtag 5": 33
+, "Kia|EV2": 30
+, "Cupra|Born": 29
+, "Porsche|Cayenne Electric": 29
+, "Renault|5 E-Tech": 27
+, "Mercedes-Benz|C-Class Electric": 26
+, "Audi|A6 e-tron": 25
+, "BYD|Seal": 24
+, "BYD|Sealion 7": 24
+, "Škoda|Peaq": 24
+, "Cupra|Tavascan": 23
+, "Polestar|2": 23
+, "Volkswagen|ID.3": 23
+, "Volvo|EC40": 21
+, "Hyundai|Ioniq 5": 20
+, "Aion|V": 19
+, "Nissan|Leaf": 18
+, "Kia|PV5": 17
+, "Mini|Cooper SE": 17
+, "Renault|Scénic E-Tech": 17
+, "Tesla|Model 3": 17
+, "Xpeng|P7": 17
+, "Hyundai|other": 36
+, "Kia|other": 29
+, "Citroën|other": 20
+, "Peugeot|other": 20
+, "Volkswagen|other": 19
+, "Smart|other": 17
+, "BMW|other": 16
+, "Ford|other": 15
+, "MG|other": 15
+, "Mercedes-Benz|other": 15
+, "Nissan|other": 15
+, "Subaru|other": 15
+, "Volvo|other": 13
+, "Mazda|other": 12
+, "Opel|other": 12
+, "Polestar|other": 12
+, "Xpeng|other": 12
+, "Porsche|other": 10
+, "BYD|other": 8
+, "Toyota|other": 7
+, "Jeep|other": 2
+, "Renault|other": 2
+, "other": 190
+});
