@@ -2881,3 +2881,31 @@ db.insert(db.countries.PT, "2026-09", db.dsTypes.ElectricCarsByBrand, "https://e
 , "Mini": 136
 , "other": 1399
 });
+
+db.insert(db.countries.PT, "2026-10", db.dsTypes.AllCarsTotal, "https://www.acap.pt/pt/noticia/1412/mercado-de-ligeiros-de-passageiros-eletrificados-com-crescimento-de-177-por-cento-em-outubro-de-20()",
+{ "other": 16595
+});
+
+db.insert(db.countries.PT, "2026-10", db.dsTypes.ElectricCarsByBrand, "https://eu-evs.com/bestSellers/PT/Brands/Month/2026/10, https://www.acap.pt/pt/noticia/1412/mercado-de-ligeiros-de-passageiros-eletrificados-com-crescimento-de-177-por-cento-em-outubro-de-20()",
+{ "BMW": 623
+, "Volvo": 524
+, "Mercedes-Benz": 477
+, "Leapmotor": 394
+, "Volkswagen": 384
+, "BYD": 374
+, "Tesla": 332
+, "Cupra": 293
+, "Renault": 285
+, "Kia": 234
+, "Xpeng": 234
+, "Peugeot": 221
+, "MG": 195
+, "Citroën": 194
+, "Mini": 164
+, "Ford": 154
+, "Toyota": 152
+, "Hyundai": 144
+, "Audi": 140
+, "Škoda": 121
+, "other": 1813
+});
