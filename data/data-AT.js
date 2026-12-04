@@ -4801,3 +4801,60 @@ db.insert(db.countries.AT, "2026-09", db.dsTypes.ElectricCarsByModel, "https://w
 , "Hyundai|Ioniq 5": 197
 , "other": 5931
 });
+
+db.insert(db.countries.AT, "2026-10", db.dsTypes.AllCarsByBrand, "https://www.statistik.at/fileadmin/pages/77/DE2_NeuzulassungenFahrzeugeJaennerBisOktober2026.ods",
+{ "Volkswagen": 2854
+, "Škoda": 2311
+, "BMW": 1713
+, "BYD": 1352
+, "Audi": 1263
+, "Mercedes-Benz": 1167
+, "Toyota": 963
+, "Omoda Jaecoo": 947
+, "Cupra": 934
+, "Peugeot": 836
+, "Opel": 809
+, "Seat": 807
+, "Dacia": 760
+, "Leapmotor": 674
+, "Renault": 657
+, "Ford": 645
+, "Kia": 610
+, "Citroën": 570
+, "MG": 514
+, "Volvo": 469
+, "Mazda": 449
+, "Fiat": 391
+, "Hyundai": 383
+, "Chery": 370
+, "Suzuki": 285
+, "Xpeng": 170
+, "Mini": 167
+, "Tesla": 164
+, "Jeep": 118
+, "Porsche": 114
+, "Mitsubishi": 112
+, "Land Rover": 84
+, "Polestar": 78
+, "Honda": 74
+, "Nissan": 65
+, "Geely": 46
+, "Subaru": 42
+, "Smart": 39
+, "BAIC": 3
+, "other": 165
+});
+
+db.insert(db.countries.AT, "2026-10", db.dsTypes.ElectricCarsByModel, "https://www.statistik.at/fileadmin/pages/77/DE2_NeuzulassungenFahrzeugeJaennerBisOktober2026.ods",
+{ "BYD|Atto 2/3 EV": 372
+, "BMW|iX3": 349
+, "Opel|Frontera Electric": 316
+, "Cupra|Born": 313
+, "Leapmotor|B10": 291
+, "Škoda|Enyaq": 271
+, "Cupra|Raval": 243
+, "BMW|iX1": 215
+, "BYD|Sealion 7": 214
+, "Volkswagen|ID.4": 209
+, "other": 5641
+});
