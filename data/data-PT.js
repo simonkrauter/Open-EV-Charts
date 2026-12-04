@@ -2411,7 +2411,7 @@ db.insert(db.countries.PT, "2025-09", db.dsTypes.ElectricCarsByBrand, "https://e
 , "Leapmotor": 14
 , "Dongfeng": 13
 , "Mazda": 13
-, "Aion": 10
+, "GAC": 10
 , "other": 14
 });
 
@@ -2449,7 +2449,7 @@ db.insert(db.countries.PT, "2025-10", db.dsTypes.ElectricCarsByBrand, "https://e
 , "Jeep": 37
 , "Porsche": 37
 , "Polestar": 23
-, "Aion": 17
+, "GAC": 17
 , "Dongfeng": 13
 , "Deepal": 7
 , "Honda": 3
@@ -2489,7 +2489,7 @@ db.insert(db.countries.PT, "2025-11", db.dsTypes.ElectricCarsByBrand, "https://e
 , "Xpeng": 43
 , "Mazda": 41
 , "Polestar": 37
-, "Aion": 29
+, "GAC": 29
 , "Porsche": 28
 , "Nissan": 27
 , "Changan": 18
@@ -2535,7 +2535,7 @@ db.insert(db.countries.PT, "2025-12", db.dsTypes.ElectricCarsByBrand, "https://e
 , "Changan": 31
 , "Porsche": 22
 , "Nissan": 19
-, "Aion": 15
+, "GAC": 15
 , "Dongfeng": 9
 , "Omoda Jaecoo": 7
 , "Nio": 4
@@ -2578,7 +2578,7 @@ db.insert(db.countries.PT, "2026-01", db.dsTypes.ElectricCarsByBrand, "https://e
 , "Omoda Jaecoo": 26
 , "Cupra": 24
 , "Nissan": 23
-, "Aion": 17
+, "GAC": 17
 , "Mitsubishi": 17
 , "Dongfeng": 11
 , "Nio": 6
@@ -2623,7 +2623,7 @@ db.insert(db.countries.PT, "2026-02", db.dsTypes.ElectricCarsByBrand, "https://e
 , "Smart": 18
 , "Mitsubishi": 15
 , "Dongfeng": 14
-, "Aion": 12
+, "GAC": 12
 , "other": 17
 });
 
@@ -2663,7 +2663,7 @@ db.insert(db.countries.PT, "2026-03", db.dsTypes.ElectricCarsByBrand, "https://e
 , "Škoda": 48
 , "Mazda": 36
 , "Smart": 32
-, "Aion": 28
+, "GAC": 28
 , "Dongfeng": 15
 , "Mitsubishi": 14
 , "other": 23
@@ -2704,7 +2704,7 @@ db.insert(db.countries.PT, "2026-04", db.dsTypes.ElectricCarsByBrand, "https://e
 , "Nissan": 37
 , "Porsche": 36
 , "Omoda Jaecoo": 33
-, "Aion": 31
+, "GAC": 31
 , "Mazda": 28
 , "Mitsubishi": 10
 , "other": 19
@@ -2748,7 +2748,7 @@ db.insert(db.countries.PT, "2026-05", db.dsTypes.ElectricCarsByBrand, "https://e
 , "Mazda": 25
 , "Dongfeng": 12
 , "Mitsubishi": 9
-, "Aion": 8
+, "GAC": 8
 , "Nio": 8
 , "Suzuki": 5
 , "Zeekr": 4
@@ -2793,7 +2793,7 @@ db.insert(db.countries.PT, "2026-06", db.dsTypes.ElectricCarsByBrand, "https://e
 , "Dongfeng": 32
 , "Mazda": 32
 , "Mitsubishi": 14
-, "Aion": 11
+, "GAC": 11
 , "Nio": 9
 , "other": 15
 });

@@ -4283,7 +4283,7 @@ db.insert(db.countries.AT, "2025-12", db.dsTypes.AllCarsByBrand, "https://www.st
 , "Xpeng": 44
 , "Subaru": 37
 , "Omoda Jaecoo": 32
-, "Aion": 6
+, "GAC": 6
 , "Nio": 5
 , "BAIC": 3
 , "other": 220
@@ -4782,7 +4782,7 @@ db.insert(db.countries.AT, "2026-09", db.dsTypes.AllCarsByBrand, "https://www.st
 , "Land Rover": 107
 , "Porsche": 105
 , "Smart": 65
-, "Aion": 64
+, "GAC": 64
 , "Subaru": 40
 , "Geely": 17
 , "other": 214

@@ -1149,7 +1149,7 @@ db.insert(db.countries.BR, "2025-06", db.dsTypes.ElectricCarsByModel, "https://w
 , "BMW|other": 104
 , "Omoda Jaecoo|other": 99
 , "JAC|other": 70
-, "Aion|other": 64
+, "GAC|other": 64
 , "Mini|other": 39
 , "Zeekr|other": 35
 , "Porsche|other": 31
@@ -1189,7 +1189,7 @@ db.insert(db.countries.BR, "2025-07", db.dsTypes.ElectricCarsByModel, "https://w
 , "GWM|Ora 03": 191
 , "BYD|other": 1170
 , "Volvo|other": 329
-, "Aion|other": 271
+, "GAC|other": 271
 , "Renault|other": 182
 , "Omoda Jaecoo|other": 101
 , "BMW|other": 98
@@ -1235,7 +1235,7 @@ db.insert(db.countries.BR, "2025-08", db.dsTypes.ElectricCarsByModel, "https://w
 , "GWM|Ora 03": 320
 , "Chevrolet|other": 317
 , "BYD|other": 265
-, "Aion|other": 242
+, "GAC|other": 242
 , "Renault|other": 164
 , "Geely|other": 159
 , "Omoda Jaecoo|other": 85
@@ -1281,7 +1281,7 @@ db.insert(db.countries.BR, "2025-09", db.dsTypes.ElectricCarsByModel, "https://w
 , "Chevrolet|other": 421
 , "BYD|other": 288
 , "Geely|other": 196
-, "Aion|other": 194
+, "GAC|other": 194
 , "Omoda Jaecoo|other": 98
 , "Zeekr|other": 92
 , "BMW|other": 87
@@ -1327,7 +1327,7 @@ db.insert(db.countries.BR, "2025-10", db.dsTypes.ElectricCarsByModel, "https://w
 , "Chevrolet|other": 492
 , "BYD|other": 315
 , "Geely|other": 265
-, "Aion|other": 218
+, "GAC|other": 218
 , "Renault|other": 127
 , "Omoda Jaecoo|other": 83
 , "BMW|other": 71
@@ -1373,7 +1373,7 @@ db.insert(db.countries.BR, "2025-11", db.dsTypes.ElectricCarsByModel, "https://w
 , "Volvo|other": 350
 , "Chevrolet|other": 296
 , "Renault|other": 296
-, "Aion|other": 186
+, "GAC|other": 186
 , "Geely|other": 150
 , "BMW|other": 78
 , "Omoda Jaecoo|other": 67
@@ -1418,7 +1418,7 @@ db.insert(db.countries.BR, "2025-12", db.dsTypes.ElectricCarsByModel, "https://w
 , "BYD|other": 863
 , "Chevrolet|other": 613
 , "Volvo|other": 575
-, "Aion|other": 272
+, "GAC|other": 272
 , "Renault|other": 197
 , "Geely|other": 174
 , "MG|other": 89
@@ -1464,7 +1464,7 @@ db.insert(db.countries.BR, "2026-01", db.dsTypes.ElectricCarsByModel, "https://w
 , "BYD|other": 762
 , "Chevrolet|other": 396
 , "Volvo|other": 390
-, "Aion|other": 220
+, "GAC|other": 220
 , "Geely|other": 213
 , "MG|other": 103
 , "Renault|other": 90
@@ -1509,7 +1509,7 @@ db.insert(db.countries.BR, "2026-02", db.dsTypes.ElectricCarsByModel, "https://w
 , "Chevrolet|other": 443
 , "Geely|other": 422
 , "Volvo|other": 183
-, "Aion|other": 158
+, "GAC|other": 158
 , "MG|other": 114
 , "Omoda Jaecoo|other": 62
 , "Zeekr|other": 61
@@ -1557,7 +1557,7 @@ db.insert(db.countries.BR, "2026-03", db.dsTypes.ElectricCarsByModel, "https://w
 , "Volvo|other": 441
 , "MG|other": 300
 , "Geely|other": 218
-, "Aion|other": 208
+, "GAC|other": 208
 , "Zeekr|other": 79
 , "Omoda Jaecoo|other": 68
 , "Renault|other": 68
@@ -1600,7 +1600,7 @@ db.insert(db.countries.BR, "2026-04", db.dsTypes.ElectricCarsByModel, "https://w
 , "Chevrolet|Spark EUV": 1047
 , "BYD|other": 523
 , "Volvo|other": 419
-, "Aion|other": 360
+, "GAC|other": 360
 , "Leapmotor|other": 274
 , "MG|other": 235
 , "Chevrolet|other": 200
@@ -1650,7 +1650,7 @@ db.insert(db.countries.BR, "2026-05", db.dsTypes.ElectricCarsByModel, "https://w
 , "Geely|other": 246
 , "Leapmotor|other": 263
 , "MG|other": 187
-, "Aion|other": 185
+, "GAC|other": 185
 , "Omoda Jaecoo|other": 81
 , "Chevrolet|other": 68
 , "Zeekr|other": 49
@@ -1686,7 +1686,7 @@ db.insert(db.countries.BR, "2026-06", db.dsTypes.ElectricCarsByModel, "https://w
 , "BYD|Dolphin": 5512
 , "Geely|EX2": 4383
 , "GWM|Ora 03": 383
-, "Aion|other": 1058
+, "GAC|other": 1058
 , "Chevrolet|other": 871
 , "BYD|other": 730
 , "Leapmotor|other": 512
@@ -1727,13 +1727,13 @@ db.insert(db.countries.BR, "2026-07", db.dsTypes.ElectricCarsByModel, "https://w
 { "BYD|Seagull": 7265
 , "BYD|Dolphin": 6492
 , "Geely|EX2": 5898
-, "Aion|UT": 1064
+, "GAC|Aion UT": 1064
 , "GWM|other": 1035
 , "BYD|other": 1002
 , "Chevrolet|other": 592
 , "Leapmotor|other": 552
 , "MG|other": 499
-, "Aion|other": 352
+, "GAC|other": 352
 , "Geely|other": 324
 , "Volvo|other": 300
 , "Zeekr|other": 69
@@ -1770,13 +1770,13 @@ db.insert(db.countries.BR, "2026-08", db.dsTypes.ElectricCarsByModel, "https://w
 { "BYD|Seagull": 8299
 , "BYD|Dolphin": 6740
 , "Geely|EX2": 5804
-, "Aion|UT": 979
+, "GAC|Aion UT": 979
 , "GWM|other": 1286
 , "BYD|other": 1038
 , "MG|other": 646
 , "Chevrolet|other": 571
 , "Leapmotor|other": 416
-, "Aion|other": 385
+, "GAC|other": 385
 , "Geely|other": 374
 , "Volvo|other": 178
 , "Omoda Jaecoo|other": 115
@@ -1812,14 +1812,14 @@ db.insert(db.countries.BR, "2026-09", db.dsTypes.ElectricCarsByModel, "https://w
 { "BYD|Seagull": 9385
 , "BYD|Dolphin": 4132
 , "Geely|EX2": 2724
-, "Aion|UT": 1471
+, "GAC|Aion UT": 1471
 , "Chevrolet|other": 986
 , "BYD|other": 800
 , "MG|other": 556
 , "Leapmotor|other": 400
 , "Geely|other": 395
 , "GWM|other": 331
-, "Aion|other": 284
+, "GAC|other": 284
 , "Volvo|other": 212
 , "Omoda Jaecoo|other": 132
 , "Zeekr|other": 42
@@ -1858,7 +1858,7 @@ db.insert(db.countries.BR, "2026-10", db.dsTypes.ElectricCarsByModel, "https://w
 , "Geely|EX2": 1483
 , "GWM|other": 1636
 , "Chevrolet|other": 1037
-, "Aion|other": 966
+, "GAC|other": 966
 , "BYD|other": 587
 , "Leapmotor|other": 575
 , "MG|other": 444
@@ -1903,7 +1903,7 @@ db.insert(db.countries.BR, "2026-11", db.dsTypes.ElectricCarsByModel, "https://w
 , "Chevrolet|other": 1264
 , "Omoda Jaecoo|other": 1038
 , "MG|other": 692
-, "Aion|other": 658
+, "GAC|other": 658
 , "Leapmotor|other": 628
 , "Geely|other": 462
 , "BYD|other": 291

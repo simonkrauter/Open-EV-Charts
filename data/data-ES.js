@@ -9085,7 +9085,7 @@ db.insert(db.countries.ES, "2026-06", db.dsTypes.AllCarsByBrand, "https://www.dg
 , "Smart": 111
 , "GWM": 27
 , "Dongfeng": 19
-, "Aion": 15
+, "GAC": 15
 , "Zeekr": 14
 , "other": 5498
 });
@@ -9168,7 +9168,7 @@ db.insert(db.countries.ES, "2026-06", db.dsTypes.ElectricCarsByModel, "https://w
 , "Toyota|other": 19
 , "Volkswagen|other": 19
 , "Hyundai|other": 16
-, "Aion|other": 15
+, "GAC|other": 15
 , "Zeekr|other": 13
 , "Mercedes-Benz|other": 12
 , "other": 331
@@ -9216,7 +9216,7 @@ db.insert(db.countries.ES, "2026-07", db.dsTypes.AllCarsByBrand, "https://www.dg
 , "Smart": 51
 , "Polestar": 50
 , "Zeekr": 38
-, "Aion": 24
+, "GAC": 24
 , "Dongfeng": 14
 , "other": 4626
 });
@@ -9296,7 +9296,7 @@ db.insert(db.countries.ES, "2026-07", db.dsTypes.ElectricCarsByModel, "https://w
 , "Zeekr|other": 38
 , "Jeep|other": 30
 , "Dacia|other": 27
-, "Aion|other": 24
+, "GAC|other": 24
 , "Nissan|other": 17
 , "Dongfeng|other": 14
 , "Toyota|other": 12
@@ -9348,7 +9348,7 @@ db.insert(db.countries.ES, "2026-08", db.dsTypes.AllCarsByBrand, "https://www.dg
 , "Polestar": 46
 , "Dongfeng": 41
 , "Zeekr": 25
-, "Aion": 17
+, "GAC": 17
 , "other": 2993
 });
 
@@ -9431,7 +9431,7 @@ db.insert(db.countries.ES, "2026-08", db.dsTypes.ElectricCarsByModel, "https://w
 , "Zeekr|other": 24
 , "Dacia|other": 22
 , "Xpeng|other": 20
-, "Aion|other": 17
+, "GAC|other": 17
 , "Toyota|other": 9
 , "Dongfeng|other": 7
 , "other": 290
@@ -9480,7 +9480,7 @@ db.insert(db.countries.ES, "2026-09", db.dsTypes.AllCarsByBrand, "https://www.dg
 , "Zeekr": 69
 , "Subaru": 68
 , "Dongfeng": 52
-, "Aion": 27
+, "GAC": 27
 , "other": 4055
 });
 
@@ -9556,7 +9556,7 @@ db.insert(db.countries.ES, "2026-09", db.dsTypes.ElectricCarsByModel, "https://w
 , "Deepal|other": 36
 , "Jeep|other": 35
 , "Opel|other": 31
-, "Aion|other": 27
+, "GAC|other": 27
 , "Xpeng|other": 26
 , "Polestar|other": 24
 , "Dongfeng|other": 22
@@ -9608,7 +9608,7 @@ db.insert(db.countries.ES, "2026-10", db.dsTypes.AllCarsByBrand, "https://www.dg
 , "Smart": 53
 , "Dongfeng": 47
 , "Subaru": 44
-, "Aion": 28
+, "GAC": 28
 , "other": 3864
 });
 
@@ -9688,7 +9688,7 @@ db.insert(db.countries.ES, "2026-10", db.dsTypes.ElectricCarsByModel, "https://w
 , "Audi|other": 43
 , "BMW|other": 42
 , "Xpeng|other": 31
-, "Aion|other": 28
+, "GAC|other": 28
 , "Opel|other": 18
 , "MG|other": 16
 , "Dongfeng|other": 11

@@ -6016,7 +6016,7 @@ db.insert(db.countries.UK, "2026-05", db.dsTypes.AllCarsByBrand, "https://www.sm
 , "Smart": 165
 , "Xpeng": 81
 , "Subaru": 70
-, "Aion": 31
+, "GAC": 31
 , "other": 2649
 });
 
@@ -6143,7 +6143,7 @@ db.insert(db.countries.UK, "2026-06", db.dsTypes.AllCarsByBrand, "https://www.sm
 , "Smart": 254
 , "Xpeng": 245
 , "Subaru": 160
-, "Aion": 70
+, "GAC": 70
 , "Mitsubishi": 58
 , "other": 3541
 });
@@ -6270,7 +6270,7 @@ db.insert(db.countries.UK, "2026-07", db.dsTypes.AllCarsByBrand, "https://www.sm
 , "Changan": 369
 , "Smart": 209
 , "Xpeng": 163
-, "Aion": 139
+, "GAC": 139
 , "Subaru": 53
 , "Mitsubishi": 41
 , "other": 2093
@@ -6353,7 +6353,7 @@ db.insert(db.countries.UK, "2026-07", db.dsTypes.ElectricCarsByModel, "https://e
 , "Citroën|other": 168
 , "Fiat|other": 162
 , "Xpeng|other": 154
-, "Aion|other": 138
+, "GAC|other": 138
 , "Geely|other": 123
 , "Mazda|other": 114
 , "Suzuki|other": 105
@@ -6461,7 +6461,7 @@ db.insert(db.countries.UK, "2026-09", db.dsTypes.AllCarsByBrand, "https://www.sm
 , "Polestar": 2219
 , "Jeep": 1701
 , "Fiat": 1244
-, "Aion": 678
+, "GAC": 678
 , "Changan": 659
 , "Smart": 342
 , "Xpeng": 331
@@ -6529,7 +6529,7 @@ db.insert(db.countries.UK, "2026-10", db.dsTypes.AllCarsByBrand, "https://www.sm
 , "Polestar": 864
 , "Changan": 722
 , "Fiat": 411
-, "Aion": 385
+, "GAC": 385
 , "Xpeng": 330
 , "Tesla": 282
 , "Smart": 258

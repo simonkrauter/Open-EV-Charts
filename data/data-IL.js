@@ -2422,7 +2422,7 @@ db.insert(db.countries.IL, "2025-09", db.dsTypes.AllCarsByBrand, "https://www.ca
 , "Fiat": 78
 , "Nio": 72
 , "Honda": 43
-, "Aion": 34
+, "GAC": 34
 , "Land Rover": 34
 , "Jeep": 31
 , "Porsche": 15
@@ -2452,7 +2452,7 @@ db.insert(db.countries.IL, "2025-09", db.dsTypes.ElectricCarsByBrand, "https://w
 , "Mini": 48
 , "Kia": 41
 , "MG": 40
-, "Aion": 34
+, "GAC": 34
 , "Volvo": 14
 , "Omoda Jaecoo": 9
 , "Porsche": 6
@@ -2499,7 +2499,7 @@ db.insert(db.countries.IL, "2025-10", db.dsTypes.AllCarsByBrand, "https://www.ca
 , "Mercedes-Benz": 50
 , "Jeep": 43
 , "Mini": 31
-, "Aion": 30
+, "GAC": 30
 , "Fiat": 30
 , "Dongfeng": 22
 , "Tesla": 22
@@ -2523,7 +2523,7 @@ db.insert(db.countries.IL, "2025-10", db.dsTypes.ElectricCarsByBrand, "https://w
 , "Omoda Jaecoo": 113
 , "Kia": 85
 , "Nio": 65
-, "Aion": 30
+, "GAC": 30
 , "Dongfeng": 22
 , "Tesla": 22
 , "BMW": 20
@@ -2566,7 +2566,7 @@ db.insert(db.countries.IL, "2025-11", db.dsTypes.AllCarsByBrand, "https://www.ca
 , "Peugeot": 153
 , "Lynk & Co": 122
 , "BMW": 104
-, "Aion": 102
+, "GAC": 102
 , "Volvo": 99
 , "Audi": 93
 , "Cupra": 82
@@ -2595,7 +2595,7 @@ db.insert(db.countries.IL, "2025-11", db.dsTypes.ElectricCarsByBrand, "https://w
 , "BYD": 244
 , "Omoda Jaecoo": 236
 , "Zeekr": 205
-, "Aion": 102
+, "GAC": 102
 , "Kia": 71
 , "Cadillac": 31
 , "Dongfeng": 29
@@ -2649,7 +2649,7 @@ db.insert(db.countries.IL, "2025-12", db.dsTypes.AllCarsByBrand, "https://www.ca
 , "Isuzu": 40
 , "Mercedes-Benz": 37
 , "Volvo": 35
-, "Aion": 27
+, "GAC": 27
 , "Honda": 26
 , "Mazda": 25
 , "BMW": 23
@@ -2674,7 +2674,7 @@ db.insert(db.countries.IL, "2025-12", db.dsTypes.ElectricCarsByBrand, "https://w
 , "Xpeng": 101
 , "BYD": 65
 , "Omoda Jaecoo": 30
-, "Aion": 27
+, "GAC": 27
 , "Leapmotor": 13
 , "Kia": 12
 , "MG": 11
@@ -2724,7 +2724,7 @@ db.insert(db.countries.IL, "2026-01", db.dsTypes.AllCarsByBrand, "https://www.ca
 , "Volvo": 208
 , "Dongfeng": 196
 , "Cupra": 171
-, "Aion": 142
+, "GAC": 142
 , "Land Rover": 129
 , "Chevrolet": 126
 , "Jeep": 79
@@ -2749,7 +2749,7 @@ db.insert(db.countries.IL, "2026-01", db.dsTypes.ElectricCarsByBrand, "https://w
 , "Zeekr": 250
 , "Dongfeng": 196
 , "Omoda Jaecoo": 182
-, "Aion": 142
+, "GAC": 142
 , "MG": 84
 , "Leapmotor": 80
 , "Mercedes-Benz": 72
@@ -2798,7 +2798,7 @@ db.insert(db.countries.IL, "2026-02", db.dsTypes.AllCarsByBrand, "https://www.ca
 , "Renault": 147
 , "Seat": 135
 , "Isuzu": 132
-, "Aion": 128
+, "GAC": 128
 , "Lynk & Co": 125
 , "Tesla": 117
 , "Fiat": 107
@@ -2825,7 +2825,7 @@ db.insert(db.countries.IL, "2026-02", db.dsTypes.ElectricCarsByBrand, "https://w
 , "Geely": 236
 , "MG": 215
 , "Zeekr": 197
-, "Aion": 128
+, "GAC": 128
 , "Tesla": 117
 , "Cadillac": 76
 , "Leapmotor": 59
@@ -2880,7 +2880,7 @@ db.insert(db.countries.IL, "2026-03", db.dsTypes.AllCarsByBrand, "https://www.ca
 , "Isuzu": 89
 , "Volvo": 82
 , "Ford": 60
-, "Aion": 53
+, "GAC": 53
 , "Fiat": 50
 , "Seat": 43
 , "GWM": 41
@@ -2906,7 +2906,7 @@ db.insert(db.countries.IL, "2026-03", db.dsTypes.ElectricCarsByBrand, "https://w
 , "Kia": 75
 , "Leapmotor": 61
 , "Mercedes-Benz": 57
-, "Aion": 53
+, "GAC": 53
 , "Lynk & Co": 44
 , "GWM": 41
 , "Omoda Jaecoo": 31
@@ -2938,7 +2938,7 @@ db.insert(db.countries.IL, "2026-04", db.dsTypes.AllCarsByBrand, "https://www.ca
 , "Mitsubishi": 287
 , "Mercedes-Benz": 215
 , "Deepal": 214
-, "Aion": 197
+, "GAC": 197
 , "Citroën": 184
 , "Peugeot": 166
 , "Zeekr": 159
@@ -2977,7 +2977,7 @@ db.insert(db.countries.IL, "2026-04", db.dsTypes.ElectricCarsByBrand, "https://w
 , "Deepal": 214
 , "Geely": 209
 , "BYD": 200
-, "Aion": 197
+, "GAC": 197
 , "Zeekr": 159
 , "MG": 85
 , "Mercedes-Benz": 58
@@ -3015,7 +3015,7 @@ db.insert(db.countries.IL, "2026-05", db.dsTypes.AllCarsByBrand, "https://www.ca
 , "Nissan": 570
 , "BMW": 532
 , "Mitsubishi": 479
-, "Aion": 399
+, "GAC": 399
 , "Mazda": 363
 , "Zeekr": 300
 , "Lynk & Co": 280
@@ -3052,7 +3052,7 @@ db.insert(db.countries.IL, "2026-05", db.dsTypes.AllCarsByBrand, "https://www.ca
 db.insert(db.countries.IL, "2026-05", db.dsTypes.ElectricCarsByBrand, "https://www.car-importers.org.il/assets/files/196417804892951.pdf",
 { "Xpeng": 591
 , "Chery": 542
-, "Aion": 399
+, "GAC": 399
 , "BYD": 313
 , "Zeekr": 300
 , "Geely": 214
@@ -3109,7 +3109,7 @@ db.insert(db.countries.IL, "2026-06", db.dsTypes.AllCarsByBrand, "https://www.ca
 , "Peugeot": 205
 , "Zeekr": 188
 , "Leapmotor": 171
-, "Aion": 139
+, "GAC": 139
 , "Fiat": 131
 , "Audi": 128
 , "Volvo": 125
@@ -3138,7 +3138,7 @@ db.insert(db.countries.IL, "2026-06", db.dsTypes.ElectricCarsByBrand, "https://w
 , "Zeekr": 188
 , "Omoda Jaecoo": 176
 , "Hyundai": 157
-, "Aion": 139
+, "GAC": 139
 , "Kia": 136
 , "MG": 131
 , "Smart": 102
@@ -3195,7 +3195,7 @@ db.insert(db.countries.IL, "2026-07", db.dsTypes.AllCarsByBrand, "https://www.ca
 , "Fiat": 100
 , "Jeep": 88
 , "Honda": 70
-, "Aion": 61
+, "GAC": 61
 , "Mini": 33
 , "Land Rover": 31
 , "Chevrolet": 30
@@ -3218,7 +3218,7 @@ db.insert(db.countries.IL, "2026-07", db.dsTypes.ElectricCarsByBrand, "https://w
 , "Toyota": 75
 , "Leapmotor": 72
 , "Suzuki": 65
-, "Aion": 61
+, "GAC": 61
 , "BMW": 36
 , "Mercedes-Benz": 34
 , "Lynk & Co": 25
@@ -3267,7 +3267,7 @@ db.insert(db.countries.IL, "2026-08", db.dsTypes.AllCarsByBrand, "https://www.ca
 , "Honda": 138
 , "Volvo": 134
 , "Ford": 126
-, "Aion": 123
+, "GAC": 123
 , "Cupra": 123
 , "Audi": 120
 , "Dacia": 118
@@ -3290,7 +3290,7 @@ db.insert(db.countries.IL, "2026-08", db.dsTypes.ElectricCarsByBrand, "https://w
 , "MG": 264
 , "Geely": 247
 , "Deepal": 213
-, "Aion": 123
+, "GAC": 123
 , "Zeekr": 102
 , "Hyundai": 97
 , "Mini": 77
@@ -3336,7 +3336,7 @@ db.insert(db.countries.IL, "2026-09", db.dsTypes.AllCarsByBrand, "https://www.ca
 , "Mercedes-Benz": 186
 , "BMW": 167
 , "Peugeot": 163
-, "Aion": 152
+, "GAC": 152
 , "Dongfeng": 151
 , "Nissan": 135
 , "Audi": 134
@@ -3367,7 +3367,7 @@ db.insert(db.countries.IL, "2026-09", db.dsTypes.ElectricCarsByBrand, "https://w
 , "MG": 299
 , "Deepal": 186
 , "Geely": 178
-, "Aion": 152
+, "GAC": 152
 , "Zeekr": 126
 , "Lynk & Co": 96
 , "Kia": 67
@@ -3398,7 +3398,7 @@ db.insert(db.countries.IL, "2026-10", db.dsTypes.AllCarsByBrand, "https://www.ca
 , "Xpeng": 1209
 , "MG": 1100
 , "Geely": 887
-, "Aion": 498
+, "GAC": 498
 , "Deepal": 480
 , "Citroën": 408
 , "Renault": 397
@@ -3439,7 +3439,7 @@ db.insert(db.countries.IL, "2026-10", db.dsTypes.AllCarsByBrand, "https://www.ca
 db.insert(db.countries.IL, "2026-10", db.dsTypes.ElectricCarsByBrand, "https://www.car-importers.org.il/assets/files/14817937101921.pdf",
 { "Xpeng": 1209
 , "BYD": 595
-, "Aion": 498
+, "GAC": 498
 , "Geely": 278
 , "MG": 256
 , "Deepal": 203
@@ -3490,7 +3490,7 @@ db.insert(db.countries.IL, "2026-11", db.dsTypes.AllCarsByBrand, "https://www.ca
 , "Mitsubishi": 172
 , "Volkswagen": 172
 , "Leapmotor": 158
-, "Aion": 155
+, "GAC": 155
 , "Peugeot": 151
 , "Ford": 145
 , "Xpeng": 122
@@ -3519,7 +3519,7 @@ db.insert(db.countries.IL, "2026-11", db.dsTypes.ElectricCarsByBrand, "https://w
 , "Geely": 323
 , "Deepal": 277
 , "MG": 174
-, "Aion": 155
+, "GAC": 155
 , "Kia": 124
 , "Xpeng": 98
 , "Lynk & Co": 94

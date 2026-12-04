@@ -439,7 +439,7 @@ db.insert(db.countries.CN, "2019-09", db.dsTypes.ElectricCarsByModel, "https://e
 , "BAIC|EX-Series": 2877
 , "JAC|iEV E-Series": 225
 , "BAIC|EC-Series": 1352
-, "Aion|S": 4006
+, "GAC|Aion S": 4006
 , "Xpeng|G3": 2185
 , "other": 7261
 });
@@ -460,7 +460,7 @@ db.insert(db.countries.CN, "2019-10", db.dsTypes.ElectricCarsByModel, "https://e
 , "Tesla|Model 3": 500
 , "Changan|Eado EV": 917
 , "BAIC|EX-Series": 42
-, "Aion|S": 4217
+, "GAC|Aion S": 4217
 , "JAC|iEV E-Series": 120
 , "BAIC|EC-Series": 926
 , "Xpeng|G3": 505
@@ -474,7 +474,7 @@ db.insert(db.countries.CN, "2019-11", db.dsTypes.AllCarsTotal, "https://ev-sales
 db.insert(db.countries.CN, "2019-11", db.dsTypes.ElectricCarsByModel, "https://ev-sales.blogspot.com/2019/12/china-november-2019-updated.html",
 { "Baojun|E-Series": 9809
 , "BAIC|EU-Series": 6258
-, "Aion|S": 5538
+, "GAC|Aion S": 5538
 , "Tesla|Model 3": 4658
 , "BYD|Yuan EV": 2399
 , "Geely|Emgrand EV": 2104
@@ -498,7 +498,7 @@ db.insert(db.countries.CN, "2019-12", db.dsTypes.ElectricCarsByModel, "https://e
 , "BYD|Yuan EV": 1434
 , "Baojun|E-Series": 8352
 , "Chery|eQ": 5510
-, "Aion|S": 8460
+, "GAC|Aion S": 8460
 , "MG|5 EV": 5457
 , "Tesla|Model 3": 4800
 , "BYD|e5": 589
@@ -519,7 +519,7 @@ db.insert(db.countries.CN, "2020-01", db.dsTypes.AllCarsTotal, "https://ev-sales
 db.insert(db.countries.CN, "2020-01", db.dsTypes.ElectricCarsByModel, "https://ev-sales.blogspot.com/2020/02/china-january-2020.html",
 { "Tesla|Model 3": 3183
 , "MG|5 EV": 3068
-, "Aion|S": 2648
+, "GAC|Aion S": 2648
 , "BAIC|EU-Series": 1966
 , "BYD|Qin EV": 1690
 , "Nio|ES6": 1493
@@ -537,7 +537,7 @@ db.insert(db.countries.CN, "2020-02", db.dsTypes.AllCarsTotal, "https://ev-sales
 
 db.insert(db.countries.CN, "2020-02", db.dsTypes.ElectricCarsByModel, "https://ev-sales.blogspot.com/2020/03/china-february-2020.html",
 { "Tesla|Model 3": 2284
-, "Aion|S": 1433
+, "GAC|Aion S": 1433
 , "MG|5 EV": 277
 , "BYD|Qin EV": 1477
 , "BAIC|EU-Series": 979
@@ -560,7 +560,7 @@ db.insert(db.countries.CN, "2020-03", db.dsTypes.ElectricCarsByModel, "https://e
 { "Tesla|Model 3": 11280
 , "BYD|Qin EV": 5271
 , "BAIC|EU-Series": 4450
-, "Aion|S": 2957
+, "GAC|Aion S": 2957
 , "MG|ZS EV": 2531
 , "MG|5 EV": 804
 , "BYD|Yuan EV": 2009
@@ -580,7 +580,7 @@ db.insert(db.countries.CN, "2020-04", db.dsTypes.AllCarsTotal, "https://ev-sales
 db.insert(db.countries.CN, "2020-04", db.dsTypes.ElectricCarsByModel, "https://ev-sales.blogspot.com/2020/05/china-april-2020.html",
 { "Tesla|Model 3": 4312
 , "BYD|Qin EV": 5096
-, "Aion|S": 3586
+, "GAC|Aion S": 3586
 , "BAIC|EU-Series": 482
 , "Nio|ES6": 2907
 , "Baojun|E-Series": 2042
@@ -601,7 +601,7 @@ db.insert(db.countries.CN, "2020-05", db.dsTypes.AllCarsTotal, "https://ev-sales
 db.insert(db.countries.CN, "2020-05", db.dsTypes.ElectricCarsByModel, "https://ev-sales.blogspot.com/2020/06/china-may-2020.html",
 { "Tesla|Model 3": 11468
 , "BYD|Qin EV": 3201
-, "Aion|S": 3892
+, "GAC|Aion S": 3892
 , "BAIC|EU-Series": 1506
 , "Nio|ES6": 2685
 , "Baojun|E-Series": 2447
@@ -622,7 +622,7 @@ db.insert(db.countries.CN, "2020-06", db.dsTypes.AllCarsTotal, "https://ev-sales
 db.insert(db.countries.CN, "2020-06", db.dsTypes.ElectricCarsByModel, "https://ev-sales.blogspot.com/2020/07/china-june-2020.html",
 { "Tesla|Model 3": 15023
 , "BYD|Qin EV": 4303
-, "Aion|S": 3695
+, "GAC|Aion S": 3695
 , "Baojun|E-Series": 5875
 , "BAIC|EU-Series": 2339
 , "Nio|ES6": 2476
@@ -643,7 +643,7 @@ db.insert(db.countries.CN, "2020-07", db.dsTypes.AllCarsTotal, "https://ev-sales
 db.insert(db.countries.CN, "2020-07", db.dsTypes.ElectricCarsByModel, "https://ev-sales.blogspot.com/2020/08/china-july-2020.html",
 { "Tesla|Model 3": 11575
 , "BYD|Qin EV": 3400
-, "Aion|S": 3685
+, "GAC|Aion S": 3685
 , "Baojun|E-Series": 3416
 , "Nio|ES6": 2610
 , "BAIC|EU-Series": 1251
@@ -665,7 +665,7 @@ db.insert(db.countries.CN, "2020-08", db.dsTypes.AllCarsTotal, "https://ev-sales
 db.insert(db.countries.CN, "2020-08", db.dsTypes.ElectricCarsByModel, "https://ev-sales.blogspot.com/2020/09/china-august-2020.html",
 { "Tesla|Model 3": 11811
 , "Wuling|Hongguang Mini EV": 9150
-, "Aion|S": 4071
+, "GAC|Aion S": 4071
 , "GWM|Ora R1": 3748
 , "Baojun|E-Series": 3312
 , "Chery|eQ": 3307
@@ -687,7 +687,7 @@ db.insert(db.countries.CN, "2020-09", db.dsTypes.ElectricCarsByModel, "https://e
 { "Wuling|Hongguang Mini EV": 14495
 , "Tesla|Model 3": 11329
 , "GWM|Ora R1": 5141
-, "Aion|S": 4548
+, "GAC|Aion S": 4548
 , "Baojun|E-Series": 4236
 , "Chery|eQ": 3823
 , "BYD|Han EV": 3624
@@ -696,7 +696,7 @@ db.insert(db.countries.CN, "2020-09", db.dsTypes.ElectricCarsByModel, "https://e
 , "MG|ZS EV": 2793
 , "Xpeng|P7": 2573
 , "BAIC|EU-Series": 2195
-, "Aion|V": 2183
+, "GAC|Aion V": 2183
 , "BYD|e2": 2113
 , "Changan|Eado EV": 2107
 , "other": 30678
@@ -713,13 +713,13 @@ db.insert(db.countries.CN, "2020-10", db.dsTypes.ElectricCarsByModel, "https://e
 , "Baojun|E-Series": 5949
 , "BYD|Han EV": 5055
 , "Chery|eQ": 4745
-, "Aion|S": 4630
+, "GAC|Aion S": 4630
 , "MG|ZS EV": 3796
 , "BYD|Qin EV": 3526
 , "Nio|ES6": 2695
 , "BYD|e2": 2598
 , "Xpeng|P7": 2104
-, "Aion|V": 2006
+, "GAC|Aion V": 2006
 , "other": 31330
 });
 
@@ -734,7 +734,7 @@ db.insert(db.countries.CN, "2020-11", db.dsTypes.ElectricCarsByModel, "https://e
 , "BYD|Han EV": 7842
 , "Baojun|E-Series": 7824
 , "Chery|eQ": 6456
-, "Aion|S": 5084
+, "GAC|Aion S": 5084
 , "BAIC|EU-Series": 4408
 , "BYD|Qin EV": 4081
 , "MG|ZS EV": 3922
@@ -756,7 +756,7 @@ db.insert(db.countries.CN, "2020-12", db.dsTypes.ElectricCarsByModel, "https://e
 , "BYD|Han EV": 9007
 , "Baojun|E-Series": 8992
 , "Chery|eQ": 7074
-, "Aion|S": 5397
+, "GAC|Aion S": 5397
 , "MG|ZS EV": 4303
 , "BYD|Qin EV": 3713
 , "Xpeng|P7": 3691
@@ -775,7 +775,7 @@ db.insert(db.countries.CN, "2021-01", db.dsTypes.ElectricCarsByModel, "https://e
 { "Wuling|Hongguang Mini EV": 36762
 , "Tesla|Model 3": 13843
 , "BYD|Han EV": 9298
-, "Aion|S": 6092
+, "GAC|Aion S": 6092
 , "GWM|Ora Black Cat": 6090
 , "Chery|eQ": 5772
 , "Xpeng|P7": 3710
@@ -799,7 +799,7 @@ db.insert(db.countries.CN, "2021-02", db.dsTypes.ElectricCarsByModel, "https://e
 , "GWM|Ora Black Cat": 4561
 , "BYD|Han EV": 4100
 , "Changan|Benni EV": 3274
-, "Aion|S": 2724
+, "GAC|Aion S": 2724
 , "Nio|ES6": 2252
 , "Nio|EC6": 2038
 , "Nio|ES8": 1600
@@ -821,7 +821,7 @@ db.insert(db.countries.CN, "2021-03", db.dsTypes.ElectricCarsByModel, "https://e
 , "Tesla|Model Y": 10151
 , "GWM|Ora Black Cat": 8527
 , "BYD|Han EV": 7956
-, "Aion|S": 5738
+, "GAC|Aion S": 5738
 , "Chery|eQ": 4708
 , "Changan|Benni EV": 4076
 , "BMW|iX3": 3519
@@ -841,7 +841,7 @@ db.insert(db.countries.CN, "2021-04", db.dsTypes.ElectricCarsByModel, "https://e
 , "Tesla|Model 3": 6264
 , "BYD|Han EV": 5746
 , "Tesla|Model Y": 5407
-, "Aion|S": 5077
+, "GAC|Aion S": 5077
 , "Chery|eQ": 4917
 , "GWM|Ora Black Cat": 4613
 , "Changan|Benni EV": 3828
@@ -864,7 +864,7 @@ db.insert(db.countries.CN, "2021-05", db.dsTypes.ElectricCarsByModel, "https://w
 , "Changan|Benni EV": 8371
 , "BYD|Han EV": 5763
 , "Chery|eQ": 4931
-, "Aion|S": 4905
+, "GAC|Aion S": 4905
 , "Xpeng|P7": 3797
 , "BYD|e2": 3195
 , "Nio|ES6": 3019
@@ -881,7 +881,7 @@ db.insert(db.countries.CN, "2021-06", db.dsTypes.ElectricCarsByModel, "https://w
 , "Tesla|Model Y": 11623
 , "GWM|Ora Black Cat": 6508
 , "Changan|Benni EV": 6358
-, "Aion|S": 5916
+, "GAC|Aion S": 5916
 , "BYD|Han EV": 5802
 , "Chery|eQ": 5417
 , "Xpeng|P7": 4730
@@ -901,7 +901,7 @@ db.insert(db.countries.CN, "2021-07", db.dsTypes.ElectricCarsByModel, "https://w
 , "Tesla|Model 3": 6601
 , "Xpeng|P7": 6054
 , "BYD|Han EV": 5592
-, "Aion|S": 5502
+, "GAC|Aion S": 5502
 , "BYD|Qin EV": 5342
 , "Chery|eQ": 5065
 , "Volkswagen|ID.4": 3867
@@ -923,10 +923,10 @@ db.insert(db.countries.CN, "2021-08", db.dsTypes.ElectricCarsByModel, "https://w
 , "Xpeng|P7": 6165
 , "BYD|Han EV": 6198
 , "Chery|eQ": 5375
-, "Aion|S": 5238
+, "GAC|Aion S": 5238
 , "BYD|Yuan EV": 4782
 , "Volkswagen|ID.4": 4679
-, "Aion|Y": 4124
+, "GAC|Aion Y": 4124
 , "GWM|Ora 03": 4005
 , "Volkswagen|ID.6": 2276
 , "other": 128582
@@ -943,7 +943,7 @@ db.insert(db.countries.CN, "2021-09", db.dsTypes.ElectricCarsByModel, "https://w
 , "BYD|Qin EV": 8396
 , "Changan|Benni EV": 7968
 , "BYD|Han EV": 7796
-, "Aion|S": 7679
+, "GAC|Aion S": 7679
 , "Xpeng|P7": 7512
 , "Volkswagen|ID.4": 7047
 , "Chery|eQ": 7033
@@ -966,7 +966,7 @@ db.insert(db.countries.CN, "2021-10", db.dsTypes.ElectricCarsByModel, "https://w
 , "Tesla|Model Y": 13303
 , "BYD|Qin EV": 8405
 , "BYD|Han EV": 8287
-, "Aion|S": 8020
+, "GAC|Aion S": 8020
 , "GWM|Ora 03": 7845
 , "Volkswagen|ID.4": 7430
 , "Chery|eQ": 6850
@@ -993,7 +993,7 @@ db.insert(db.countries.CN, "2021-11", db.dsTypes.ElectricCarsByModel, "https://w
 , "GWM|Ora 03": 8429
 , "Chery|eQ": 8362
 , "Volkswagen|ID.4": 8316
-, "Aion|S": 7884
+, "GAC|Aion S": 7884
 , "Xpeng|P7": 7839
 , "BYD|Yuan EV": 6489
 , "Changan|Benni EV": 6440
@@ -1026,8 +1026,8 @@ db.insert(db.countries.CN, "2021-12", db.dsTypes.ElectricCarsByModel, "https://w
 , "GWM|Ora Black Cat": 8056
 , "Xpeng|P7": 7459
 , "BYD|Qin EV": 7001
-, "Aion|S": 6409
-, "Aion|Y": 6020
+, "GAC|Aion S": 6409
+, "GAC|Aion Y": 6020
 , "Zeekr|001": 3796
 , "other": 70092
 });
@@ -1046,10 +1046,10 @@ db.insert(db.countries.CN, "2022-01", db.dsTypes.ElectricCarsByModel, "https://w
 , "Chery|eQ1": 9412
 , "GWM|Ora 03": 9020
 , "BYD|Qin EV": 7086
-, "Aion|S": 7049
+, "GAC|Aion S": 7049
 , "Xpeng|P7": 6707
 , "BYD|Yuan Pro": 6596
-, "Aion|Y": 6415
+, "GAC|Aion Y": 6415
 , "Volkswagen|ID.4": 6294
 , "Nio|ES6": 5247
 , "BYD|Atto 3": 2000
@@ -1093,11 +1093,11 @@ db.insert(db.countries.CN, "2022-03", db.dsTypes.ElectricCarsByModel, "https://w
 , "BYD|Dolphin": 10501
 , "BYD|Han EV": 10178
 , "BYD|Atto 3": 10025
-, "Aion|Y": 9501
+, "GAC|Aion Y": 9501
 , "Xpeng|P7": 9183
 , "BYD|Qin EV": 8692
 , "Chery|eQ1": 8240
-, "Aion|S": 6798
+, "GAC|Aion S": 6798
 , "GWM|Ora Black Cat": 6612
 , "GWM|Ora 03": 6342
 , "other": 149516
@@ -1116,7 +1116,7 @@ db.insert(db.countries.CN, "2022-04", db.dsTypes.ElectricCarsByModel, "https://w
 , "Chery|QQ Ice Cream": 7078
 , "Changan|Benni EV": 6692
 , "Chery|eQ1": 6086
-, "Aion|Y": 5261
+, "GAC|Aion Y": 5261
 , "BYD|Yuan Pro": 5068
 , "BYD|Song EV": 4927
 , "Xpeng|P7": 3713
@@ -1131,11 +1131,11 @@ db.insert(db.countries.CN, "2022-05", db.dsTypes.AllCarsTotal, "https://web.arch
 db.insert(db.countries.CN, "2022-05", db.dsTypes.ElectricCarsByModel, "https://web.archive.org/web/20220624064259/https://cleantechnica.com/2022/06/24/china-electric-car-market-31-market-share-in-may/",
 { "Wuling|Hongguang Mini EV": 34037
 , "BYD|Atto 3": 11500
-, "Aion|S": 10503
+, "GAC|Aion S": 10503
 , "Chery|eQ1": 9754
 , "Chery|QQ Ice Cream": 9243
 , "Changan|Benni EV": 8485
-, "Aion|Y": 8289
+, "GAC|Aion Y": 8289
 , "BYD|Dolphin": 9430
 , "Tesla|Model Y": 5875
 , "Volkswagen|ID.4": 5661
@@ -1154,13 +1154,13 @@ db.insert(db.countries.CN, "2022-06", db.dsTypes.ElectricCarsByModel, "https://w
 , "Wuling|Hongguang Mini EV": 46249
 , "Tesla|Model 3": 25788
 , "BYD|Atto 3": 16704
-, "Aion|Y": 11801
+, "GAC|Aion Y": 11801
 , "Volkswagen|ID.4": 10711
 , "BYD|Dolphin": 10376
 , "Changan|Benni EV": 10161
 , "Chery|eQ1": 9692
 , "Chery|QQ Ice Cream": 9663
-, "Aion|S": 8903
+, "GAC|Aion S": 8903
 , "GWM|Ora 03": 8275
 , "Xpeng|P7": 8045
 , "Xpeng|P5": 5598
@@ -1177,13 +1177,13 @@ db.insert(db.countries.CN, "2022-07", db.dsTypes.ElectricCarsByModel, "https://w
 { "Wuling|Hongguang Mini EV": 37128
 , "BYD|Dolphin": 20493
 , "BYD|Atto 3": 19239
-, "Aion|Y": 12530
+, "GAC|Aion Y": 12530
 , "Volkswagen|ID.4": 11414
 , "Chery|eQ1": 11202
 , "Chery|QQ Ice Cream": 9381
 , "Changan|Benni EV": 8726
 , "Tesla|Model Y": 7640
-, "Aion|S": 6864
+, "GAC|Aion S": 6864
 , "GWM|Ora 03": 8519
 , "Xpeng|P7": 6397
 , "Geometry|G6": 5286
@@ -1203,8 +1203,8 @@ db.insert(db.countries.CN, "2022-08", db.dsTypes.ElectricCarsByModel, "https://w
 , "Tesla|Model Y": 31796
 , "BYD|Dolphin": 23469
 , "BYD|Atto 3": 18006
-, "Aion|S": 11683
-, "Aion|Y": 11012
+, "GAC|Aion S": 11683
+, "GAC|Aion Y": 11012
 , "Chery|eQ1": 10037
 , "Volkswagen|ID.4": 9519
 , "Chery|QQ Ice Cream": 8616
@@ -1224,8 +1224,8 @@ db.insert(db.countries.CN, "2022-09", db.dsTypes.ElectricCarsByModel, "https://w
 , "Tesla|Model 3": 30919
 , "BYD|Dolphin": 24956
 , "BYD|Atto 3": 23069
-, "Aion|S": 13522
-, "Aion|Y": 13408
+, "GAC|Aion S": 13522
+, "GAC|Aion Y": 13408
 , "Changan|Lumin": 10010
 , "Chery|eQ1": 9288
 , "Chery|QQ Ice Cream": 8650
@@ -1243,9 +1243,9 @@ db.insert(db.countries.CN, "2022-10", db.dsTypes.ElectricCarsByModel, "https://w
 { "Wuling|Hongguang Mini EV": 41255
 , "BYD|Atto 3": 26648
 , "BYD|Dolphin": 25240
-, "Aion|S": 14507
+, "GAC|Aion S": 14507
 , "Tesla|Model Y": 14391
-, "Aion|Y": 14391
+, "GAC|Aion Y": 14391
 , "Changan|Lumin": 12009
 , "BYD|Seal": 11267
 , "Zeekr|001": 10119
@@ -1265,8 +1265,8 @@ db.insert(db.countries.CN, "2022-11", db.dsTypes.ElectricCarsByModel, "https://w
 , "BYD|Dolphin": 26029
 , "BYD|Atto 3": 26004
 , "BYD|Seal": 15356
-, "Aion|S": 15323
-, "Aion|Y": 11560
+, "GAC|Aion S": 15323
+, "GAC|Aion Y": 11560
 , "Changan|Lumin": 11020
 , "Zeekr|001": 11011
 , "Tesla|Model 3": 10069
@@ -1285,8 +1285,8 @@ db.insert(db.countries.CN, "2022-12", db.dsTypes.ElectricCarsByModel, "https://c
 , "BYD|Dolphin": 36074
 , "BYD|Atto 3": 22599
 , "BYD|Seal": 15378
-, "Aion|Y": 14311
-, "Aion|S": 13832
+, "GAC|Aion Y": 14311
+, "GAC|Aion S": 13832
 , "Changan|Lumin": 13757
 , "Tesla|Model 3": 12539
 , "Zeekr|001": 11337
@@ -1309,8 +1309,8 @@ db.insert(db.countries.CN, "2023-01", db.dsTypes.ElectricCarsByModel, "https://c
 , "Tesla|Model 3": 12569
 , "BYD|Seal": 6618
 , "Nio|ET5": 5795
-, "Aion|S": 5091
-, "Aion|Y": 4792
+, "GAC|Aion S": 5091
+, "GAC|Aion Y": 4792
 , "Changan|Lumin": 4711
 , "Changan|Benni EV": 4683
 , "BMW|i3 (2022)": 3624
@@ -1327,8 +1327,8 @@ db.insert(db.countries.CN, "2023-02", db.dsTypes.ElectricCarsByModel, "https://c
 , "Tesla|Model Y": 25526
 , "BYD|Dolphin": 22682
 , "BYD|Atto 3": 20279
-, "Aion|S": 16827
-, "Aion|Y": 12996
+, "GAC|Aion S": 16827
+, "GAC|Aion Y": 12996
 , "Changan|Lumin": 9105
 , "BYD|Qin EV": 8434
 , "Tesla|Model 3": 8397
@@ -1352,10 +1352,10 @@ db.insert(db.countries.CN, "2023-03", db.dsTypes.ElectricCarsByModel, "https://c
 , "BYD|Song EV": 40114
 , "BYD|Atto 3": 27907
 , "BYD|Dolphin": 27687
-, "Aion|S": 26392
+, "GAC|Aion S": 26392
 , "Wuling|Hongguang Mini EV": 23159
 , "Tesla|Model 3": 21726
-, "Aion|Y": 13267
+, "GAC|Aion Y": 13267
 , "Geely|Panda Mini EV": 10550
 , "Changan|Lumin": 10217
 , "BAIC|EU-Series": 8135
@@ -1374,8 +1374,8 @@ db.insert(db.countries.CN, "2023-04", db.dsTypes.ElectricCarsByModel, "https://c
 { "BYD|Dolphin": 29961
 , "BYD|Atto 3": 28931
 , "Tesla|Model Y": 26760
-, "Aion|Y": 21065
-, "Aion|S": 19569
+, "GAC|Aion Y": 21065
+, "GAC|Aion S": 19569
 , "Wuling|Hongguang Mini EV": 18086
 , "Wuling|Bingo": 15011
 , "BYD|Han EV": 7756
@@ -1402,10 +1402,10 @@ db.insert(db.countries.CN, "2023-05", db.dsTypes.ElectricCarsByModel, "https://w
 , "Tesla|Model Y": 31054
 , "BYD|Dolphin": 30441
 , "BYD|Atto 3": 26072
-, "Aion|S": 25233
+, "GAC|Aion S": 25233
 , "Wuling|Hongguang Mini EV": 20346
 , "BYD|Han EV": 20158
-, "Aion|Y": 19306
+, "GAC|Aion Y": 19306
 , "BYD|Seagull": 14300
 , "Wuling|Bingo": 14164
 , "Tesla|Model 3": 11454
@@ -1424,8 +1424,8 @@ db.insert(db.countries.CN, "2023-06", db.dsTypes.ElectricCarsByModel, "https://c
 , "BYD|Atto 3": 30012
 , "BYD|Dolphin": 26408
 , "Tesla|Model 3": 22741
-, "Aion|S": 22487
-, "Aion|Y": 20583
+, "GAC|Aion S": 22487
+, "GAC|Aion Y": 20583
 , "Wuling|Bingo": 19740
 , "BYD|Seagull": 16560
 , "Wuling|Hongguang Mini EV": 13763
@@ -1448,10 +1448,10 @@ db.insert(db.countries.CN, "2023-07", db.dsTypes.ElectricCarsByModel, "https://c
 , "BYD|Seagull": 28001
 , "Tesla|Model Y": 24351
 , "BYD|Atto 3": 23614
-, "Aion|S": 22437
+, "GAC|Aion S": 22437
 , "Wuling|Bingo": 19782
 , "Wuling|Hongguang Mini EV": 15485
-, "Aion|Y": 15404
+, "GAC|Aion Y": 15404
 , "Changan|Lumin": 15262
 , "BYD|Qin EV": 11455
 , "BYD|Han EV": 11634
@@ -1469,9 +1469,9 @@ db.insert(db.countries.CN, "2023-08", db.dsTypes.ElectricCarsByModel, "https://c
 { "Tesla|Model Y": 51117
 , "BYD|Seagull": 34841
 , "BYD|Dolphin": 31096
-, "Aion|Y": 26713
+, "GAC|Aion Y": 26713
 , "BYD|Atto 3": 24272
-, "Aion|S": 22648
+, "GAC|Aion S": 22648
 , "Wuling|Hongguang Mini EV": 15858
 , "Wuling|Bingo": 13892
 , "Tesla|Model 3": 13577
@@ -1494,9 +1494,9 @@ db.insert(db.countries.CN, "2023-09", db.dsTypes.ElectricCarsByModel, "https://c
 { "Tesla|Model Y": 41428
 , "BYD|Seagull": 35011
 , "BYD|Atto 3": 28727
-, "Aion|Y": 26969
+, "GAC|Aion Y": 26969
 , "BYD|Dolphin": 24282
-, "Aion|S": 21546
+, "GAC|Aion S": 21546
 , "Wuling|Bingo": 19606
 , "Wuling|Hongguang Mini EV": 16146
 , "Changan|Lumin": 14146
@@ -1521,14 +1521,14 @@ db.insert(db.countries.CN, "2023-10", db.dsTypes.ElectricCarsByModel, "https://c
 { "BYD|Atto 3": 40019
 , "BYD|Seagull": 37836
 , "BYD|Dolphin": 28353
-, "Aion|Y": 27132
+, "GAC|Aion Y": 27132
 , "Tesla|Model Y": 26353
 , "Wuling|Bingo": 23744
 , "Wuling|Hongguang Mini EV": 20337
 , "Changan|Lumin": 15533
 , "Geely|Panda Mini EV": 13052
 , "Volkswagen|ID.3": 11812
-, "Aion|S": 11730
+, "GAC|Aion S": 11730
 , "BYD|Song EV": 10982
 , "BYD|Qin EV": 9383
 , "BYD|Han EV": 9290
@@ -1551,13 +1551,13 @@ db.insert(db.countries.CN, "2023-11", db.dsTypes.ElectricCarsByModel, "https://c
 , "BYD|Atto 3": 25761
 , "Wuling|Bingo": 24024
 , "Wuling|Hongguang Mini EV": 22985
-, "Aion|Y": 22355
+, "GAC|Aion Y": 22355
 , "Tesla|Model 3": 15627
 , "Geely|Panda Mini EV": 15188
 , "Changan|Lumin": 14923
 , "Volkswagen|ID.3": 12040
 , "BYD|Qin EV": 11900
-, "Aion|S": 11728
+, "GAC|Aion S": 11728
 , "BYD|Song EV": 11079
 , "Xpeng|G6": 8613
 , "BYD|Han EV": 7343
@@ -1578,9 +1578,9 @@ db.insert(db.countries.CN, "2023-12", db.dsTypes.ElectricCarsByModel, "https://c
 , "Wuling|Bingo": 27458
 , "BYD|Dolphin": 26814
 , "Wuling|Hongguang Mini EV": 25015
-, "Aion|Y": 22678
+, "GAC|Aion Y": 22678
 , "Tesla|Model 3": 15750
-, "Aion|S": 15216
+, "GAC|Aion S": 15216
 , "BYD|Song EV": 14011
 , "Volkswagen|ID.3": 13201
 , "BAIC|EU-Series": 12811
@@ -1606,9 +1606,9 @@ db.insert(db.countries.CN, "2024-01", db.dsTypes.ElectricCarsByModel, "https://c
 , "Wuling|Hongguang Mini EV": 15520
 , "Wuling|Bingo": 11746
 , "Geely|Panda Mini EV": 11092
-, "Aion|Y": 10079
+, "GAC|Aion Y": 10079
 , "Tesla|Model 3": 9969
-, "Aion|S": 9534
+, "GAC|Aion S": 9534
 , "BYD|Song EV": 6562
 , "Zeekr|001": 5853
 , "BYD|Qin EV": 4613
@@ -1629,8 +1629,8 @@ db.insert(db.countries.CN, "2024-02", db.dsTypes.ElectricCarsByModel, "https://c
 , "BYD|Atto 3": 8210
 , "Wuling|Bingo": 8087
 , "Tesla|Model 3": 7604
-, "Aion|Y": 5794
-, "Aion|S": 5462
+, "GAC|Aion Y": 5794
+, "GAC|Aion S": 5462
 , "Geely|Panda Mini EV": 5188
 , "BYD|Qin EV": 3610
 , "BYD|Song EV": 2597
@@ -1648,9 +1648,9 @@ db.insert(db.countries.CN, "2024-03", db.dsTypes.ElectricCarsByModel, "https://c
 , "BYD|Atto 3": 21951
 , "BYD|Qin EV": 16910
 , "Wuling|Hongguang Mini EV": 16046
-, "Aion|S": 14758
+, "GAC|Aion S": 14758
 , "Tesla|Model 3": 14481
-, "Aion|Y": 13007
+, "GAC|Aion Y": 13007
 , "BYD|Dolphin": 12672
 , "Changan|Lumin": 12226
 , "Wuling|Bingo": 11319
@@ -1670,10 +1670,10 @@ db.insert(db.countries.CN, "2024-04", db.dsTypes.ElectricCarsByModel, "https://c
 , "BYD|Atto 3": 23327
 , "BYD|Qin EV": 15479
 , "Wuling|Hongguang Mini EV": 12445
-, "Aion|S": 11889
+, "GAC|Aion S": 11889
 , "Wuling|Bingo": 11749
 , "Zeekr|001": 11267
-, "Aion|Y": 11501
+, "GAC|Aion Y": 11501
 , "BYD|Dolphin": 9995
 , "BYD|Han EV": 8859
 , "BYD|Song EV": 8403
@@ -1693,7 +1693,7 @@ db.insert(db.countries.CN, "2024-05", db.dsTypes.ElectricCarsByModel, "https://c
 { "Tesla|Model Y": 39985
 , "BYD|Seagull": 33544
 , "BYD|Atto 3": 24646
-, "Aion|Y": 17190
+, "GAC|Aion Y": 17190
 , "BYD|Qin EV": 17100
 , "Wuling|Hongguang Mini EV": 16441
 , "Tesla|Model 3": 15230
@@ -1702,7 +1702,7 @@ db.insert(db.countries.CN, "2024-05", db.dsTypes.ElectricCarsByModel, "https://c
 , "BYD|Song EV": 12822
 , "Changan|Lumin": 12438
 , "BYD|Dolphin": 10832
-, "Aion|S": 9847
+, "GAC|Aion S": 9847
 , "BYD|Han EV": 9337
 , "BYD|Tang EV": 1697
 , "other": 255030
@@ -1717,9 +1717,9 @@ db.insert(db.countries.CN, "2024-06", db.dsTypes.ElectricCarsByModel, "https://c
 , "BYD|Seagull": 35201
 , "BYD|Atto 3": 23918
 , "Tesla|Model 3": 18151
-, "Aion|Y": 16670
+, "GAC|Aion Y": 16670
 , "Zeekr|001": 14383
-, "Aion|S": 13788
+, "GAC|Aion S": 13788
 , "Wuling|Bingo": 11175
 , "Wuling|Hongguang Mini EV": 10187
 , "Geely|Panda Mini EV": 9154
@@ -1742,10 +1742,10 @@ db.insert(db.countries.CN, "2024-07", db.dsTypes.ElectricCarsByModel, "https://c
 { "Tesla|Model Y": 36299
 , "BYD|Seagull": 34789
 , "BYD|Atto 3": 25594
-, "Aion|Y": 16788
+, "GAC|Aion Y": 16788
 , "Wuling|Hongguang Mini EV": 15765
 , "Wuling|Bingo": 14536
-, "Aion|S": 13537
+, "GAC|Aion S": 13537
 , "BYD|Dolphin": 12443
 , "BYD|Qin EV": 10636
 , "Tesla|Model 3": 9928
@@ -1771,7 +1771,7 @@ db.insert(db.countries.CN, "2024-08", db.dsTypes.ElectricCarsByModel, "https://c
 , "Tesla|Model 3": 18126
 , "BYD|Dolphin": 15984
 , "Changan|Lumin": 15701
-, "Aion|Y": 15166
+, "GAC|Aion Y": 15166
 , "BYD|Song EV": 15032
 , "Geely|EX5 BEV": 12227
 , "Geely|Panda Mini EV": 11122
@@ -1794,7 +1794,7 @@ db.insert(db.countries.CN, "2024-09", db.dsTypes.ElectricCarsByModel, "https://c
 , "Geely|Panda Mini EV": 17551
 , "BYD|Atto 2 EV": 16018
 , "BYD|Dolphin": 15290
-, "Aion|Y": 14612
+, "GAC|Aion Y": 14612
 , "Geely|EX5 BEV": 14250
 , "Changan|Lumin": 12284
 , "BYD|Qin EV": 12213
@@ -2224,7 +2224,7 @@ db.insert(db.countries.CN, "2026-03", db.dsTypes.ElectricCarsByModel, "https://c
 , "Changan|Qiyuan Q05 EV": 12602
 , "BYD|Qin EV": 10421
 , "Zeekr|9X": 10060
-, "Aion|Y": 8078
+, "GAC|Aion Y": 8078
 , "BYD|Sealion 06 EV": 8306
 , "Deepal|S05 EV": 7020
 , "Geely|Panda Mini EV": 6562
@@ -2340,7 +2340,7 @@ db.insert(db.countries.CN, "2026-07", db.dsTypes.ElectricCarsByModel, "https://c
 , "Wuling|Hongguang Mini EV": 10458
 , "Nio|ES8": 10284
 , "BYD|Sealion 05 EV": 7903
-, "Aion|i60 BEV": 6188
+, "GAC|Aion i60 BEV": 6188
 , "BYD|Qin EV": 6021
 , "BYD|Sealion 06 EV": 5301
 , "BYD|Seal 06 EV": 4069

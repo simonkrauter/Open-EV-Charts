@@ -2402,7 +2402,7 @@ db.insert(db.countries.AU, "2026-07", db.dsTypes.ElectricCarsByModel, "https://t
 , "GWM|Ora 5": 403
 , "BYD|Dolphin": 401
 , "BYD|Seal": 394
-, "Aion|V": 373
+, "GAC|Aion V": 373
 , "Toyota|bZ4X": 357
 , "Omoda Jaecoo|Omoda E5": 339
 , "Mazda|EZ-6 BEV": 283
@@ -2413,7 +2413,7 @@ db.insert(db.countries.AU, "2026-07", db.dsTypes.ElectricCarsByModel, "https://t
 , "MG|S6 EV": 216
 , "Zeekr|X": 211
 , "MG|S5 EV": 168
-, "Aion|UT": 148
+, "GAC|Aion UT": 148
 , "Kia|PV5": 135
 , "Tesla|Model 3": 134
 , "Subaru|Uncharted": 100
@@ -2482,13 +2482,13 @@ db.insert(db.countries.AU, "2026-08", db.dsTypes.ElectricCarsByModel, "https://t
 , "MG|S5 EV": 455
 , "Toyota|bZ4X": 434
 , "BYD|Seal": 433
-, "Aion|UT": 424
+, "GAC|Aion UT": 424
 , "Mazda|EZ-6 BEV": 382
 , "Zeekr|X": 360
 , "BYD|Dolphin": 352
 , "GWM|Ora 5": 349
 , "BYD|Seagull": 302
-, "Aion|V": 283
+, "GAC|Aion V": 283
 , "MG|S6 EV": 263
 , "Omoda Jaecoo|Omoda E5": 225
 , "Volvo|EX30": 223
@@ -2559,10 +2559,10 @@ db.insert(db.countries.AU, "2026-09", db.dsTypes.ElectricCarsByModel, "https://t
 , "Zeekr|X": 417
 , "Toyota|bZ4X": 410
 , "Mazda|EZ-6 BEV": 401
-, "Aion|UT": 384
+, "GAC|Aion UT": 384
 , "BYD|Dolphin": 337
 , "BYD|Seal": 327
-, "Aion|V": 281
+, "GAC|Aion V": 281
 , "Omoda Jaecoo|Omoda E5": 226
 , "Škoda|Enyaq": 196
 , "Volvo|EX30": 170
@@ -2638,10 +2638,10 @@ db.insert(db.countries.AU, "2026-10", db.dsTypes.ElectricCarsByModel, "https://t
 , "Zeekr|X": 429
 , "Toyota|bZ4X": 414
 , "BYD|Seal": 359
-, "Aion|UT": 313
+, "GAC|Aion UT": 313
 , "Omoda Jaecoo|Omoda E5": 279
 , "Mercedes-Benz|EQA": 271
-, "Aion|V": 266
+, "GAC|Aion V": 266
 , "Volvo|EX30": 203
 , "MG|S6 EV": 190
 , "MG|S5 EV": 170

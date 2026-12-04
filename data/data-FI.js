@@ -6819,7 +6819,7 @@ db.insert(db.countries.FI, "2025-09", db.dsTypes.AllCarsByBrand, "https://trafi2
 , "Jeep": 26
 , "Opel": 26
 , "Honda": 15
-, "Aion": 8
+, "GAC": 8
 , "Xpeng": 8
 , "Seat": 7
 , "Fiat": 2
@@ -6881,7 +6881,7 @@ db.insert(db.countries.FI, "2025-09", db.dsTypes.ElectricCarsByModel, "https://t
 , "BYD|other": 14
 , "Mercedes-Benz|other": 11
 , "Peugeot|other": 10
-, "Aion|other": 8
+, "GAC|other": 8
 , "MG|other": 8
 , "Subaru|other": 8
 , "Xpeng|other": 8
@@ -7036,7 +7036,7 @@ db.insert(db.countries.FI, "2025-11", db.dsTypes.AllCarsByBrand, "https://trafi2
 , "Honda": 12
 , "Seat": 7
 , "Xpeng": 7
-, "Aion": 5
+, "GAC": 5
 , "Jeep": 2
 , "Fiat": 1
 , "other": 61
@@ -7102,7 +7102,7 @@ db.insert(db.countries.FI, "2025-11", db.dsTypes.ElectricCarsByModel, "https://t
 , "Xpeng|other": 7
 , "Renault|other": 6
 , "Toyota|other": 6
-, "Aion|other": 5
+, "GAC|other": 5
 , "BYD|other": 5
 , "Hyundai|other": 5
 , "Nissan|other": 5
@@ -7143,7 +7143,7 @@ db.insert(db.countries.FI, "2025-12", db.dsTypes.AllCarsByBrand, "https://trafi2
 , "Mini": 22
 , "Land Rover": 21
 , "Xpeng": 15
-, "Aion": 13
+, "GAC": 13
 , "Honda": 9
 , "Seat": 8
 , "Fiat": 4
@@ -7190,7 +7190,7 @@ db.insert(db.countries.FI, "2025-12", db.dsTypes.ElectricCarsByModel, "https://t
 , "MG|4 EV": 15
 , "Porsche|Macan Electric": 15
 , "Cupra|Born": 14
-, "Aion|V": 13
+, "GAC|Aion V": 13
 , "BYD|Seal": 12
 , "Hyundai|Ioniq 5": 12
 , "Polestar|3": 12
@@ -7254,7 +7254,7 @@ db.insert(db.countries.FI, "2026-01", db.dsTypes.AllCarsByBrand, "https://trafi2
 , "Mini": 24
 , "Land Rover": 23
 , "Citroën": 22
-, "Aion": 15
+, "GAC": 15
 , "Xpeng": 15
 , "Jeep": 10
 , "Honda": 6
@@ -7298,7 +7298,7 @@ db.insert(db.countries.FI, "2026-01", db.dsTypes.ElectricCarsByModel, "https://t
 , "Hyundai|Ioniq 5": 17
 , "Polestar|4": 17
 , "Renault|4 E-Tech": 17
-, "Aion|V": 15
+, "GAC|Aion V": 15
 , "BYD|Dolphin": 15
 , "Ford|Puma Gen-E": 15
 , "Mazda|EZ-6 BEV": 15
@@ -7364,7 +7364,7 @@ db.insert(db.countries.FI, "2026-02", db.dsTypes.AllCarsByBrand, "https://trafi2
 , "Land Rover": 23
 , "Mini": 12
 , "Xpeng": 10
-, "Aion": 9
+, "GAC": 9
 , "Honda": 9
 , "Seat": 7
 , "Jeep": 3
@@ -7413,7 +7413,7 @@ db.insert(db.countries.FI, "2026-02", db.dsTypes.ElectricCarsByModel, "https://t
 , "Cupra|Born": 10
 , "Hyundai|Kona Electric": 10
 , "Volkswagen|ID.3": 10
-, "Aion|V": 9
+, "GAC|Aion V": 9
 , "BYD|Dolphin": 9
 , "Ford|Mustang Mach-E": 9
 , "Kia|EV9": 9
@@ -7475,7 +7475,7 @@ db.insert(db.countries.FI, "2026-03", db.dsTypes.AllCarsByBrand, "https://trafi2
 , "Xpeng": 9
 , "Honda": 8
 , "Fiat": 7
-, "Aion": 6
+, "GAC": 6
 , "Seat": 1
 , "other": 55
 });
@@ -7545,7 +7545,7 @@ db.insert(db.countries.FI, "2026-03", db.dsTypes.ElectricCarsByModel, "https://t
 , "Xpeng|other": 9
 , "Ford|other": 8
 , "Opel|other": 7
-, "Aion|other": 6
+, "GAC|other": 6
 , "Kia|other": 5
 , "Volkswagen|other": 4
 , "BYD|other": 3
@@ -7585,7 +7585,7 @@ db.insert(db.countries.FI, "2026-04", db.dsTypes.AllCarsByBrand, "https://trafi2
 , "Porsche": 25
 , "Xpeng": 22
 , "Mini": 11
-, "Aion": 10
+, "GAC": 10
 , "Seat": 9
 , "Fiat": 8
 , "Honda": 8
@@ -7642,7 +7642,7 @@ db.insert(db.countries.FI, "2026-04", db.dsTypes.ElectricCarsByModel, "https://t
 , "Cupra|Born": 12
 , "Ford|Puma Gen-E": 12
 , "MG|4 EV": 12
-, "Aion|V": 10
+, "GAC|Aion V": 10
 , "Renault|5 E-Tech": 10
 , "Citroën|other": 16
 , "Hyundai|other": 15
@@ -7699,7 +7699,7 @@ db.insert(db.countries.FI, "2026-05", db.dsTypes.AllCarsByBrand, "https://trafi2
 , "Xpeng": 24
 , "Mini": 21
 , "Land Rover": 20
-, "Aion": 10
+, "GAC": 10
 , "Honda": 10
 , "Seat": 6
 , "Jeep": 3
@@ -7768,7 +7768,7 @@ db.insert(db.countries.FI, "2026-05", db.dsTypes.ElectricCarsByModel, "https://t
 , "MG|other": 15
 , "Nissan|other": 14
 , "Peugeot|other": 11
-, "Aion|other": 10
+, "GAC|other": 10
 , "Citroën|other": 8
 , "Smart|other": 8
 , "Volvo|other": 8
@@ -7814,7 +7814,7 @@ db.insert(db.countries.FI, "2026-06", db.dsTypes.AllCarsByBrand, "https://trafi2
 , "Subaru": 40
 , "Suzuki": 39
 , "Xpeng": 25
-, "Aion": 21
+, "GAC": 21
 , "Land Rover": 17
 , "Mini": 17
 , "Fiat": 5
@@ -7857,7 +7857,7 @@ db.insert(db.countries.FI, "2026-06", db.dsTypes.ElectricCarsByModel, "https://t
 , "Mazda|EZ-6 BEV": 27
 , "Renault|Scénic E-Tech": 24
 , "BYD|Sealion 7": 23
-, "Aion|V": 21
+, "GAC|Aion V": 21
 , "Kia|EV4": 21
 , "Nissan|Micra EV": 21
 , "Ford|Capri EV": 20
@@ -7928,7 +7928,7 @@ db.insert(db.countries.FI, "2026-07", db.dsTypes.AllCarsByBrand, "https://trafi2
 , "Mini": 25
 , "Xpeng": 25
 , "Land Rover": 20
-, "Aion": 16
+, "GAC": 16
 , "Seat": 6
 , "Honda": 1
 , "Jeep": 1
@@ -7982,7 +7982,7 @@ db.insert(db.countries.FI, "2026-07", db.dsTypes.ElectricCarsByModel, "https://t
 , "Mercedes-Benz|EQA": 17
 , "Nissan|Leaf": 17
 , "Nissan|Micra EV": 17
-, "Aion|V": 16
+, "GAC|Aion V": 16
 , "Ford|Puma Gen-E": 16
 , "Ford|Mustang Mach-E": 14
 , "Kia|EV6": 14
@@ -8042,7 +8042,7 @@ db.insert(db.countries.FI, "2026-08", db.dsTypes.AllCarsByBrand, "https://trafi2
 , "Subaru": 28
 , "Mini": 16
 , "Honda": 13
-, "Aion": 12
+, "GAC": 12
 , "Land Rover": 8
 , "Seat": 5
 , "Fiat": 2
@@ -8110,7 +8110,7 @@ db.insert(db.countries.FI, "2026-08", db.dsTypes.ElectricCarsByModel, "https://t
 , "Xpeng|other": 15
 , "Nissan|other": 14
 , "Ford|other": 13
-, "Aion|other": 12
+, "GAC|other": 12
 , "MG|other": 12
 , "Volvo|other": 12
 , "Cupra|other": 11
@@ -8157,7 +8157,7 @@ db.insert(db.countries.FI, "2026-09", db.dsTypes.AllCarsByBrand, "https://trafi2
 , "Opel": 35
 , "Porsche": 30
 , "Land Rover": 27
-, "Aion": 25
+, "GAC": 25
 , "Mini": 17
 , "Honda": 7
 , "Jeep": 4
@@ -8209,7 +8209,7 @@ db.insert(db.countries.FI, "2026-09", db.dsTypes.ElectricCarsByModel, "https://t
 , "BYD|Sealion 7": 27
 , "Renault|5 E-Tech": 27
 , "Porsche|Cayenne Electric": 26
-, "Aion|V": 25
+, "GAC|Aion V": 25
 , "Hyundai|Inster": 25
 , "Mercedes-Benz|C-Class Electric": 25
 , "Mercedes-Benz|EQA": 23
@@ -8269,7 +8269,7 @@ db.insert(db.countries.FI, "2026-10", db.dsTypes.AllCarsByBrand, "https://trafi2
 , "Xpeng": 39
 , "Smart": 34
 , "Mazda": 33
-, "Aion": 32
+, "GAC": 32
 , "Mini": 22
 , "Porsche": 21
 , "Land Rover": 15
@@ -8309,7 +8309,7 @@ db.insert(db.countries.FI, "2026-10", db.dsTypes.ElectricCarsByModel, "https://t
 , "Kia|EV2": 36
 , "Volkswagen|ID.3": 33
 , "Volvo|EX60": 33
-, "Aion|V": 32
+, "GAC|Aion V": 32
 , "Ford|Capri EV": 32
 , "Cupra|Born": 31
 , "Polestar|4": 31
@@ -8385,7 +8385,7 @@ db.insert(db.countries.FI, "2026-11", db.dsTypes.AllCarsByBrand, "https://trafi2
 , "Suzuki": 39
 , "Mazda": 38
 , "Xpeng": 35
-, "Aion": 19
+, "GAC": 19
 , "Mini": 18
 , "Subaru": 15
 , "Honda": 13
@@ -8439,7 +8439,7 @@ db.insert(db.countries.FI, "2026-11", db.dsTypes.ElectricCarsByModel, "https://t
 , "Volkswagen|ID.3": 23
 , "Volvo|EC40": 21
 , "Hyundai|Ioniq 5": 20
-, "Aion|V": 19
+, "GAC|Aion V": 19
 , "Nissan|Leaf": 18
 , "Kia|PV5": 17
 , "Mini|Cooper SE": 17

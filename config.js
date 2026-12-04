@@ -251,8 +251,7 @@ const companyGroupCountries =
 };
 
 const brandCountries =
-{ "Aion": "CN"
-, "Audi": "DE"
+{ "Audi": "DE"
 , "BAIC": "CN"
 , "BYD": "CN"
 , "Citroën": "FR"
@@ -261,6 +260,7 @@ const brandCountries =
 , "Dongfeng": "CN"
 , "Fiat": "IT"
 , "Ford": "US"
+, "GAC": "CN"
 , "GWM": "CN"
 , "Hawtai": "CN"
 , "Honda": "JP"
