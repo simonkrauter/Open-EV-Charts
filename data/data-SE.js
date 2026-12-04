@@ -8955,3 +8955,122 @@ db.insert(db.countries.SE, "2026-10", db.dsTypes.ElectricCarsByModel, "https://m
 , "Zeekr|other": 13
 , "other": 714
 });
+
+db.insert(db.countries.SE, "2026-11", db.dsTypes.AllCarsByBrand, "https://mobilitysweden.se/statistik/databas-nyregistreringar",
+{ "Volvo": 4038
+, "Volkswagen": 3451
+, "Toyota": 2406
+, "Kia": 1961
+, "Mercedes-Benz": 1425
+, "BMW": 1347
+, "Škoda": 1258
+, "Audi": 1165
+, "Cupra": 928
+, "Tesla": 737
+, "Peugeot": 565
+, "Polestar": 544
+, "Hyundai": 421
+, "BYD": 411
+, "Ford": 346
+, "MG": 265
+, "Nissan": 259
+, "Lynk & Co": 243
+, "Mazda": 223
+, "Porsche": 200
+, "Opel": 169
+, "Zeekr": 169
+, "Renault": 162
+, "Xpeng": 161
+, "Citroën": 134
+, "Fiat": 133
+, "Leapmotor": 129
+, "Subaru": 129
+, "Dacia": 117
+, "Honda": 91
+, "Suzuki": 78
+, "Mini": 77
+, "Land Rover": 41
+, "Seat": 29
+, "Mitsubishi": 19
+, "Smart": 12
+, "Geely": 4
+, "Jeep": 4
+, "Chevrolet": 3
+, "other": 489
+});
+
+db.insert(db.countries.SE, "2026-11", db.dsTypes.ElectricCarsByModel, "https://mobilitysweden.se/statistik/databas-nyregistreringar",
+{ "Volvo|EX40": 1023
+, "Tesla|Model Y": 712
+, "Toyota|bZ4X": 608
+, "Volvo|EX30": 591
+, "Volvo|EX60": 566
+, "BMW|iX3": 471
+, "Volkswagen|ID.7": 446
+, "Volkswagen|ID.4": 441
+, "Kia|EV2": 373
+, "Kia|EV3": 372
+, "Polestar|4": 344
+, "Mercedes-Benz|GLC Electric": 310
+, "Volvo|EC40": 287
+, "Cupra|Raval": 283
+, "Kia|EV5": 267
+, "Mercedes-Benz|GLB Electric": 245
+, "Audi|Q4 e-tron": 243
+, "Škoda|Enyaq": 242
+, "Toyota|C-HR+": 237
+, "Kia|EV6": 224
+, "MG|4 EV": 223
+, "Volkswagen|ID.3": 221
+, "BMW|i3 (2026)": 204
+, "Kia|EV9": 183
+, "Mercedes-Benz|CLA Electric": 168
+, "Škoda|Peaq": 156
+, "Polestar|2": 151
+, "Ford|Explorer EV": 147
+, "Volkswagen|ID. Buzz": 137
+, "Audi|Q6 e-tron": 117
+, "Mazda|EZ-6 BEV": 116
+, "Porsche|Cayenne Electric": 99
+, "Mercedes-Benz|C-Class Electric": 98
+, "BMW|iX1": 97
+, "Volvo|EX90": 97
+, "Cupra|Born": 91
+, "Zeekr|007": 91
+, "BYD|Sealion 7": 89
+, "Xpeng|G6": 85
+, "Audi|A6 e-tron": 80
+, "Cupra|Tavascan": 79
+, "Opel|Frontera Electric": 72
+, "Zeekr|7X": 71
+, "Hyundai|Ioniq 5": 68
+, "BMW|i5": 60
+, "Mini|Cooper SE": 60
+, "Volkswagen|ID. Polo": 59
+, "Renault|5 E-Tech": 55
+, "BMW|i4": 53
+, "Leapmotor|B10": 53
+, "Hyundai|other": 99
+, "Peugeot|other": 93
+, "Ford|other": 58
+, "Renault|other": 58
+, "Xpeng|other": 52
+, "Škoda|other": 49
+, "BYD|other": 48
+, "Leapmotor|other": 46
+, "Nissan|other": 44
+, "Subaru|other": 40
+, "Polestar|other": 39
+, "MG|other": 36
+, "Citroën|other": 35
+, "Mercedes-Benz|other": 30
+, "Volvo|other": 29
+, "Porsche|other": 28
+, "Opel|other": 27
+, "Tesla|other": 25
+, "BMW|other": 21
+, "Kia|other": 14
+, "Smart|other": 12
+, "Zeekr|other": 7
+, "other": 577
+});
