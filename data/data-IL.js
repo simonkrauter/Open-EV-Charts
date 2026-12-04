@@ -3386,3 +3386,79 @@ db.insert(db.countries.IL, "2026-09", db.dsTypes.ElectricCarsByBrand, "https://w
 , "Škoda": 4
 , "other": 327
 });
+
+db.insert(db.countries.IL, "2026-10", db.dsTypes.AllCarsByBrand, "https://www.car-importers.org.il/assets/files/1481793710192.pdf",
+{ "Omoda Jaecoo": 2546
+, "Toyota": 2162
+, "BYD": 1857
+, "Chery": 1733
+, "Kia": 1602
+, "Škoda": 1396
+, "Hyundai": 1297
+, "Xpeng": 1209
+, "MG": 1100
+, "Geely": 887
+, "Aion": 498
+, "Deepal": 480
+, "Citroën": 408
+, "Renault": 397
+, "Lynk & Co": 336
+, "Subaru": 331
+, "Seat": 289
+, "Volkswagen": 260
+, "Suzuki": 257
+, "Mazda": 256
+, "GWM": 255
+, "Dacia": 188
+, "Mercedes-Benz": 173
+, "Volvo": 172
+, "Cupra": 163
+, "Mitsubishi": 137
+, "BAIC": 133
+, "Leapmotor": 127
+, "Nissan": 127
+, "Audi": 121
+, "Opel": 117
+, "Peugeot": 112
+, "Zeekr": 98
+, "Ford": 95
+, "BMW": 92
+, "Dongfeng": 88
+, "Isuzu": 68
+, "Jeep": 67
+, "Honda": 56
+, "Land Rover": 43
+, "Smart": 41
+, "Fiat": 34
+, "Chevrolet": 23
+, "Mini": 12
+, "Porsche": 12
+, "other": 802
+});
+
+db.insert(db.countries.IL, "2026-10", db.dsTypes.ElectricCarsByBrand, "https://www.car-importers.org.il/assets/files/14817937101921.pdf",
+{ "Xpeng": 1209
+, "BYD": 595
+, "Aion": 498
+, "Geely": 278
+, "MG": 256
+, "Deepal": 203
+, "Lynk & Co": 126
+, "BAIC": 125
+, "Zeekr": 98
+, "Kia": 88
+, "Leapmotor": 63
+, "Mercedes-Benz": 51
+, "Škoda": 48
+, "Hyundai": 47
+, "Toyota": 46
+, "Smart": 41
+, "Volvo": 34
+, "Chevrolet": 14
+, "Renault": 14
+, "BMW": 13
+, "Audi": 11
+, "Porsche": 10
+, "Suzuki": 10
+, "other": 347
+});
