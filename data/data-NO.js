@@ -7993,3 +7993,58 @@ db.insert(db.countries.NO, "2026-10", db.dsTypes.ElectricCarsByModel, "https://e
 , "BMW|iX1": 251
 , "other": 7918
 });
+
+db.insert(db.countries.NO, "2026-11", db.dsTypes.AllCarsByBrand, "https://ofv.no/aktuelt/historisk-sterk-november-desember-blir-avgjorende-for-om-2026-blir-et-nytt-rekordar",
+{ "Tesla": 4375
+, "Toyota": 2257
+, "Volkswagen": 1684
+, "Volvo": 1112
+, "BYD": 967
+, "BMW": 935
+, "Audi": 911
+, "Mercedes-Benz": 857
+, "Xpeng": 830
+, "MG": 595
+, "Kia": 511
+, "Nissan": 511
+, "Ford": 504
+, "Škoda": 421
+, "Zeekr": 377
+, "Hyundai": 363
+, "Polestar": 357
+, "Subaru": 334
+, "Smart": 307
+, "Changan": 259
+, "Peugeot": 251
+, "Suzuki": 225
+, "Cupra": 173
+, "Citroën": 158
+, "Mini": 157
+, "Porsche": 145
+, "Mazda": 138
+, "Opel": 111
+, "other": 844
+});
+
+db.insert(db.countries.NO, "2026-11", db.dsTypes.ElectricCarsByModel, "https://eu-evs.com/bestSellers/NO/Brands/Month/2026/11 (includes commercial vehicles), https://ofv.no/aktuelt/historisk-sterk-november-desember-blir-avgjorende-for-om-2026-blir-et-nytt-rekordar",
+{ "Tesla|Model Y": 3356
+, "Tesla|Model 3": 990
+, "Toyota|bZ4X": 840
+, "Audi|Q4 e-tron": 576
+, "Volkswagen|ID.4": 571
+, "Toyota|Urban Cruiser Electric": 507
+, "Mercedes-Benz|GLC Electric": 495
+, "BYD|Atto 3": 480
+, "Volkswagen|ID. Polo": 376
+, "Volvo|EX40": 356
+, "BMW|iX3": 322
+, "BYD|Sealion 7": 307
+, "Toyota|C-HR+": 307
+, "Xpeng|G9": 254
+, "BMW|iX1": 250
+, "Volvo|EX30": 238
+, "Volkswagen|ID.7": 237
+, "Xpeng|G6": 225
+, "Polestar|4": 222
+, "other": 9287
+});
