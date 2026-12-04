@@ -7938,3 +7938,58 @@ db.insert(db.countries.NO, "2026-09", db.dsTypes.ElectricCarsByModel, "https://e
 , "Smart|Hashtag 5": 224
 , "other": 7943
 });
+
+db.insert(db.countries.NO, "2026-10", db.dsTypes.AllCarsByBrand, "https://ofv.no/aktuelt/flest-nye-biler-i-en-oktober-pa-over-30-ar-mer-enn-en-av-fem-er-kinesisk",
+{ "Toyota": 1493
+, "Tesla": 1423
+, "Volkswagen": 1308
+, "BMW": 1025
+, "Xpeng": 932
+, "Volvo": 851
+, "BYD": 816
+, "Audi": 787
+, "Mercedes-Benz": 720
+, "Škoda": 690
+, "MG": 457
+, "Kia": 419
+, "Ford": 407
+, "Hyundai": 405
+, "Nissan": 364
+, "Zeekr": 359
+, "Changan": 339
+, "Subaru": 306
+, "Smart": 273
+, "Polestar": 234
+, "Suzuki": 227
+, "Peugeot": 210
+, "Mini": 170
+, "Mazda": 165
+, "Porsche": 147
+, "Dongfeng": 128
+, "Opel": 122
+, "Renault": 121
+, "Cupra": 117
+, "other": 710
+});
+
+db.insert(db.countries.NO, "2026-10", db.dsTypes.ElectricCarsByModel, "https://eu-evs.com/bestSellers/NO/Brands/Month/2026/10 (includes commercial vehicles), https://ofv.no/aktuelt/flest-nye-biler-i-en-oktober-pa-over-30-ar-mer-enn-en-av-fem-er-kinesisk",
+{ "Tesla|Model Y": 1423
+, "Toyota|bZ4X": 620
+, "Volkswagen|ID.4": 510
+, "Audi|Q4 e-tron": 503
+, "Xpeng|G6": 480
+, "Mercedes-Benz|GLC Electric": 455
+, "BYD|Atto 3": 402
+, "BMW|iX3": 379
+, "Toyota|Urban Cruiser Electric": 372
+, "Volvo|EX30": 315
+, "Škoda|Enyaq": 310
+, "Škoda|Elroq": 280
+, "BYD|Sealion 7": 274
+, "Deepal|S05 EV": 266
+, "Volvo|EX40": 264
+, "Toyota|C-HR+": 259
+, "Volkswagen|ID.7": 255
+, "BMW|iX1": 251
+, "other": 7918
+});
