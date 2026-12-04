@@ -8243,11 +8243,11 @@ db.insert(db.countries.FI, "2026-09", db.dsTypes.ElectricCarsByModel, "https://t
 
 db.insert(db.countries.FI, "2026-10", db.dsTypes.AllCarsByBrand, "https://trafi2.stat.fi/PXWeb/pxweb/en/TraFi/TraFi__Ensirekisteroinnit/050_ensirek_tau_105.px/",
 { "Toyota": 847
-, "Škoda": 587
+, "Škoda": 588
 , "Volkswagen": 568
 , "Kia": 423
 , "Mercedes-Benz": 417
-, "Volvo": 396
+, "Volvo": 397
 , "BMW": 353
 , "Audi": 316
 , "Ford": 206
@@ -8281,7 +8281,7 @@ db.insert(db.countries.FI, "2026-10", db.dsTypes.AllCarsByBrand, "https://trafi2
 
 db.insert(db.countries.FI, "2026-10", db.dsTypes.ElectricCarsByModel, "https://trafi2.stat.fi/PXWeb/pxweb/en/TraFi/TraFi__Ensirekisteroinnit/050_ensirek_tau_105.px/",
 { "Toyota|bZ4X": 281
-, "Škoda|Elroq": 153
+, "Škoda|Elroq": 154
 , "Škoda|Enyaq": 150
 , "Mercedes-Benz|GLC Electric": 128
 , "Audi|Q4 e-tron": 124
@@ -8339,9 +8339,9 @@ db.insert(db.countries.FI, "2026-10", db.dsTypes.ElectricCarsByModel, "https://t
 , "Volkswagen|other": 20
 , "Ford|other": 16
 , "MG|other": 16
+, "Volvo|other": 16
 , "Xpeng|other": 16
 , "BMW|other": 15
-, "Volvo|other": 15
 , "BYD|other": 13
 , "Cupra|other": 13
 , "Opel|other": 12
