@@ -9103,3 +9103,74 @@ db.insert(db.countries.CH, "2026-09", db.dsTypes.ElectricCarsByModel, "https://e
 , "BYD|Sealion 7": 95
 , "other": 3126
 });
+
+db.insert(db.countries.CH, "2026-10", db.dsTypes.AllCarsByBrand, "https://www.auto.swiss/wp-content/uploads/2026/12/ModellePW2026.xlsx",
+{ "Škoda": 1965
+, "Volkswagen": 1822
+, "BMW": 1526
+, "Mercedes-Benz": 1438
+, "Audi": 1221
+, "Toyota": 1117
+, "BYD": 835
+, "Volvo": 695
+, "Dacia": 667
+, "Renault": 590
+, "Kia": 575
+, "Hyundai": 569
+, "MG": 480
+, "Peugeot": 432
+, "Leapmotor": 377
+, "Seat": 346
+, "Cupra": 336
+, "Suzuki": 320
+, "Ford": 306
+, "Porsche": 306
+, "Mazda": 291
+, "Opel": 260
+, "Mini": 256
+, "Honda": 225
+, "Fiat": 200
+, "Citroën": 174
+, "Land Rover": 172
+, "Zeekr": 155
+, "Xpeng": 110
+, "Tesla": 108
+, "Polestar": 101
+, "Subaru": 93
+, "Chery": 87
+, "Mitsubishi": 75
+, "Jeep": 74
+, "Smart": 54
+, "Nissan": 47
+, "Lynk & Co": 38
+, "Dongfeng": 22
+, "JAC": 22
+, "Omoda Jaecoo": 18
+, "BAIC": 12
+, "Geely": 6
+, "Cadillac": 2
+, "other": 445
+});
+
+db.insert(db.countries.CH, "2026-10", db.dsTypes.ElectricCarsByModel, "https://eu-evs.com/bestSellers/CH/Brands/Month/2026/10 (includes commercial vehicles), https://www.uvek-gis.admin.ch/BFE/storymaps/MO_Kennzahlen_Fahrzeuge/Personenwagen_AlternativeAntriebe/",
+{ "Škoda|Enyaq": 517
+, "Škoda|Elroq": 325
+, "Mercedes-Benz|GLC Electric": 299
+, "BMW|iX3": 222
+, "Volvo|EX30": 211
+, "BMW|iX1": 197
+, "Audi|Q4 e-tron": 174
+, "Toyota|bZ4X": 139
+, "Leapmotor|B10": 131
+, "Renault|5 E-Tech": 120
+, "Volkswagen|ID. Polo": 120
+, "Volkswagen|ID.3": 118
+, "Audi|Q6 e-tron": 115
+, "Leapmotor|B05": 112
+, "Tesla|Model Y": 108
+, "BYD|Sealion 7": 106
+, "BYD|Atto 3": 104
+, "Mercedes-Benz|CLA Electric": 97
+, "Renault|Twingo E-Tech": 93
+, "other": 3314
+});
