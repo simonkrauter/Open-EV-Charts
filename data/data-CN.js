@@ -1821,7 +1821,7 @@ db.insert(db.countries.CN, "2024-10", db.dsTypes.ElectricCarsByModel, "https://c
 , "BYD|Dolphin": 18231
 , "Changan|Lumin": 17040
 , "Geely|Panda Mini EV": 15616
-, "Geometry|Xingyuan": 15130
+, "Geely|EX2": 15130
 , "Zeekr|7X": 11643
 , "Xpeng|Mona M03": 10203
 , "Volkswagen|ID.3": 9998
@@ -1842,7 +1842,7 @@ db.insert(db.countries.CN, "2024-11", db.dsTypes.ElectricCarsByModel, "https://c
 , "BYD|Atto 3": 26400
 , "Xiaomi|SU7": 23156
 , "BYD|Atto 2 EV": 21391
-, "Geometry|Xingyuan": 20038
+, "Geely|EX2": 20038
 , "Geely|Panda Mini EV": 19027
 , "BYD|Song EV": 9236
 , "BYD|Han EV": 9013
@@ -1867,7 +1867,7 @@ db.insert(db.countries.CN, "2024-12", db.dsTypes.ElectricCarsByModel, "https://c
 , "BYD|Atto 3": 23048
 , "Tesla|Model 3": 21046
 , "BYD|Atto 2 EV": 18552
-, "Geometry|Xingyuan": 16491
+, "Geely|EX2": 16491
 , "Xpeng|Mona M03": 15877
 , "BYD|Dolphin": 14439
 , "BYD|Han EV": 8853
@@ -1880,7 +1880,7 @@ db.insert(db.countries.CN, "2025-01", db.dsTypes.AllCarsTotal, "https://cleantec
 });
 
 db.insert(db.countries.CN, "2025-01", db.dsTypes.ElectricCarsByModel, "https://cleantechnica.com/2025/02/19/geely-xiaomi-shine-in-china-january-ev-sales-report/",
-{ "Geometry|Xingyuan": 28146
+{ "Geely|EX2": 28146
 , "Tesla|Model Y": 25694
 , "Wuling|Hongguang Mini EV": 24924
 , "Xiaomi|SU7": 22897
@@ -1899,7 +1899,7 @@ db.insert(db.countries.CN, "2025-02", db.dsTypes.AllCarsTotal, "https://cleantec
 });
 
 db.insert(db.countries.CN, "2025-02", db.dsTypes.ElectricCarsByModel, "https://cleantechnica.com/2025/03/19/50-plugin-vehicle-market-share-in-china-february-2025-sales-report/",
-{ "Geometry|Xingyuan": 28588
+{ "Geely|EX2": 28588
 , "BYD|Seagull": 26958
 , "Xiaomi|SU7": 23728
 , "Wuling|Hongguang Mini EV": 22065
@@ -1925,7 +1925,7 @@ db.insert(db.countries.CN, "2025-03", db.dsTypes.ElectricCarsByModel, "https://c
 { "Tesla|Model Y": 48189
 , "Wuling|Hongguang Mini EV": 39957
 , "BYD|Seagull": 33965
-, "Geometry|Xingyuan": 32481
+, "Geely|EX2": 32481
 , "Xiaomi|SU7": 29244
 , "Tesla|Model 3": 25938
 , "BYD|Atto 3": 20179
@@ -1945,7 +1945,7 @@ db.insert(db.countries.CN, "2025-04", db.dsTypes.AllCarsTotal, "https://cleantec
 });
 
 db.insert(db.countries.CN, "2025-04", db.dsTypes.ElectricCarsByModel, "https://cleantechnica.com/2025/05/19/geely-xingyuan-takes-top-spot-in-china-april-2025-sales-report/",
-{ "Geometry|Xingyuan": 36119
+{ "Geely|EX2": 36119
 , "BYD|Seagull": 34931
 , "Wuling|Hongguang Mini EV": 28990
 , "Xiaomi|SU7": 28585
@@ -1967,7 +1967,7 @@ db.insert(db.countries.CN, "2025-05", db.dsTypes.AllCarsTotal, "https://cleantec
 });
 
 db.insert(db.countries.CN, "2025-05", db.dsTypes.ElectricCarsByModel, "https://cleantechnica.com/2025/06/20/53-ev-share-in-china-may-2025-sales-report/",
-{ "Geometry|Xingyuan": 38715
+{ "Geely|EX2": 38715
 , "BYD|Seagull": 31105
 , "Wuling|Hongguang Mini EV": 29017
 , "Xiaomi|SU7": 28013
@@ -1991,7 +1991,7 @@ db.insert(db.countries.CN, "2025-06", db.dsTypes.AllCarsTotal, "https://cleantec
 
 db.insert(db.countries.CN, "2025-06", db.dsTypes.ElectricCarsByModel, "https://cleantechnica.com/2025/07/21/53-ev-share-in-china-june-2025-sales-report/",
 { "Tesla|Model Y": 44848
-, "Geometry|Xingyuan": 40891
+, "Geely|EX2": 40891
 , "BYD|Seagull": 30708
 , "Wuling|Hongguang Mini EV": 26111
 , "Xiaomi|SU7": 23225
@@ -2016,7 +2016,7 @@ db.insert(db.countries.CN, "2025-07", db.dsTypes.AllCarsTotal, "https://cleantec
 });
 
 db.insert(db.countries.CN, "2025-07", db.dsTypes.ElectricCarsByModel, "https://cleantechnica.com/2025/08/22/have-we-reached-peak-byd-and-peak-phev-july-2025-china-ev-sales-report/",
-{ "Geometry|Xingyuan": 44274
+{ "Geely|EX2": 44274
 , "Tesla|Model Y": 30766
 , "Wuling|Hongguang Mini EV": 27337
 , "Xiaomi|SU7": 24410
@@ -2042,7 +2042,7 @@ db.insert(db.countries.CN, "2025-08", db.dsTypes.AllCarsTotal, "https://cleantec
 });
 
 db.insert(db.countries.CN, "2025-08", db.dsTypes.ElectricCarsByModel, "https://cleantechnica.com/2025/09/20/byd-down-21-phevs-down-7-yoy-august-2025-china-ev-sales-report/",
-{ "Geometry|Xingyuan": 46057
+{ "Geely|EX2": 46057
 , "Tesla|Model Y": 39413
 , "Wuling|Hongguang Mini EV": 37828
 , "BYD|Seagull": 23031
@@ -2071,7 +2071,7 @@ db.insert(db.countries.CN, "2025-09", db.dsTypes.AllCarsTotal, "https://cleantec
 db.insert(db.countries.CN, "2025-09", db.dsTypes.ElectricCarsByModel, "https://cleantechnica.com/2025/10/30/bevs-up-29-yoy-phevs-down-3-yoy-september-2025-china-ev-sales-report/",
 { "Wuling|Hongguang Mini EV": 51743
 , "Tesla|Model Y": 51173
-, "Geometry|Xingyuan": 48080
+, "Geely|EX2": 48080
 , "BYD|Atto 2 EV": 25919
 , "BYD|Seagull": 25272
 , "Changan|Lumin": 23188
@@ -2097,7 +2097,7 @@ db.insert(db.countries.CN, "2025-10", db.dsTypes.AllCarsTotal, "https://cleantec
 
 db.insert(db.countries.CN, "2025-10", db.dsTypes.ElectricCarsByModel, "https://cleantechnica.com/2025/11/20/a-tale-of-two-markets-bevs-up-20-yoy-phevs-down-10-yoy-in-china/",
 { "Wuling|Hongguang Mini EV": 61506
-, "Geometry|Xingyuan": 44239
+, "Geely|EX2": 44239
 , "Xiaomi|YU7": 33662
 , "BYD|Seagull": 24706
 , "Changan|Lumin": 20520
@@ -2121,7 +2121,7 @@ db.insert(db.countries.CN, "2025-11", db.dsTypes.AllCarsTotal, "https://cleantec
 db.insert(db.countries.CN, "2025-11", db.dsTypes.ElectricCarsByModel, "https://cleantechnica.com/2025/12/22/record-month-for-ev-sales-in-china/",
 { "Wuling|Hongguang Mini EV": 56756
 , "Tesla|Model Y": 47132
-, "Geometry|Xingyuan": 42038
+, "Geely|EX2": 42038
 , "Xiaomi|YU7": 33729
 , "BYD|Qin EV": 32786
 , "Tesla|Model 3": 26013
@@ -2145,7 +2145,7 @@ db.insert(db.countries.CN, "2025-12", db.dsTypes.AllCarsTotal, "https://cleantec
 db.insert(db.countries.CN, "2025-12", db.dsTypes.ElectricCarsByModel, "https://cleantechnica.com/2026/01/20/another-record-month-for-ev-sales-in-china/",
 { "Tesla|Model Y": 65874
 , "Xiaomi|YU7": 39089
-, "Geometry|Xingyuan": 36147
+, "Geely|EX2": 36147
 , "Wuling|Hongguang Mini EV": 29365
 , "Tesla|Model 3": 27969
 , "BYD|Qin EV": 19855
@@ -2165,7 +2165,7 @@ db.insert(db.countries.CN, "2026-01", db.dsTypes.AllCarsTotal, "https://cleantec
 
 db.insert(db.countries.CN, "2026-01", db.dsTypes.ElectricCarsByModel, "https://cleantechnica.com/2026/02/26/geely-xiaomi-shine-in-china-january-ev-sales-report-2/",
 { "Xiaomi|YU7": 37869
-, "Geometry|Xingyuan": 29007
+, "Geely|EX2": 29007
 , "Nio|ES8": 17645
 , "Tesla|Model Y": 16845
 , "MG|4 EV": 10007
@@ -2186,7 +2186,7 @@ db.insert(db.countries.CN, "2026-02", db.dsTypes.AllCarsTotal, "https://cleantec
 });
 
 db.insert(db.countries.CN, "2026-02", db.dsTypes.ElectricCarsByModel, "https://cleantechnica.com/2026/03/18/tesla-shines-amid-ev-slowdown-in-china-february-2026-sales-report/",
-{ "Geometry|Xingyuan": 27362
+{ "Geely|EX2": 27362
 , "Tesla|Model Y": 25286
 , "Xiaomi|YU7": 20196
 , "Tesla|Model 3": 12920
@@ -2212,7 +2212,7 @@ db.insert(db.countries.CN, "2026-03", db.dsTypes.AllCarsTotal, "https://cleantec
 
 db.insert(db.countries.CN, "2026-03", db.dsTypes.ElectricCarsByModel, "https://cleantechnica.com/2026/04/22/byd-wins-in-a-slow-return-to-normal-china-march-ev-sales-report/",
 { "Tesla|Model Y": 39827
-, "Geometry|Xingyuan": 30953
+, "Geely|EX2": 30953
 , "BYD|Atto 2 EV": 21538
 , "BYD|Dolphin": 17291
 , "Wuling|Hongguang Mini EV": 16806
@@ -2239,7 +2239,7 @@ db.insert(db.countries.CN, "2026-04", db.dsTypes.AllCarsTotal, "https://cleantec
 });
 
 db.insert(db.countries.CN, "2026-04", db.dsTypes.ElectricCarsByModel, "https://cleantechnica.com/2026/05/18/the-big-ice-meltdown-aprils-china-ev-sales-report/",
-{ "Geometry|Xingyuan": 34727
+{ "Geely|EX2": 34727
 , "Xiaomi|SU7": 26826
 , "Tesla|Model Y": 22990
 , "Changan|Qiyuan Q05 EV": 15814
@@ -2268,7 +2268,7 @@ db.insert(db.countries.CN, "2026-05", db.dsTypes.AllCarsTotal, "https://cleantec
 });
 
 db.insert(db.countries.CN, "2026-05", db.dsTypes.ElectricCarsByModel, "https://cleantechnica.com/2026/06/13/the-big-ice-meltdown-mays-china-ev-sales-report/",
-{ "Geometry|Xingyuan": 38751
+{ "Geely|EX2": 38751
 , "Tesla|Model Y": 28911
 , "Xiaomi|SU7": 24023
 , "Leapmotor|A10": 22306
@@ -2297,7 +2297,7 @@ db.insert(db.countries.CN, "2026-06", db.dsTypes.AllCarsTotal, "https://cleantec
 
 db.insert(db.countries.CN, "2026-06", db.dsTypes.ElectricCarsByModel, "https://cleantechnica.com/2026/07/20/the-big-ice-meltdown-junes-china-ev-sales-report/",
 { "Tesla|Model Y": 38654
-, "Geometry|Xingyuan": 33359
+, "Geely|EX2": 33359
 , "BYD|Song EV": 25149
 , "Leapmotor|A10": 24865
 , "Xiaomi|SU7": 20414
@@ -2326,7 +2326,7 @@ db.insert(db.countries.CN, "2026-07", db.dsTypes.AllCarsTotal, "https://cleantec
 });
 
 db.insert(db.countries.CN, "2026-07", db.dsTypes.ElectricCarsByModel, "https://cleantechnica.com/2026/08/22/the-ice-meltdown-continues-julys-china-ev-sales-report-44-bev-share/",
-{ "Geometry|Xingyuan": 32306
+{ "Geely|EX2": 32306
 , "Leapmotor|A10": 26424
 , "Tesla|Model Y": 25158
 , "Xiaomi|SU7": 21044
@@ -2352,7 +2352,7 @@ db.insert(db.countries.CN, "2026-08", db.dsTypes.AllCarsTotal, "https://cleantec
 });
 
 db.insert(db.countries.CN, "2026-08", db.dsTypes.ElectricCarsByModel, "https://cleantechnica.com/2026/09/19/the-unstoppable-rise-of-leapmotor-augusts-china-ev-sales-report-45-bev-share/",
-{ "Geometry|Xingyuan": 39651
+{ "Geely|EX2": 39651
 , "Leapmotor|A10": 30652
 , "Tesla|Model Y": 29260
 , "BYD|Atto 2 EV": 22958
@@ -2380,7 +2380,7 @@ db.insert(db.countries.CN, "2026-09", db.dsTypes.AllCarsTotal, "https://cleantec
 
 db.insert(db.countries.CN, "2026-09", db.dsTypes.ElectricCarsByModel, "https://cleantechnica.com/2026/10/17/ice-vehicle-sales-crash-49-while-ev-share-jumps-to-67-china-ev-sales-report-for-september/",
 { "Tesla|Model Y": 50359
-, "Geometry|Xingyuan": 44275
+, "Geely|EX2": 44275
 , "BYD|Atto 2 EV": 22767
 , "Leapmotor|A10": 21772
 , "BYD|Song EV": 17131
