@@ -1186,12 +1186,10 @@ db.insert(db.countries.CN, "2022-07", db.dsTypes.ElectricCarsByModel, "https://w
 , "GAC|Aion S": 6864
 , "GWM|Ora 03": 8519
 , "Xpeng|P7": 6397
-, "Geometry|G6": 5286
-, "Geometry|E": 5171
 , "Zeekr|001": 5022
 , "Volkswagen|ID.6": 4832
 , "Volkswagen|ID.3": 4611
-, "other": 190326
+, "other": 200783
 });
 
 db.insert(db.countries.CN, "2022-08", db.dsTypes.AllCarsTotal, "https://web.archive.org/web/20220923041027/https://cleantechnica.com/2022/09/23/china-electric-car-sales-30-share-of-auto-sales-in-august/",
@@ -1231,8 +1229,7 @@ db.insert(db.countries.CN, "2022-09", db.dsTypes.ElectricCarsByModel, "https://w
 , "Chery|QQ Ice Cream": 8650
 , "Zeekr|001": 8276
 , "BYD|Seal": 7473
-, "Geometry|G6": 7293
-, "other": 233650
+, "other": 240943
 });
 
 db.insert(db.countries.CN, "2022-10", db.dsTypes.AllCarsTotal, "https://web.archive.org/web/20221124084519/https://cleantechnica.com/2022/11/24/china-electric-car-sales-22-fully-electric-31-have-a-plug/",
