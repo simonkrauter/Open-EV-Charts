@@ -2156,11 +2156,28 @@ db.insert(db.countries.CN, "2025-12", db.dsTypes.ElectricCarsByModel, "https://c
 , "other": 478380
 });
 
-db.insert(db.countries.CN, "2026-01", db.dsTypes.AllCarsTotal, "https://cleantechnica.com/2026/02/26/geely-xiaomi-shine-in-china-january-ev-sales-report-2/",
-{ "other": 1531522
+db.insert(db.countries.CN, "2026-01", db.dsTypes.AllCarsByBrand, "https://chinacarindex.com/sales?month=2026-01, https://cnevpost.com/2026/02/12/china-jan-nev-retail-sales-1st-drop-2-years/",
+{ "Volkswagen": 140021
+, "Geely": 131063
+, "Toyota": 97547
+, "BMW": 43795
+, "Honda": 42080
+, "Xiaomi": 37869
+, "Changan": 37862
+, "Audi": 29850
+, "Chery": 28183
+, "Nissan": 24209
+, "Mercedes-Benz": 19481
+, "Nio": 17645
+, "Tesla": 16845
+, "GWM": 11275
+, "MG": 10007
+, "GAC": 9757
+, "BYD": 8605
+, "other": 837906
 });
 
-db.insert(db.countries.CN, "2026-01", db.dsTypes.ElectricCarsByModel, "https://cleantechnica.com/2026/02/26/geely-xiaomi-shine-in-china-january-ev-sales-report-2/",
+db.insert(db.countries.CN, "2026-01", db.dsTypes.ElectricCarsByModel, "https://cleantechnica.com/2026/02/26/geely-xiaomi-shine-in-china-january-ev-sales-report-2/, https://cnevpost.com/2026/02/12/china-jan-nev-retail-sales-1st-drop-2-years/",
 { "Xiaomi|YU7": 37869
 , "Geely|EX2": 29007
 , "Nio|ES8": 17645
@@ -2178,11 +2195,28 @@ db.insert(db.countries.CN, "2026-01", db.dsTypes.ElectricCarsByModel, "https://c
 , "other": 199611
 });
 
-db.insert(db.countries.CN, "2026-02", db.dsTypes.AllCarsTotal, "https://cleantechnica.com/2026/03/18/tesla-shines-amid-ev-slowdown-in-china-february-2026-sales-report/",
-{ "other": 1029630
+db.insert(db.countries.CN, "2026-02", db.dsTypes.AllCarsByBrand, "https://chinacarindex.com/sales?month=2026-02, https://cnevpost.com/2026/03/12/china-feb-2026-nev-sales-cpca/",
+{ "Geely": 91678
+, "Volkswagen": 86098
+, "Toyota": 43485
+, "Tesla": 38206
+, "Changan": 32301
+, "BYD": 29569
+, "BMW": 27572
+, "Chery": 25618
+, "Xiaomi": 20196
+, "Audi": 15494
+, "Mercedes-Benz": 15013
+, "Nio": 11260
+, "Wuling": 10314
+, "Honda": 10089
+, "Nissan": 8998
+, "GWM": 6281
+, "Deepal": 5932
+, "other": 555896
 });
 
-db.insert(db.countries.CN, "2026-02", db.dsTypes.ElectricCarsByModel, "https://cleantechnica.com/2026/03/18/tesla-shines-amid-ev-slowdown-in-china-february-2026-sales-report/",
+db.insert(db.countries.CN, "2026-02", db.dsTypes.ElectricCarsByModel, "https://cleantechnica.com/2026/03/18/tesla-shines-amid-ev-slowdown-in-china-february-2026-sales-report/, https://cnevpost.com/2026/03/12/china-feb-2026-nev-sales-cpca/",
 { "Geely|EX2": 27362
 , "Tesla|Model Y": 25286
 , "Xiaomi|YU7": 20196
@@ -2203,11 +2237,32 @@ db.insert(db.countries.CN, "2026-02", db.dsTypes.ElectricCarsByModel, "https://c
 , "other": 131646
 });
 
-db.insert(db.countries.CN, "2026-03", db.dsTypes.AllCarsTotal, "https://cleantechnica.com/2026/04/22/byd-wins-in-a-slow-return-to-normal-china-march-ev-sales-report/",
-{ "other": 1622857
+db.insert(db.countries.CN, "2026-03", db.dsTypes.AllCarsByBrand, "https://chinacarindex.com/sales?month=2026-03, https://cnevpost.com/2026/04/09/china-mar-nev-retail-sales-improve-from-feb/",
+{ "Volkswagen": 96423
+, "BYD": 90896
+, "Geely": 84495
+, "Toyota": 71456
+, "Tesla": 56107
+, "Changan": 47123
+, "Mercedes-Benz": 29095
+, "Nissan": 28093
+, "Wuling": 27362
+, "Audi": 20289
+, "Nio": 16255
+, "Deepal": 14069
+, "MG": 14007
+, "Xiaomi": 13558
+, "GWM": 12645
+, "BMW": 11953
+, "Leapmotor": 10992
+, "GAC": 10838
+, "Honda": 10433
+, "Zeekr": 10060
+, "Chery": 9334
+, "other": 962517
 });
 
-db.insert(db.countries.CN, "2026-03", db.dsTypes.ElectricCarsByModel, "https://cleantechnica.com/2026/04/22/byd-wins-in-a-slow-return-to-normal-china-march-ev-sales-report/",
+db.insert(db.countries.CN, "2026-03", db.dsTypes.ElectricCarsByModel, "https://cleantechnica.com/2026/04/22/byd-wins-in-a-slow-return-to-normal-china-march-ev-sales-report/, https://cnevpost.com/2026/04/09/china-mar-nev-retail-sales-improve-from-feb/",
 { "Tesla|Model Y": 39827
 , "Geely|EX2": 30953
 , "BYD|Atto 2 EV": 21538
@@ -2231,11 +2286,33 @@ db.insert(db.countries.CN, "2026-03", db.dsTypes.ElectricCarsByModel, "https://c
 , "other": 292613
 });
 
-db.insert(db.countries.CN, "2026-04", db.dsTypes.AllCarsTotal, "https://cleantechnica.com/2026/05/18/the-big-ice-meltdown-aprils-china-ev-sales-report/",
-{ "other": 1378571
+db.insert(db.countries.CN, "2026-04", db.dsTypes.AllCarsByBrand, "https://chinacarindex.com/sales?month=2026-04, https://cnevpost.com/2026/05/11/china-apr-2026-nev-retail-sales/",
+{ "BYD": 77815
+, "Geely": 70011
+, "Toyota": 52502
+, "Volkswagen": 47625
+, "Xiaomi": 36702
+, "Changan": 33677
+, "Leapmotor": 33035
+, "Tesla": 25990
+, "Mercedes-Benz": 25600
+, "Wuling": 20741
+, "Deepal": 13722
+, "Xpeng": 13595
+, "MG": 13189
+, "Nio": 13020
+, "Nissan": 10564
+, "GWM": 10226
+, "GAC": 9711
+, "Audi": 9449
+, "Zeekr": 9315
+, "BMW": 9107
+, "Chery": 8494
+, "Honda": 8042
+, "other": 831868
 });
 
-db.insert(db.countries.CN, "2026-04", db.dsTypes.ElectricCarsByModel, "https://cleantechnica.com/2026/05/18/the-big-ice-meltdown-aprils-china-ev-sales-report/",
+db.insert(db.countries.CN, "2026-04", db.dsTypes.ElectricCarsByModel, "https://cleantechnica.com/2026/05/18/the-big-ice-meltdown-aprils-china-ev-sales-report/, https://cnevpost.com/2026/05/11/china-apr-2026-nev-retail-sales/",
 { "Geely|EX2": 34727
 , "Xiaomi|SU7": 26826
 , "Tesla|Model Y": 22990
@@ -2250,6 +2327,8 @@ db.insert(db.countries.CN, "2026-04", db.dsTypes.ElectricCarsByModel, "https://c
 , "BYD|Qin EV": 12192
 , "BYD|Sealion 06 EV": 10953
 , "Toyota|bZ3X": 10027
+, "Xiaomi|YU7": 9876
+, "BYD|Seagull": 9864
 , "Deepal|S05 EV": 6988
 , "BYD|Seal 06 EV": 5949
 , "BYD|Song EV": 5940
@@ -2257,14 +2336,36 @@ db.insert(db.countries.CN, "2026-04", db.dsTypes.ElectricCarsByModel, "https://c
 , "Geely|Panda Mini EV": 4367
 , "Tesla|Model 3": 3000
 , "Changan|Lumin": 2769
-, "other": 313164
+, "other": 293424
 });
 
-db.insert(db.countries.CN, "2026-05", db.dsTypes.AllCarsTotal, "https://cleantechnica.com/2026/06/13/the-big-ice-meltdown-mays-china-ev-sales-report/",
-{ "other": 1516667
+db.insert(db.countries.CN, "2026-05", db.dsTypes.AllCarsByBrand, "https://chinacarindex.com/sales?month=2026-05, https://cnevpost.com/2026/06/08/china-may-nev-penetration-record-high-retail-decline/",
+{ "BYD": 90642
+, "Geely": 84678
+, "Volkswagen": 69412
+, "Tesla": 47281
+, "Toyota": 40875
+, "Xiaomi": 32759
+, "Wuling": 31965
+, "Changan": 26057
+, "Leapmotor": 22306
+, "Mercedes-Benz": 16793
+, "MG": 15067
+, "Xpeng": 14160
+, "Nissan": 12936
+, "Nio": 11472
+, "Honda": 10744
+, "Deepal": 10594
+, "BMW": 9754
+, "GAC": 9471
+, "Zeekr": 9058
+, "Audi": 8709
+, "Chery": 8523
+, "GWM": 7886
+, "other": 918858
 });
 
-db.insert(db.countries.CN, "2026-05", db.dsTypes.ElectricCarsByModel, "https://cleantechnica.com/2026/06/13/the-big-ice-meltdown-mays-china-ev-sales-report/",
+db.insert(db.countries.CN, "2026-05", db.dsTypes.ElectricCarsByModel, "https://cleantechnica.com/2026/06/13/the-big-ice-meltdown-mays-china-ev-sales-report/, https://cnevpost.com/2026/06/08/china-may-nev-penetration-record-high-retail-decline/",
 { "Geely|EX2": 38751
 , "Tesla|Model Y": 28911
 , "Xiaomi|SU7": 24023
@@ -2281,18 +2382,39 @@ db.insert(db.countries.CN, "2026-05", db.dsTypes.ElectricCarsByModel, "https://c
 , "Nio|ES8": 11472
 , "BYD|Song EV": 9961
 , "BYD|Sealion 05 EV": 9850
+, "BYD|Seagull": 9822
+, "Xiaomi|YU7": 8736
 , "Chery|QQ3 EV": 8523
 , "BYD|Qin EV": 6913
 , "Geely|Panda Mini EV": 2728
 , "Changan|Lumin": 1980
-, "other": 332102
+, "other": 313544
 });
 
-db.insert(db.countries.CN, "2026-06", db.dsTypes.AllCarsTotal, "https://cleantechnica.com/2026/07/20/the-big-ice-meltdown-junes-china-ev-sales-report/",
-{ "other": 1593023
+db.insert(db.countries.CN, "2026-06", db.dsTypes.AllCarsByBrand, "https://chinacarindex.com/sales?month=2026-06, https://cnevpost.com/2026/07/08/china-nev-retail-sales-jun-2026/",
+{ "BYD": 91898
+, "Geely": 84401
+, "Volkswagen": 83485
+, "Toyota": 63522
+, "Tesla": 52920
+, "Leapmotor": 39962
+, "Xiaomi": 34738
+, "Changan": 30590
+, "Wuling": 26611
+, "Nio": 24475
+, "Chery": 20359
+, "MG": 14397
+, "Xpeng": 14160
+, "Deepal": 12228
+, "Honda": 10881
+, "BMW": 10549
+, "Nissan": 10329
+, "GAC": 9692
+, "Mercedes-Benz": 9600
+, "other": 957203
 });
 
-db.insert(db.countries.CN, "2026-06", db.dsTypes.ElectricCarsByModel, "https://cleantechnica.com/2026/07/20/the-big-ice-meltdown-junes-china-ev-sales-report/",
+db.insert(db.countries.CN, "2026-06", db.dsTypes.ElectricCarsByModel, "https://cleantechnica.com/2026/07/20/the-big-ice-meltdown-junes-china-ev-sales-report/, https://cnevpost.com/2026/07/08/china-nev-retail-sales-jun-2026/",
 { "Tesla|Model Y": 38654
 , "Geely|EX2": 33359
 , "BYD|Song EV": 25149
@@ -2309,20 +2431,40 @@ db.insert(db.countries.CN, "2026-06", db.dsTypes.ElectricCarsByModel, "https://c
 , "Wuling|Hongguang Mini EV": 12457
 , "BYD|Sealion 05 EV": 10013
 , "BYD|Sealion 06 EV": 9910
+, "Nio|ES8": 8966
 , "Nio|ES9": 8595
 , "BYD|Qin EV": 6926
 , "Nio|Firefly": 6914
 , "Leapmotor|C10 EV": 5093
 , "Geely|Panda Mini EV": 2675
 , "Chery|QQ3 EV": 10524
-, "other": 348293
+, "BYD|Seagull": 9825
+, "other": 329502
 });
 
-db.insert(db.countries.CN, "2026-07", db.dsTypes.AllCarsTotal, "https://cleantechnica.com/2026/08/22/the-ice-meltdown-continues-julys-china-ev-sales-report-44-bev-share/",
-{ "other": 1470455
+db.insert(db.countries.CN, "2026-07", db.dsTypes.AllCarsByBrand, "https://chinacarindex.com/sales?month=2026-07, https://cnevpost.com/2026/08/11/china-nev-retail-jul-2026-cpca/",
+{ "BYD": 83047
+, "Toyota": 75131
+, "Geely": 67044
+, "Volkswagen": 65340
+, "Leapmotor": 55251
+, "Xiaomi": 31267
+, "Tesla": 25158
+, "Wuling": 22683
+, "Chery": 19398
+, "Changan": 18871
+, "MG": 13157
+, "GAC": 11186
+, "BMW": 10355
+, "Nio": 10284
+, "Xpeng": 10237
+, "Mercedes-Benz": 9200
+, "Honda": 8102
+, "BAIC": 8093
+, "other": 917196
 });
 
-db.insert(db.countries.CN, "2026-07", db.dsTypes.ElectricCarsByModel, "https://cleantechnica.com/2026/08/22/the-ice-meltdown-continues-julys-china-ev-sales-report-44-bev-share/",
+db.insert(db.countries.CN, "2026-07", db.dsTypes.ElectricCarsByModel, "https://cleantechnica.com/2026/08/22/the-ice-meltdown-continues-julys-china-ev-sales-report-44-bev-share/, https://cnevpost.com/2026/08/11/china-nev-retail-jul-2026-cpca/",
 { "Geely|EX2": 32306
 , "Leapmotor|A10": 26424
 , "Tesla|Model Y": 25158
@@ -2336,19 +2478,42 @@ db.insert(db.countries.CN, "2026-07", db.dsTypes.ElectricCarsByModel, "https://c
 , "Chery|QQ3 EV": 10780
 , "Wuling|Hongguang Mini EV": 10458
 , "Nio|ES8": 10284
+, "Xiaomi|YU7": 10223
+, "Toyota|bZ3X": 9010
+, "BYD|Seagull": 8879
 , "BYD|Sealion 05 EV": 7903
 , "GAC|Aion i60 BEV": 6188
 , "BYD|Qin EV": 6021
 , "BYD|Sealion 06 EV": 5301
 , "BYD|Seal 06 EV": 4069
-, "other": 388671
+, "other": 360559
 });
 
-db.insert(db.countries.CN, "2026-08", db.dsTypes.AllCarsTotal, "https://cleantechnica.com/2026/09/19/the-unstoppable-rise-of-leapmotor-augusts-china-ev-sales-report-45-bev-share/",
-{ "other": 1500000
+db.insert(db.countries.CN, "2026-08", db.dsTypes.AllCarsByBrand, "https://chinacarindex.com/sales?month=2026-08, https://cnevpost.com/2026/09/08/china-aug-2026-nev-retail/",
+{ "BYD": 87331
+, "Geely": 86274
+, "Volkswagen": 71233
+, "Toyota": 67025
+, "Tesla": 50047
+, "Leapmotor": 49683
+, "Xiaomi": 30153
+, "Changan": 25986
+, "Wuling": 25728
+, "Chery": 21318
+, "MG": 13089
+, "Nissan": 12227
+, "GAC": 11027
+, "Nio": 10991
+, "GWM": 10178
+, "BMW": 9725
+, "Deepal": 9246
+, "Mercedes-Benz": 9200
+, "Honda": 8953
+, "Xpeng": 8424
+, "other": 923162
 });
 
-db.insert(db.countries.CN, "2026-08", db.dsTypes.ElectricCarsByModel, "https://cleantechnica.com/2026/09/19/the-unstoppable-rise-of-leapmotor-augusts-china-ev-sales-report-45-bev-share/",
+db.insert(db.countries.CN, "2026-08", db.dsTypes.ElectricCarsByModel, "https://cleantechnica.com/2026/09/19/the-unstoppable-rise-of-leapmotor-augusts-china-ev-sales-report-45-bev-share/, https://cnevpost.com/2026/09/08/china-aug-2026-nev-retail/",
 { "Geely|EX2": 39651
 , "Leapmotor|A10": 30652
 , "Tesla|Model Y": 29260
@@ -2362,20 +2527,40 @@ db.insert(db.countries.CN, "2026-08", db.dsTypes.ElectricCarsByModel, "https://c
 , "MG|4 EV": 13089
 , "Chery|QQ3 EV": 12579
 , "Wuling|Hongguang Mini EV": 11033
+, "Nio|ES8": 10991
+, "BYD|Seagull": 10103
+, "Toyota|bZ3X": 9216
 , "Xpeng|Mona L03": 8424
 , "Leapmotor|A05": 8340
 , "BYD|Sealion 05 EV": 7440
 , "BYD|Seal 06 EV": 6183
 , "BYD|Qin EV": 4987
 , "BYD|Sealion 06 EV": 4877
-, "other": 379109
+, "other": 371799
 });
 
-db.insert(db.countries.CN, "2026-09", db.dsTypes.AllCarsTotal, "https://cleantechnica.com/2026/10/17/ice-vehicle-sales-crash-49-while-ev-share-jumps-to-67-china-ev-sales-report-for-september/",
-{ "other": 1600000
+db.insert(db.countries.CN, "2026-09", db.dsTypes.AllCarsByBrand, "https://chinacarindex.com/sales?month=2026-09, https://cnevpost.com/2026/10/12/china-sept-2026-nev-retail-cpca/",
+{ "BYD": 101507
+, "Geely": 79967
+, "Toyota": 76174
+, "Volkswagen": 69550
+, "Tesla": 64837
+, "Leapmotor": 53952
+, "Changan": 27747
+, "Wuling": 27632
+, "Xiaomi": 27571
+, "MG": 27273
+, "Chery": 22216
+, "Deepal": 12648
+, "Xpeng": 12000
+, "Nio": 10539
+, "GAC": 10478
+, "BMW": 9975
+, "GWM": 9265
+, "other": 974669
 });
 
-db.insert(db.countries.CN, "2026-09", db.dsTypes.ElectricCarsByModel, "https://cleantechnica.com/2026/10/17/ice-vehicle-sales-crash-49-while-ev-share-jumps-to-67-china-ev-sales-report-for-september/",
+db.insert(db.countries.CN, "2026-09", db.dsTypes.ElectricCarsByModel, "https://cleantechnica.com/2026/10/17/ice-vehicle-sales-crash-49-while-ev-share-jumps-to-67-china-ev-sales-report-for-september/, https://cnevpost.com/2026/10/12/china-sept-2026-nev-retail-cpca/",
 { "Tesla|Model Y": 50359
 , "Geely|EX2": 44275
 , "BYD|Atto 2 EV": 22767
@@ -2388,11 +2573,15 @@ db.insert(db.countries.CN, "2026-09", db.dsTypes.ElectricCarsByModel, "https://c
 , "MG|4 EV": 13966
 , "Wuling|Hongguang Mini EV": 13630
 , "Chery|QQ3 EV": 12688
+, "Leapmotor|A05": 11945
 , "Xiaomi|YU7": 11820
+, "Nio|ES8": 10539
 , "MG|07 EV": 9901
+, "Toyota|bZ3X": 9855
 , "BYD|Sealion 06 EV": 9832
+, "BYD|Seagull": 9517
 , "BYD|Seal 06 EV": 7459
 , "BYD|Sealion 05 EV": 7050
 , "Deepal|S05 EV": 6547
-, "other": 409818
+, "other": 412962
 });
