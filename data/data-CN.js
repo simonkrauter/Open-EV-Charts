@@ -1872,11 +1872,27 @@ db.insert(db.countries.CN, "2024-12", db.dsTypes.ElectricCarsByModel, "https://c
 , "other": 424252
 });
 
-db.insert(db.countries.CN, "2025-01", db.dsTypes.AllCarsTotal, "https://cleantechnica.com/2025/02/19/geely-xiaomi-shine-in-china-january-ev-sales-report/",
-{ "other": 1842857
+db.insert(db.countries.CN, "2025-01", db.dsTypes.AllCarsByBrand, "https://chinacarindex.com/sales?month=2025-01, https://cnevpost.com/2025/02/11/china-jan-2025-nev-retail-cpca/",
+{ "Geely": 169361
+, "Volkswagen": 135616
+, "BYD": 89309
+, "Toyota": 58792
+, "Honda": 43783
+, "Changan": 40506
+, "Wuling": 37054
+, "Chery": 36144
+, "Audi": 33058
+, "Tesla": 25694
+, "BMW": 24700
+, "Nissan": 23959
+, "Mercedes-Benz": 23099
+, "Xiaomi": 22897
+, "Xpeng": 15225
+, "GWM": 11767
+, "other": 1003036
 });
 
-db.insert(db.countries.CN, "2025-01", db.dsTypes.ElectricCarsByModel, "https://cleantechnica.com/2025/02/19/geely-xiaomi-shine-in-china-january-ev-sales-report/",
+db.insert(db.countries.CN, "2025-01", db.dsTypes.ElectricCarsByModel, "https://cleantechnica.com/2025/02/19/geely-xiaomi-shine-in-china-january-ev-sales-report/, https://cnevpost.com/2025/02/11/china-jan-2025-nev-retail-cpca/",
 { "Geely|EX2": 28146
 , "Tesla|Model Y": 25694
 , "Wuling|Hongguang Mini EV": 24924
@@ -1888,14 +1904,30 @@ db.insert(db.countries.CN, "2025-01", db.dsTypes.ElectricCarsByModel, "https://c
 , "Geely|EX5 BEV": 12880
 , "Wuling|Bingo": 12130
 , "BYD|Song EV": 6379
-, "other": 237941
+, "other": 225655
 });
 
-db.insert(db.countries.CN, "2025-02", db.dsTypes.AllCarsTotal, "https://cleantechnica.com/2025/03/19/50-plugin-vehicle-market-share-in-china-february-2025-sales-report/",
-{ "other": 1390000
+db.insert(db.countries.CN, "2025-02", db.dsTypes.AllCarsByBrand, "https://chinacarindex.com/sales?month=2025-02, https://cnevpost.com/2025/03/10/china-feb-2025-nev-retail-cpca/",
+{ "BYD": 132909
+, "Geely": 118170
+, "Volkswagen": 95544
+, "Toyota": 43651
+, "Wuling": 32228
+, "Changan": 31143
+, "Mercedes-Benz": 29379
+, "Xiaomi": 23728
+, "Audi": 18979
+, "Tesla": 18771
+, "Xpeng": 15312
+, "Nissan": 14078
+, "Chery": 10608
+, "BMW": 9051
+, "Honda": 8359
+, "GWM": 8315
+, "other": 775775
 });
 
-db.insert(db.countries.CN, "2025-02", db.dsTypes.ElectricCarsByModel, "https://cleantechnica.com/2025/03/19/50-plugin-vehicle-market-share-in-china-february-2025-sales-report/",
+db.insert(db.countries.CN, "2025-02", db.dsTypes.ElectricCarsByModel, "https://cleantechnica.com/2025/03/19/50-plugin-vehicle-market-share-in-china-february-2025-sales-report/, https://cnevpost.com/2025/03/10/china-feb-2025-nev-retail-cpca/",
 { "Geely|EX2": 28588
 , "BYD|Seagull": 26958
 , "Xiaomi|SU7": 23728
@@ -1914,11 +1946,27 @@ db.insert(db.countries.CN, "2025-02", db.dsTypes.ElectricCarsByModel, "https://c
 , "other": 213304
 });
 
-db.insert(db.countries.CN, "2025-03", db.dsTypes.AllCarsTotal, "https://cleantechnica.com/2025/04/25/52-plugin-vehicle-market-share-in-china-march-2025-sales-report/",
-{ "other": 1900000
+db.insert(db.countries.CN, "2025-03", db.dsTypes.AllCarsByBrand, "https://chinacarindex.com/sales?month=2025-03, https://cnevpost.com/2025/04/09/china-nev-retail-mar-2025-cpca/",
+{ "BYD": 179507
+, "Volkswagen": 119206
+, "Geely": 108559
+, "Toyota": 81285
+, "Tesla": 74127
+, "Wuling": 55892
+, "Changan": 46938
+, "Mercedes-Benz": 42017
+, "Xiaomi": 29244
+, "Honda": 28512
+, "Audi": 27399
+, "Nissan": 20784
+, "Xpeng": 16593
+, "Chery": 15067
+, "BMW": 14422
+, "GWM": 12359
+, "other": 1068089
 });
 
-db.insert(db.countries.CN, "2025-03", db.dsTypes.ElectricCarsByModel, "https://cleantechnica.com/2025/04/25/52-plugin-vehicle-market-share-in-china-march-2025-sales-report/",
+db.insert(db.countries.CN, "2025-03", db.dsTypes.ElectricCarsByModel, "https://cleantechnica.com/2025/04/25/52-plugin-vehicle-market-share-in-china-march-2025-sales-report/, https://cnevpost.com/2025/04/09/china-nev-retail-mar-2025-cpca/",
 { "Tesla|Model Y": 48189
 , "Wuling|Hongguang Mini EV": 39957
 , "BYD|Seagull": 33965
@@ -1937,11 +1985,27 @@ db.insert(db.countries.CN, "2025-03", db.dsTypes.ElectricCarsByModel, "https://c
 , "other": 314672
 });
 
-db.insert(db.countries.CN, "2025-04", db.dsTypes.AllCarsTotal, "https://cleantechnica.com/2025/05/19/geely-xingyuan-takes-top-spot-in-china-april-2025-sales-report/",
-{ "other": 1738822
+db.insert(db.countries.CN, "2025-04", db.dsTypes.AllCarsByBrand, "https://chinacarindex.com/sales?month=2025-04, https://cnevpost.com/2025/05/11/china-nev-retail-905000-apr-2025/",
+{ "Geely": 150986
+, "BYD": 137168
+, "Volkswagen": 108385
+, "Toyota": 59698
+, "Wuling": 40572
+, "Changan": 34938
+, "Xiaomi": 28585
+, "Nissan": 24458
+, "BMW": 22442
+, "Chery": 22012
+, "Mercedes-Benz": 21904
+, "Tesla": 19984
+, "Xpeng": 14210
+, "Honda": 12400
+, "GWM": 11573
+, "Audi": 11000
+, "other": 1034685
 });
 
-db.insert(db.countries.CN, "2025-04", db.dsTypes.ElectricCarsByModel, "https://cleantechnica.com/2025/05/19/geely-xingyuan-takes-top-spot-in-china-april-2025-sales-report/",
+db.insert(db.countries.CN, "2025-04", db.dsTypes.ElectricCarsByModel, "https://cleantechnica.com/2025/05/19/geely-xingyuan-takes-top-spot-in-china-april-2025-sales-report/, https://cnevpost.com/2025/05/11/china-nev-retail-905000-apr-2025/",
 { "Geely|EX2": 36119
 , "BYD|Seagull": 34931
 , "Wuling|Hongguang Mini EV": 28990
@@ -1959,11 +2023,26 @@ db.insert(db.countries.CN, "2025-04", db.dsTypes.ElectricCarsByModel, "https://c
 , "other": 310701
 });
 
-db.insert(db.countries.CN, "2025-05", db.dsTypes.AllCarsTotal, "https://cleantechnica.com/2025/06/20/53-ev-share-in-china-may-2025-sales-report/",
-{ "other": 1900000
+db.insert(db.countries.CN, "2025-05", db.dsTypes.AllCarsByBrand, "https://chinacarindex.com/sales?month=2025-05, https://cnevpost.com/2025/06/09/china-nev-retail-sales-may-2025/",
+{ "BYD": 164483
+, "Volkswagen": 119167
+, "Geely": 113113
+, "Changan": 46877
+, "Wuling": 44567
+, "Tesla": 38588
+, "Toyota": 34451
+, "Honda": 28663
+, "Nissan": 28618
+, "Xiaomi": 28013
+, "BMW": 27036
+, "Chery": 26202
+, "Audi": 24009
+, "Mercedes-Benz": 22386
+, "Xpeng": 10900
+, "other": 1174927
 });
 
-db.insert(db.countries.CN, "2025-05", db.dsTypes.ElectricCarsByModel, "https://cleantechnica.com/2025/06/20/53-ev-share-in-china-may-2025-sales-report/",
+db.insert(db.countries.CN, "2025-05", db.dsTypes.ElectricCarsByModel, "https://cleantechnica.com/2025/06/20/53-ev-share-in-china-may-2025-sales-report/, https://cnevpost.com/2025/06/09/china-nev-retail-sales-may-2025/",
 { "Geely|EX2": 38715
 , "BYD|Seagull": 31105
 , "Wuling|Hongguang Mini EV": 29017
@@ -1979,14 +2058,30 @@ db.insert(db.countries.CN, "2025-05", db.dsTypes.ElectricCarsByModel, "https://c
 , "BYD|Song EV": 8265
 , "BYD|Sealion 05 EV": 11494
 , "Leapmotor|C10 EV": 7355
-, "other": 312385
+, "other": 330385
 });
 
-db.insert(db.countries.CN, "2025-06", db.dsTypes.AllCarsTotal, "https://cleantechnica.com/2025/07/21/53-ev-share-in-china-june-2025-sales-report/",
-{ "other": 2068986
+db.insert(db.countries.CN, "2025-06", db.dsTypes.AllCarsByBrand, "https://chinacarindex.com/sales?month=2025-06, https://cnevpost.com/2025/07/08/china-nev-retail-1-11-million-jun-2025/",
+{ "BYD": 198182
+, "Volkswagen": 136364
+, "Geely": 89001
+, "Toyota": 64842
+, "Tesla": 61484
+, "Changan": 44269
+, "Wuling": 39013
+, "Mercedes-Benz": 38565
+, "Honda": 30529
+, "Audi": 28169
+, "BMW": 27366
+, "Xiaomi": 25459
+, "Nissan": 24447
+, "Chery": 16288
+, "Leapmotor": 14312
+, "Xpeng": 14111
+, "other": 1231599
 });
 
-db.insert(db.countries.CN, "2025-06", db.dsTypes.ElectricCarsByModel, "https://cleantechnica.com/2025/07/21/53-ev-share-in-china-june-2025-sales-report/",
+db.insert(db.countries.CN, "2025-06", db.dsTypes.ElectricCarsByModel, "https://cleantechnica.com/2025/07/21/53-ev-share-in-china-june-2025-sales-report/, https://cnevpost.com/2025/07/08/china-nev-retail-1-11-million-jun-2025/",
 { "Tesla|Model Y": 44848
 , "Geely|EX2": 40891
 , "BYD|Seagull": 30708
@@ -2005,14 +2100,28 @@ db.insert(db.countries.CN, "2025-06", db.dsTypes.ElectricCarsByModel, "https://c
 , "BYD|Seal 06 EV": 4263
 , "Xiaomi|YU7": 2234
 , "Leapmotor|B10": 14312
-, "other": 323647
+, "other": 324647
 });
 
-db.insert(db.countries.CN, "2025-07", db.dsTypes.AllCarsTotal, "https://cleantechnica.com/2025/08/22/have-we-reached-peak-byd-and-peak-phev-july-2025-china-ev-sales-report/",
-{ "other": 1792647
+db.insert(db.countries.CN, "2025-07", db.dsTypes.AllCarsByBrand, "https://chinacarindex.com/sales?month=2025-07, https://cnevpost.com/2025/08/08/china-jul-nev-retail-falls-below-1-million/",
+{ "BYD": 155929
+, "Geely": 135206
+, "Volkswagen": 115442
+, "Toyota": 58446
+, "Changan": 41409
+, "Wuling": 39223
+, "Tesla": 30766
+, "Xiaomi": 30452
+, "Nissan": 26337
+, "Chery": 26076
+, "Xpeng": 15704
+, "Leapmotor": 11323
+, "BMW": 11199
+, "Audi": 10778
+, "other": 1117710
 });
 
-db.insert(db.countries.CN, "2025-07", db.dsTypes.ElectricCarsByModel, "https://cleantechnica.com/2025/08/22/have-we-reached-peak-byd-and-peak-phev-july-2025-china-ev-sales-report/",
+db.insert(db.countries.CN, "2025-07", db.dsTypes.ElectricCarsByModel, "https://cleantechnica.com/2025/08/22/have-we-reached-peak-byd-and-peak-phev-july-2025-china-ev-sales-report/, https://cnevpost.com/2025/08/08/china-jul-nev-retail-falls-below-1-million/",
 { "Geely|EX2": 44274
 , "Tesla|Model Y": 30766
 , "Wuling|Hongguang Mini EV": 27337
@@ -2034,11 +2143,28 @@ db.insert(db.countries.CN, "2025-07", db.dsTypes.ElectricCarsByModel, "https://c
 , "other": 326148
 });
 
-db.insert(db.countries.CN, "2025-08", db.dsTypes.AllCarsTotal, "https://cleantechnica.com/2025/09/20/byd-down-21-phevs-down-7-yoy-august-2025-china-ev-sales-report/",
-{ "other": 2017647
+db.insert(db.countries.CN, "2025-08", db.dsTypes.AllCarsByBrand, "https://chinacarindex.com/sales?month=2025-08, https://cnevpost.com/2025/09/08/china-nev-retail-aug-2025/",
+{ "BYD": 169553
+, "Volkswagen": 126406
+, "Geely": 111823
+, "Toyota": 62385
+, "Tesla": 57152
+, "Wuling": 49906
+, "Changan": 40386
+, "Xiaomi": 36396
+, "Chery": 28272
+, "Nissan": 27695
+, "Honda": 25206
+, "Xpeng": 15333
+, "GWM": 14457
+, "Leapmotor": 13384
+, "Audi": 12941
+, "BMW": 12157
+, "Mercedes-Benz": 11951
+, "other": 1179597
 });
 
-db.insert(db.countries.CN, "2025-08", db.dsTypes.ElectricCarsByModel, "https://cleantechnica.com/2025/09/20/byd-down-21-phevs-down-7-yoy-august-2025-china-ev-sales-report/",
+db.insert(db.countries.CN, "2025-08", db.dsTypes.ElectricCarsByModel, "https://cleantechnica.com/2025/09/20/byd-down-21-phevs-down-7-yoy-august-2025-china-ev-sales-report/, https://cnevpost.com/2025/09/08/china-nev-retail-aug-2025/",
 { "Geely|EX2": 46057
 , "Tesla|Model Y": 39413
 , "Wuling|Hongguang Mini EV": 37828
@@ -2061,11 +2187,29 @@ db.insert(db.countries.CN, "2025-08", db.dsTypes.ElectricCarsByModel, "https://c
 , "other": 353867
 });
 
-db.insert(db.countries.CN, "2025-09", db.dsTypes.AllCarsTotal, "https://cleantechnica.com/2025/10/30/bevs-up-29-yoy-phevs-down-3-yoy-september-2025-china-ev-sales-report/",
-{ "other": 2232596
+db.insert(db.countries.CN, "2025-09", db.dsTypes.AllCarsByBrand, "https://chinacarindex.com/sales?month=2025-09, https://cnevpost.com/2025/10/13/china-nev-retail-sept-2025/",
+{ "BYD": 197967
+, "Geely": 134092
+, "Volkswagen": 130948
+, "Tesla": 71525
+, "Toyota": 69237
+, "Wuling": 51743
+, "Xiaomi": 41948
+, "Changan": 41412
+, "Nissan": 33323
+, "Chery": 29296
+, "Honda": 27575
+, "Leapmotor": 25315
+, "Xpeng": 22528
+, "GWM": 17524
+, "Audi": 16011
+, "Deepal": 13163
+, "Mercedes-Benz": 13103
+, "BMW": 12569
+, "other": 1291721
 });
 
-db.insert(db.countries.CN, "2025-09", db.dsTypes.ElectricCarsByModel, "https://cleantechnica.com/2025/10/30/bevs-up-29-yoy-phevs-down-3-yoy-september-2025-china-ev-sales-report/",
+db.insert(db.countries.CN, "2025-09", db.dsTypes.ElectricCarsByModel, "https://cleantechnica.com/2025/10/30/bevs-up-29-yoy-phevs-down-3-yoy-september-2025-china-ev-sales-report/, https://cnevpost.com/2025/10/13/china-nev-retail-sept-2025/",
 { "Wuling|Hongguang Mini EV": 51743
 , "Tesla|Model Y": 51173
 , "Geely|EX2": 48080
@@ -2088,11 +2232,28 @@ db.insert(db.countries.CN, "2025-09", db.dsTypes.ElectricCarsByModel, "https://c
 , "other": 410185
 });
 
-db.insert(db.countries.CN, "2025-10", db.dsTypes.AllCarsTotal, "https://cleantechnica.com/2025/11/20/a-tale-of-two-markets-bevs-up-20-yoy-phevs-down-10-yoy-in-china/",
-{ "other": 2268129
+db.insert(db.countries.CN, "2025-10", db.dsTypes.AllCarsByBrand, "https://chinacarindex.com/sales?month=2025-10, https://cnevpost.com/2025/11/10/china-nev-retail-oct-2025/",
+{ "Geely": 157336
+, "Volkswagen": 134047
+, "BYD": 120820
+, "Wuling": 78754
+, "Toyota": 71549
+, "Changan": 48714
+, "Xiaomi": 48654
+, "Nissan": 33903
+, "Honda": 30590
+, "Leapmotor": 30538
+, "Chery": 27158
+, "Tesla": 19488
+, "GWM": 18875
+, "Xpeng": 16309
+, "BMW": 13436
+, "Mercedes-Benz": 12824
+, "Audi": 12277
+, "other": 1366728
 });
 
-db.insert(db.countries.CN, "2025-10", db.dsTypes.ElectricCarsByModel, "https://cleantechnica.com/2025/11/20/a-tale-of-two-markets-bevs-up-20-yoy-phevs-down-10-yoy-in-china/",
+db.insert(db.countries.CN, "2025-10", db.dsTypes.ElectricCarsByModel, "https://cleantechnica.com/2025/11/20/a-tale-of-two-markets-bevs-up-20-yoy-phevs-down-10-yoy-in-china/, https://cnevpost.com/2025/11/10/china-nev-retail-oct-2025/",
 { "Wuling|Hongguang Mini EV": 61506
 , "Geely|EX2": 44239
 , "Xiaomi|YU7": 33662
@@ -2111,11 +2272,28 @@ db.insert(db.countries.CN, "2025-10", db.dsTypes.ElectricCarsByModel, "https://c
 , "other": 476594
 });
 
-db.insert(db.countries.CN, "2025-11", db.dsTypes.AllCarsTotal, "https://cleantechnica.com/2025/12/22/record-month-for-ev-sales-in-china/",
-{ "other": 2235135
+db.insert(db.countries.CN, "2025-11", db.dsTypes.AllCarsByBrand, "https://chinacarindex.com/sales?month=2025-11, https://cnevpost.com/2025/12/08/chinas-nov-2025-nev-retail/",
+{ "Geely": 159461
+, "BYD": 139401
+, "Volkswagen": 130079
+, "Wuling": 74715
+, "Tesla": 73145
+, "Toyota": 65720
+, "Xiaomi": 46249
+, "Nissan": 38434
+, "Leapmotor": 28791
+, "Chery": 26089
+, "GWM": 16252
+, "Audi": 15350
+, "Xpeng": 14846
+, "MG": 13574
+, "Honda": 13441
+, "BMW": 13397
+, "Changan": 13300
+, "other": 1342756
 });
 
-db.insert(db.countries.CN, "2025-11", db.dsTypes.ElectricCarsByModel, "https://cleantechnica.com/2025/12/22/record-month-for-ev-sales-in-china/",
+db.insert(db.countries.CN, "2025-11", db.dsTypes.ElectricCarsByModel, "https://cleantechnica.com/2025/12/22/record-month-for-ev-sales-in-china/, https://cnevpost.com/2025/12/08/chinas-nov-2025-nev-retail/",
 { "Wuling|Hongguang Mini EV": 56756
 , "Tesla|Model Y": 47132
 , "Geely|EX2": 42038
@@ -2135,11 +2313,28 @@ db.insert(db.countries.CN, "2025-11", db.dsTypes.ElectricCarsByModel, "https://c
 , "other": 447976
 });
 
-db.insert(db.countries.CN, "2025-12", db.dsTypes.AllCarsTotal, "https://cleantechnica.com/2026/01/20/another-record-month-for-ev-sales-in-china/",
-{ "other": 2271186
+db.insert(db.countries.CN, "2025-12", db.dsTypes.AllCarsByBrand, "https://chinacarindex.com/sales?month=2025-12, https://cnevpost.com/2026/01/09/china-dec-2025-nev-retail-record-high/",
+{ "BYD": 154984
+, "Volkswagen": 129325
+, "Tesla": 93843
+, "Toyota": 76944
+, "Geely": 61951
+, "Wuling": 41705
+, "Xiaomi": 39089
+, "Honda": 36484
+, "Chery": 34169
+, "Audi": 33111
+, "Changan": 28229
+, "Mercedes-Benz": 26607
+, "BMW": 25475
+, "Nissan": 23964
+, "Nio": 22258
+, "MG": 14056
+, "Xpeng": 12378
+, "other": 1406428
 });
 
-db.insert(db.countries.CN, "2025-12", db.dsTypes.ElectricCarsByModel, "https://cleantechnica.com/2026/01/20/another-record-month-for-ev-sales-in-china/",
+db.insert(db.countries.CN, "2025-12", db.dsTypes.ElectricCarsByModel, "https://cleantechnica.com/2026/01/20/another-record-month-for-ev-sales-in-china/, https://cnevpost.com/2026/01/09/china-dec-2025-nev-retail-record-high/",
 { "Tesla|Model Y": 65874
 , "Xiaomi|YU7": 39089
 , "Geely|EX2": 36147
@@ -2153,7 +2348,7 @@ db.insert(db.countries.CN, "2025-12", db.dsTypes.ElectricCarsByModel, "https://c
 , "BYD|Atto 2 EV": 18766
 , "BYD|Seagull": 18307
 , "BYD|Dolphin": 15602
-, "other": 478380
+, "other": 465465
 });
 
 db.insert(db.countries.CN, "2026-01", db.dsTypes.AllCarsByBrand, "https://chinacarindex.com/sales?month=2026-01, https://cnevpost.com/2026/02/12/china-jan-nev-retail-sales-1st-drop-2-years/",
