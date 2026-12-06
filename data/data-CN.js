@@ -1590,8 +1590,22 @@ db.insert(db.countries.CN, "2023-12", db.dsTypes.ElectricCarsByModel, "https://c
 , "other": 258662
 });
 
-db.insert(db.countries.CN, "2024-01", db.dsTypes.AllCarsTotal, "https://cleantechnica.com/2024/02/27/geely-aito-who-shine-in-china-in-rising-18-market-share-in-january/",
-{ "other": 2087500
+db.insert(db.countries.CN, "2024-01", db.dsTypes.AllCarsByBrand, "https://chinacarindex.com/sales?month=2024-01, https://cnevpost.com/2024/02/08/china-nev-retail-at-668000-in-jan/",
+{ "Volkswagen": 138170
+, "Changan": 106741
+, "BYD": 101537
+, "Toyota": 95474
+, "Honda": 89783
+, "Geely": 89095
+, "Tesla": 39881
+, "BMW": 39733
+, "Chery": 36180
+, "Audi": 30780
+, "Nissan": 30384
+, "Wuling": 27266
+, "GWM": 22846
+, "Hyundai": 11301
+, "other": 1175829
 });
 
 db.insert(db.countries.CN, "2024-01", db.dsTypes.ElectricCarsByModel, "https://cleantechnica.com/2024/02/27/geely-aito-who-shine-in-china-in-rising-18-market-share-in-january/",
@@ -1611,11 +1625,27 @@ db.insert(db.countries.CN, "2024-01", db.dsTypes.ElectricCarsByModel, "https://c
 , "BYD|Qin EV": 4613
 , "BYD|Han EV": 2601
 , "BYD|Tang EV": 811
-, "other": 180150
+, "other": 180400
 });
 
-db.insert(db.countries.CN, "2024-02", db.dsTypes.AllCarsTotal, "https://cleantechnica.com/2024/03/31/33-plugin-vehicle-market-share-in-china-february-2024-sales-report/",
-{ "other": 1333333
+db.insert(db.countries.CN, "2024-02", db.dsTypes.AllCarsByBrand, "https://chinacarindex.com/sales?month=2024-02, https://cnevpost.com/2024/03/08/china-nev-retail-388000-in-feb-2024/",
+{ "Volkswagen": 88858
+, "BYD": 69433
+, "Toyota": 43028
+, "Geely": 35278
+, "Changan": 33121
+, "Mercedes-Benz": 31638
+, "Tesla": 30141
+, "Wuling": 28462
+, "Nissan": 26558
+, "Audi": 17695
+, "BMW": 17411
+, "Chery": 15456
+, "Honda": 14466
+, "GAC": 11256
+, "GWM": 10848
+, "Hyundai": 7066
+, "other": 614285
 });
 
 db.insert(db.countries.CN, "2024-02", db.dsTypes.ElectricCarsByModel, "https://cleantechnica.com/2024/03/31/33-plugin-vehicle-market-share-in-china-february-2024-sales-report/",
@@ -1632,11 +1662,27 @@ db.insert(db.countries.CN, "2024-02", db.dsTypes.ElectricCarsByModel, "https://c
 , "BYD|Qin EV": 3610
 , "BYD|Song EV": 2597
 , "BYD|Han EV": 2378
-, "other": 185601
+, "other": 113268
 });
 
-db.insert(db.countries.CN, "2024-03", db.dsTypes.AllCarsTotal, "https://cleantechnica.com/2024/04/27/43-plugin-vehicle-market-share-in-china-march-2024-sales-report/",
-{ "other": 1727907
+db.insert(db.countries.CN, "2024-03", db.dsTypes.AllCarsByBrand, "https://chinacarindex.com/sales?month=2024-03, https://cnevpost.com/2024/04/09/china-nev-retail-in-mar-2024/",
+{ "BYD": 182562
+, "Volkswagen": 94865
+, "Toyota": 64048
+, "Tesla": 62398
+, "Mercedes-Benz": 49390
+, "Nissan": 38998
+, "Audi": 38702
+, "Changan": 37201
+, "GAC": 27765
+, "Wuling": 27365
+, "Geely": 27007
+, "BMW": 23043
+, "GWM": 13811
+, "Honda": 11568
+, "Hyundai": 10525
+, "Chery": 9770
+, "other": 967982
 });
 
 db.insert(db.countries.CN, "2024-03", db.dsTypes.ElectricCarsByModel, "https://cleantechnica.com/2024/04/27/43-plugin-vehicle-market-share-in-china-march-2024-sales-report/",
@@ -1654,11 +1700,26 @@ db.insert(db.countries.CN, "2024-03", db.dsTypes.ElectricCarsByModel, "https://c
 , "BYD|Song EV": 11244
 , "Zeekr|001": 7503
 , "BYD|Han EV": 6003
-, "other": 249911
+, "other": 194097
 });
 
-db.insert(db.countries.CN, "2024-04", db.dsTypes.AllCarsTotal, "https://cleantechnica.com/2024/05/26/44-plugin-vehicle-market-share-in-china-april-2024-sales-report/",
-{ "other": 1597727
+db.insert(db.countries.CN, "2024-04", db.dsTypes.AllCarsByBrand, "https://chinacarindex.com/sales?month=2024-04, https://cnevpost.com/2024/05/10/china-nev-retail-apr-2024/",
+{ "BYD": 190623
+, "Volkswagen": 72968
+, "Toyota": 56968
+, "Honda": 37791
+, "Geely": 36573
+, "Nissan": 32664
+, "Audi": 32572
+, "Tesla": 31421
+, "Wuling": 24194
+, "GAC": 23390
+, "BMW": 21160
+, "Mercedes-Benz": 20516
+, "Changan": 18738
+, "Zeekr": 11267
+, "Chery": 10672
+, "other": 910483
 });
 
 db.insert(db.countries.CN, "2024-04", db.dsTypes.ElectricCarsByModel, "https://cleantechnica.com/2024/05/26/44-plugin-vehicle-market-share-in-china-april-2024-sales-report/",
@@ -1679,11 +1740,27 @@ db.insert(db.countries.CN, "2024-04", db.dsTypes.ElectricCarsByModel, "https://c
 , "Changan|Lumin": 6890
 , "Nio|ET5": 6710
 , "Tesla|Model 3": 5065
-, "other": 199932
+, "other": 189523
 });
 
-db.insert(db.countries.CN, "2024-05", db.dsTypes.AllCarsTotal, "https://cleantechnica.com/2024/07/02/47-plugin-vehicle-market-share-in-china-ev-sales-report/",
-{ "other": 1736170
+db.insert(db.countries.CN, "2024-05", db.dsTypes.AllCarsByBrand, "https://chinacarindex.com/sales?month=2024-05, https://cnevpost.com/2024/06/11/china-nev-retail-may-2024/",
+{ "BYD": 185325
+, "Volkswagen": 81565
+, "Toyota": 60853
+, "Tesla": 55215
+, "Nissan": 42637
+, "Mercedes-Benz": 39150
+, "Geely": 35147
+, "Honda": 34988
+, "Changan": 34652
+, "GAC": 33847
+, "Wuling": 30311
+, "Audi": 24070
+, "BMW": 23209
+, "Zeekr": 13480
+, "Chery": 11618
+, "GWM": 9365
+, "other": 994568
 });
 
 db.insert(db.countries.CN, "2024-05", db.dsTypes.ElectricCarsByModel, "https://cleantechnica.com/2024/07/02/47-plugin-vehicle-market-share-in-china-ev-sales-report/",
@@ -1702,11 +1779,27 @@ db.insert(db.countries.CN, "2024-05", db.dsTypes.ElectricCarsByModel, "https://c
 , "GAC|Aion S": 9847
 , "BYD|Han EV": 9337
 , "BYD|Tang EV": 1697
-, "other": 255030
+, "other": 246541
 });
 
-db.insert(db.countries.CN, "2024-06", db.dsTypes.AllCarsTotal, "https://cleantechnica.com/2024/07/30/half-of-car-sales-in-china-are-now-plugins/",
-{ "other": 1755511
+db.insert(db.countries.CN, "2024-06", db.dsTypes.AllCarsByBrand, "https://chinacarindex.com/sales?month=2024-06, https://cnevpost.com/2024/07/08/china-nev-retail-jun-2024/",
+{ "BYD": 177333
+, "Volkswagen": 95783
+, "Toyota": 79194
+, "Tesla": 62261
+, "Mercedes-Benz": 40700
+, "Audi": 37989
+, "Geely": 35926
+, "GAC": 30458
+, "Honda": 28534
+, "Nissan": 25573
+, "Wuling": 21362
+, "Zeekr": 14383
+, "Xiaomi": 14296
+, "BMW": 13461
+, "Chery": 12521
+, "Changan": 10770
+, "other": 1066456
 });
 
 db.insert(db.countries.CN, "2024-06", db.dsTypes.ElectricCarsByModel, "https://cleantechnica.com/2024/07/30/half-of-car-sales-in-china-are-now-plugins/",
@@ -1728,11 +1821,26 @@ db.insert(db.countries.CN, "2024-06", db.dsTypes.ElectricCarsByModel, "https://c
 , "Volkswagen|ID.4": 6854
 , "BYD|Han EV": 5957
 , "BYD|Song EV": 2794
-, "other": 229505
+, "other": 240005
 });
 
-db.insert(db.countries.CN, "2024-07", db.dsTypes.AllCarsTotal, "https://cleantechnica.com/2024/09/01/most-car-sales-51-in-china-are-now-plugins-full-report/",
-{ "other": 1729507
+db.insert(db.countries.CN, "2024-07", db.dsTypes.AllCarsByBrand, "https://chinacarindex.com/sales?month=2024-07, https://cnevpost.com/2024/08/08/china-nev-retail-jul-2024-cpca/",
+{ "BYD": 225455
+, "Volkswagen": 95895
+, "Toyota": 82328
+, "Tesla": 46227
+, "Mercedes-Benz": 40579
+, "Changan": 31842
+, "GAC": 30325
+, "Wuling": 30301
+, "Geely": 27446
+, "Audi": 23823
+, "Chery": 23325
+, "Nissan": 21618
+, "Honda": 20152
+, "Xiaomi": 13120
+, "BMW": 11384
+, "other": 996180
 });
 
 db.insert(db.countries.CN, "2024-07", db.dsTypes.ElectricCarsByModel, "https://cleantechnica.com/2024/09/01/most-car-sales-51-in-china-are-now-plugins-full-report/",
@@ -1750,11 +1858,25 @@ db.insert(db.countries.CN, "2024-07", db.dsTypes.ElectricCarsByModel, "https://c
 , "BYD|Han EV": 6058
 , "BYD|Song EV": 3873
 , "BYD|Tang EV": 711
-, "other": 258761
+, "other": 272761
 });
 
-db.insert(db.countries.CN, "2024-08", db.dsTypes.AllCarsTotal, "https://cleantechnica.com/2024/09/27/most-car-sales-54-in-china-are-now-plugins-full-report/",
-{ "other": 1880645
+db.insert(db.countries.CN, "2024-08", db.dsTypes.AllCarsByBrand, "https://chinacarindex.com/sales?month=2024-08, https://cnevpost.com/2024/09/09/china-nev-retail-exceeds-1-million-aug-2024/",
+{ "BYD": 289235
+, "Volkswagen": 111500
+, "Toyota": 74793
+, "Tesla": 63456
+, "Wuling": 48646
+, "Geely": 40375
+, "Changan": 40123
+, "Mercedes-Benz": 30300
+, "GAC": 27335
+, "Audi": 25315
+, "Chery": 24173
+, "Nissan": 23803
+, "Xiaomi": 13111
+, "Honda": 12105
+, "other": 1080730
 });
 
 db.insert(db.countries.CN, "2024-08", db.dsTypes.ElectricCarsByModel, "https://cleantechnica.com/2024/09/27/most-car-sales-54-in-china-are-now-plugins-full-report/",
@@ -1777,8 +1899,24 @@ db.insert(db.countries.CN, "2024-08", db.dsTypes.ElectricCarsByModel, "https://c
 , "other": 251582
 });
 
-db.insert(db.countries.CN, "2024-09", db.dsTypes.AllCarsTotal, "https://cleantechnica.com/2024/10/22/53-of-car-sales-in-china-are-now-plugins-full-report/",
-{ "other": 2076446
+db.insert(db.countries.CN, "2024-09", db.dsTypes.AllCarsByBrand, "https://chinacarindex.com/sales?month=2024-09, https://cnevpost.com/2024/10/12/china-nev-retail-sept-2024-cpca/",
+{ "BYD": 277741
+, "Volkswagen": 127199
+, "Toyota": 82766
+, "Geely": 76323
+, "Tesla": 72200
+, "Wuling": 52954
+, "Changan": 40312
+, "Nissan": 33404
+, "Audi": 29237
+, "Mercedes-Benz": 29188
+, "Chery": 28337
+, "GAC": 14612
+, "Honda": 13915
+, "Xiaomi": 13559
+, "Deepal": 12152
+, "GWM": 11860
+, "other": 1193241
 });
 
 db.insert(db.countries.CN, "2024-09", db.dsTypes.ElectricCarsByModel, "https://cleantechnica.com/2024/10/22/53-of-car-sales-in-china-are-now-plugins-full-report/",
@@ -1802,8 +1940,23 @@ db.insert(db.countries.CN, "2024-09", db.dsTypes.ElectricCarsByModel, "https://c
 , "other": 313172
 });
 
-db.insert(db.countries.CN, "2024-10", db.dsTypes.AllCarsTotal, "https://cleantechnica.com/2024/11/22/53-of-car-sales-in-china-are-now-plugins-full-report-2/",
-{ "other": 2244308
+db.insert(db.countries.CN, "2024-10", db.dsTypes.AllCarsByBrand, "https://chinacarindex.com/sales?month=2024-10, https://cnevpost.com/2024/11/08/china-nev-retail-oct-2024-cpca/",
+{ "BYD": 325968
+, "Volkswagen": 148856
+, "Geely": 98405
+, "Toyota": 91602
+, "Wuling": 58291
+, "Changan": 54460
+, "Tesla": 36204
+, "Honda": 31951
+, "Nissan": 31942
+, "Audi": 27538
+, "Chery": 21625
+, "Xiaomi": 20726
+, "Mercedes-Benz": 14500
+, "GWM": 14378
+, "GAC": 13587
+, "other": 1269967
 });
 
 db.insert(db.countries.CN, "2024-10", db.dsTypes.ElectricCarsByModel, "https://cleantechnica.com/2024/11/22/53-of-car-sales-in-china-are-now-plugins-full-report-2/",
@@ -1826,8 +1979,22 @@ db.insert(db.countries.CN, "2024-10", db.dsTypes.ElectricCarsByModel, "https://c
 , "other": 319375
 });
 
-db.insert(db.countries.CN, "2024-11", db.dsTypes.AllCarsTotal, "https://cleantechnica.com/2024/12/20/52-of-car-sales-in-china-are-now-plugins-full-report/",
-{ "other": 2420000
+db.insert(db.countries.CN, "2024-11", db.dsTypes.AllCarsByBrand, "https://chinacarindex.com/sales?month=2024-11, https://cnevpost.com/2024/12/09/china-nev-retail-new-record-high-nov-2024/",
+{ "BYD": 307476
+, "Volkswagen": 149256
+, "Geely": 99162
+, "Toyota": 73686
+, "Tesla": 73490
+, "Wuling": 61585
+, "Changan": 55950
+, "Chery": 35120
+, "Honda": 33106
+, "Nissan": 32977
+, "Audi": 30824
+, "Mercedes-Benz": 28127
+, "Xiaomi": 23156
+, "GWM": 15376
+, "other": 1403709
 });
 
 db.insert(db.countries.CN, "2024-11", db.dsTypes.ElectricCarsByModel, "https://cleantechnica.com/2024/12/20/52-of-car-sales-in-china-are-now-plugins-full-report/",
@@ -1851,8 +2018,23 @@ db.insert(db.countries.CN, "2024-11", db.dsTypes.ElectricCarsByModel, "https://c
 , "other": 371559
 });
 
-db.insert(db.countries.CN, "2024-12", db.dsTypes.AllCarsTotal, "https://cleantechnica.com/2025/01/27/25-of-new-car-sales-in-china-were-100-electric-in-2024/",
-{ "other": 2601887
+db.insert(db.countries.CN, "2024-12", db.dsTypes.AllCarsByBrand, "https://chinacarindex.com/sales?month=2024-12, https://cnevpost.com/2025/01/09/china-nev-retail-record-dec-2024-penetration-decline/",
+{ "BYD": 270550
+, "Volkswagen": 180002
+, "Tesla": 82927
+, "Toyota": 81795
+, "Honda": 79272
+, "Geely": 78853
+, "Wuling": 68504
+, "Chery": 52702
+, "Changan": 47656
+, "Nissan": 37272
+, "GWM": 36417
+, "Audi": 34866
+, "Mercedes-Benz": 32978
+, "Xiaomi": 25815
+, "Xpeng": 15877
+, "other": 1509514
 });
 
 db.insert(db.countries.CN, "2024-12", db.dsTypes.ElectricCarsByModel, "https://cleantechnica.com/2025/01/27/25-of-new-car-sales-in-china-were-100-electric-in-2024/",
@@ -1869,7 +2051,7 @@ db.insert(db.countries.CN, "2024-12", db.dsTypes.ElectricCarsByModel, "https://c
 , "BYD|Dolphin": 14439
 , "BYD|Han EV": 8853
 , "BYD|Qin EV": 7035
-, "other": 424252
+, "other": 431705
 });
 
 db.insert(db.countries.CN, "2025-01", db.dsTypes.AllCarsByBrand, "https://chinacarindex.com/sales?month=2025-01, https://cnevpost.com/2025/02/11/china-jan-2025-nev-retail-cpca/",
