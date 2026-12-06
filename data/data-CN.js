@@ -2585,3 +2585,46 @@ db.insert(db.countries.CN, "2026-09", db.dsTypes.ElectricCarsByModel, "https://c
 , "Deepal|S05 EV": 6547
 , "other": 412962
 });
+
+db.insert(db.countries.CN, "2026-10", db.dsTypes.AllCarsByBrand, "https://chinacarindex.com/sales?month=2026-10, https://cnevpost.com/2026/11/09/china-oct-2026-nev-retail-sales-cpca/",
+{ "BYD": 113714
+, "Geely": 102446
+, "Volkswagen": 83136
+, "Toyota": 65360
+, "Xiaomi": 50123
+, "Leapmotor": 47298
+, "Wuling": 39849
+, "Changan": 30127
+, "MG": 26669
+, "Xpeng": 16563
+, "GAC": 14158
+, "Chery": 14041
+, "BAIC": 13647
+, "Deepal": 11411
+, "BMW": 11034
+, "GWM": 11006
+, "other": 992418
+});
+
+db.insert(db.countries.CN, "2026-10", db.dsTypes.ElectricCarsByModel, "https://cleantechnica.com/2026/11/21/ev-share-jumps-to-68-and-small-bevs-rise-to-power-china-ev-sales-report-for-october/, https://cnevpost.com/2026/11/09/china-oct-2026-nev-retail-sales-cpca/",
+{ "Geely|EX2": 50190
+, "BYD|Atto 2 EV": 28514
+, "Leapmotor|A10": 27247
+, "Xiaomi|SkyNomad N-Series": 27132
+, "Wuling|Hongguang Mini EV": 24518
+, "BYD|Dolphin": 17160
+, "BYD|Song EV": 16844
+, "Xpeng|Mona L03": 16563
+, "MG|4 EV": 15503
+, "Wuling|Bingo Pro": 15331
+, "Chery|QQ3 EV": 14041
+, "Xiaomi|SU7": 12954
+, "Volkswagen|ID. Aura T6": 12032
+, "BYD|Sealion 05 EV": 10322
+, "BYD|Seagull": 10134
+, "BYD|Sealion 06 EV": 10101
+, "Xiaomi|YU7": 10037
+, "Leapmotor|A05": 9249
+, "MG|07 EV": 9005
+, "other": 433123
+});
