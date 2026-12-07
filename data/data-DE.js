@@ -10655,3 +10655,132 @@ db.insert(db.countries.DE, "2026-10", db.dsTypes.ElectricCarsByModel, "https://w
 , "Zeekr|other": 80
 , "other": 880
 });
+
+db.insert(db.countries.DE, "2026-11", db.dsTypes.AllCarsByBrand, "https://www.kba.de/SharedDocs/Downloads/DE/Statistik/Fahrzeuge/FZ10/fz10_2026_11.xlsx?__blob=publicationFile&v=2",
+{ "Volkswagen": 49336
+, "Mercedes-Benz": 28613
+, "BMW": 22639
+, "Škoda": 17228
+, "Audi": 17012
+, "Opel": 10034
+, "Ford": 8237
+, "BYD": 7681
+, "Cupra": 7203
+, "Hyundai": 6723
+, "Dacia": 6550
+, "Kia": 6310
+, "Tesla": 6292
+, "Toyota": 6130
+, "Seat": 6068
+, "Renault": 5566
+, "Peugeot": 4922
+, "Citroën": 4895
+, "Fiat": 4188
+, "Volvo": 4103
+, "Mazda": 3775
+, "MG": 3727
+, "Mini": 3621
+, "Leapmotor": 3128
+, "Porsche": 2665
+, "Nissan": 2581
+, "Suzuki": 1266
+, "Xpeng": 1209
+, "Geely": 1194
+, "Land Rover": 1067
+, "Jeep": 811
+, "Smart": 670
+, "Honda": 619
+, "Mitsubishi": 618
+, "Polestar": 435
+, "Subaru": 361
+, "Omoda Jaecoo": 262
+, "GWM": 188
+, "Lynk & Co": 127
+, "Zeekr": 62
+, "Deepal": 46
+, "other": 3547
+});
+
+db.insert(db.countries.DE, "2026-11", db.dsTypes.ElectricCarsByModel, "https://www.kba.de/SharedDocs/Downloads/DE/Statistik/Fahrzeuge/FZ10/fz10_2026_11.xlsx?__blob=publicationFile&v=2",
+{ "Tesla|Model Y": 4583
+, "Mercedes-Benz|GLC Electric": 4080
+, "Volkswagen|ID.7": 3479
+, "Mercedes-Benz|CLA Electric": 3381
+, "Volkswagen|ID.4/ID.5": 3292
+, "Volkswagen|ID.3": 3053
+, "BMW|iX1": 2950
+, "Cupra|Tavascan": 2478
+, "BMW|iX3": 2245
+, "Citroën|ë-C3": 2240
+, "Audi|Q4 e-tron": 2167
+, "Mini|Cooper SE": 2110
+, "Mercedes-Benz|GLB Electric": 2008
+, "Škoda|Epiq": 1831
+, "Audi|A6 e-tron": 1736
+, "Tesla|Model 3": 1709
+, "Cupra|Raval": 1584
+, "Audi|Q6 e-tron": 1491
+, "Dacia|Spring": 1418
+, "Cupra|Born": 1409
+, "Volkswagen|ID. Buzz": 1393
+, "Renault|Twingo E-Tech": 1324
+, "Fiat|500e": 1291
+, "Hyundai|Inster": 1267
+, "Ford|Explorer EV": 1201
+, "Leapmotor|B10": 1119
+, "BMW|i4": 1090
+, "Volvo|EX30": 1064
+, "Kia|EV3": 1041
+, "Škoda|Enyaq": 1031
+, "BMW|i3 (2026)": 983
+, "Škoda|Elroq": 916
+, "Renault|5 E-Tech": 914
+, "BYD|Seagull": 911
+, "Mercedes-Benz|EQA": 891
+, "Leapmotor|T03": 882
+, "Kia|EV2": 874
+, "BMW|i5": 833
+, "Opel|Corsa-e": 823
+, "Porsche|Macan Electric": 798
+, "Nissan|Micra EV": 787
+, "Hyundai|Ioniq Electric": 784
+, "Škoda|Peaq": 758
+, "Opel|Grandland Electric": 756
+, "Volkswagen|ID. Polo": 749
+, "Mazda|CX-6e": 743
+, "Mercedes-Benz|C-Class Electric": 738
+, "Fiat|Grande Panda Electric": 727
+, "Kia|PV5": 724
+, "Ford|Capri EV": 702
+, "BYD|other": 2111
+, "MG|other": 1851
+, "Peugeot|other": 1407
+, "Kia|other": 1215
+, "Xpeng|other": 1199
+, "Opel|other": 1142
+, "Toyota|other": 1026
+, "Hyundai|other": 1017
+, "Volvo|other": 1013
+, "Leapmotor|other": 1008
+, "Ford|other": 931
+, "Volkswagen|other": 905
+, "Renault|other": 825
+, "Geely|other": 686
+, "Smart|other": 670
+, "Porsche|other": 593
+, "BMW|other": 488
+, "Mazda|other": 474
+, "Mercedes-Benz|other": 466
+, "Polestar|other": 435
+, "Suzuki|other": 300
+, "Nissan|other": 296
+, "Audi|other": 223
+, "Jeep|other": 217
+, "Citroën|other": 95
+, "Mitsubishi|other": 77
+, "Subaru|other": 76
+, "Fiat|other": 75
+, "Omoda Jaecoo|other": 62
+, "Zeekr|other": 62
+, "other": 1086
+});
