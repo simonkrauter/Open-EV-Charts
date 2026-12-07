@@ -933,3 +933,11 @@ db.insert(db.countries.global, "2026-09", db.dsTypes.AllCarsTotal, "https://clea
 db.insert(db.countries.global, "2026-09", db.dsTypes.ElectricCarsTotal, "https://cleantechnica.com/2026/11/08/top-selling-electric-vehicles-in-the-world-32-ev-share-in-september/",
 { "other": 1546250
 });
+
+db.insert(db.countries.global, "2026-10", db.dsTypes.AllCarsTotal, "https://cleantechnica.com/2026/12/05/top-selling-electric-vehicles-in-the-world-32-ev-share-in-november/",
+{ "other": 6434783
+});
+
+db.insert(db.countries.global, "2026-10", db.dsTypes.ElectricCarsTotal, "https://cleantechnica.com/2026/12/05/top-selling-electric-vehicles-in-the-world-32-ev-share-in-november/",
+{ "other": 1480000
+});
